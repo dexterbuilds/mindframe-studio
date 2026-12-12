@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-11T17:53:02+00:00",
+  "updated": "2026-12-12T16:43:33+00:00",
   "totals": {
-    "youtube": 21,
-    "instagram": 1373,
+    "youtube": 23,
+    "instagram": 2043,
     "facebook": 16,
-    "all": 1410
+    "all": 2082
   },
   "notes": [
     "Instagram insights need a permission the token lacks: Unsupported get request. Object with ID '18425412199156626' does not exist, cannot be loaded due to missing permissions, or does not support. Re-run tools/meta_tokens.py."
@@ -33,27 +33,32 @@
         "youtube": {
           "views": 6,
           "likes": 1,
-          "privacy": "public"
+          "privacy": "public",
+          "avg_seconds": 8.0,
+          "avg_pct": 14.6,
+          "shares": 0,
+          "subs": 0
         },
         "instagram": {
-          "views": 171,
-          "reach": 152,
+          "views": 177,
+          "reach": 158,
           "shares": 0,
           "saved": 0,
           "likes": 8,
-          "comments": 6,
-          "avg_seconds": 9.1
+          "comments": 7,
+          "avg_seconds": 8.8
         },
         "facebook": {
           "views": 3,
           "avg_seconds": 3.8
         }
       },
-      "score": 84.6,
-      "views": 180,
+      "score": 60.4,
+      "views": 186,
       "daily": {
         "2026-12-10": 172,
-        "2026-12-11": 180
+        "2026-12-11": 180,
+        "2026-12-12": 186
       }
     },
     "20261209-0555-kahani": {
@@ -77,29 +82,34 @@
       },
       "platforms": {
         "youtube": {
-          "views": 2,
+          "views": 3,
           "likes": 1,
-          "privacy": "public"
+          "privacy": "public",
+          "avg_seconds": 0.0,
+          "avg_pct": 0.0,
+          "shares": 0,
+          "subs": 0
         },
         "instagram": {
-          "views": 138,
-          "reach": 128,
+          "views": 139,
+          "reach": 130,
           "shares": 0,
           "saved": 0,
           "likes": 4,
           "comments": 5,
-          "avg_seconds": 12.9
+          "avg_seconds": 12.6
         },
         "facebook": {
           "views": 2,
           "avg_seconds": 1.1
         }
       },
-      "score": 97.7,
-      "views": 142,
+      "score": 59.9,
+      "views": 144,
       "daily": {
         "2026-12-10": 133,
-        "2026-12-11": 142
+        "2026-12-11": 142,
+        "2026-12-12": 144
       }
     },
     "20261209-0546-kahani": {
@@ -128,24 +138,25 @@
           "privacy": "public"
         },
         "instagram": {
-          "views": 115,
-          "reach": 107,
+          "views": 120,
+          "reach": 112,
           "shares": 0,
           "saved": 0,
           "likes": 5,
-          "comments": 6,
-          "avg_seconds": 9.3
+          "comments": 7,
+          "avg_seconds": 8.9
         },
         "facebook": {
           "views": 2,
           "avg_seconds": 2.0
         }
       },
-      "score": 100.7,
-      "views": 117,
+      "score": 57.7,
+      "views": 122,
       "daily": {
         "2026-12-10": 106,
-        "2026-12-11": 117
+        "2026-12-11": 117,
+        "2026-12-12": 122
       }
     },
     "20261209-0543-kahani": {
@@ -171,26 +182,31 @@
         "youtube": {
           "views": 6,
           "likes": 1,
-          "privacy": "public"
+          "privacy": "public",
+          "avg_seconds": 0.0,
+          "avg_pct": 0.0,
+          "shares": 0,
+          "subs": 0
         },
         "instagram": {
-          "views": 134,
-          "reach": 120,
+          "views": 135,
+          "reach": 121,
           "shares": 0,
           "saved": 0,
           "likes": 5,
           "comments": 8,
-          "avg_seconds": 10.8
+          "avg_seconds": 10.7
         },
         "facebook": {
           "views": 0,
           "avg_seconds": 0.0
         }
       },
-      "score": 140.0,
-      "views": 140,
+      "score": 100.3,
+      "views": 141,
       "daily": {
-        "2026-12-11": 140
+        "2026-12-11": 140,
+        "2026-12-12": 141
       }
     },
     "20261209-0549-kahani": {
@@ -219,12 +235,12 @@
           "privacy": "public"
         },
         "instagram": {
-          "views": 125,
-          "reach": 102,
+          "views": 136,
+          "reach": 111,
           "shares": 0,
-          "saved": 0,
-          "likes": 4,
-          "comments": 8,
+          "saved": 1,
+          "likes": 5,
+          "comments": 9,
           "avg_seconds": 9.9
         },
         "facebook": {
@@ -232,10 +248,56 @@
           "avg_seconds": 0.0
         }
       },
-      "score": 126.0,
-      "views": 126,
+      "score": 123.0,
+      "views": 137,
       "daily": {
-        "2026-12-11": 126
+        "2026-12-11": 126,
+        "2026-12-12": 137
+      }
+    },
+    "20261209-0603-kahani": {
+      "title": "कौवों की गिनती 🐦",
+      "topic": "Akbar asks how many crows live in Agra; Birbal's witty answer about crows visiting relatives",
+      "hook": "एक दिन बादशाह अकबर बाग़ में टहल रहे थे। चारों तरफ़ कौवे ही कौवे!",
+      "label": "मज़ेदार कहानी",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#kidsstories",
+        "#hindikahani"
+      ],
+      "calendar": "2026-12-12 10:00",
+      "seconds": 51.7,
+      "posted_at": "2026-12-12T04:30:00+00:00",
+      "urls": {
+        "youtube": "https://youtu.be/2wqNHUr1kQw",
+        "facebook": "https://www.facebook.com/reel/1807049470368021",
+        "instagram": "https://www.instagram.com/reel/Dg1dVoih02S/"
+      },
+      "platforms": {
+        "youtube": {
+          "views": 1,
+          "likes": 1,
+          "privacy": "public"
+        },
+        "instagram": {
+          "views": 182,
+          "reach": 162,
+          "shares": 0,
+          "saved": 0,
+          "likes": 6,
+          "comments": 8,
+          "avg_seconds": 14.8
+        },
+        "facebook": {
+          "views": 0,
+          "avg_seconds": 0.0
+        }
+      },
+      "score": 183.0,
+      "views": 183,
+      "daily": {
+        "2026-12-12": 183
       }
     },
     "20261209-1900-kahani": {
@@ -264,24 +326,25 @@
           "privacy": "public"
         },
         "instagram": {
-          "views": 138,
-          "reach": 122,
+          "views": 147,
+          "reach": 128,
           "shares": 0,
           "saved": 0,
           "likes": 5,
-          "comments": 6,
-          "avg_seconds": 12.7
+          "comments": 7,
+          "avg_seconds": 12.2
         },
         "facebook": {
           "views": 2,
           "avg_seconds": 0.8
         }
       },
-      "score": 109.6,
-      "views": 141,
+      "score": 67.0,
+      "views": 150,
       "daily": {
         "2026-12-10": 134,
-        "2026-12-11": 141
+        "2026-12-11": 141,
+        "2026-12-12": 150
       }
     },
     "20261209-1909-kahani": {
@@ -315,11 +378,12 @@
           "avg_seconds": 10.5
         }
       },
-      "score": 3.6,
+      "score": 2.0,
       "views": 4,
       "daily": {
         "2026-12-10": 4,
-        "2026-12-11": 4
+        "2026-12-11": 4,
+        "2026-12-12": 4
       }
     },
     "20261209-1922-kahani": {
@@ -348,23 +412,24 @@
           "privacy": "public"
         },
         "instagram": {
-          "views": 134,
-          "reach": 108,
+          "views": 136,
+          "reach": 110,
           "shares": 0,
-          "saved": 0,
+          "saved": 1,
           "likes": 5,
           "comments": 7,
-          "avg_seconds": 13.2
+          "avg_seconds": 12.9
         },
         "facebook": {
           "views": 0,
           "avg_seconds": 0.0
         }
       },
-      "score": 135.0,
-      "views": 135,
+      "score": 110.6,
+      "views": 137,
       "daily": {
-        "2026-12-11": 135
+        "2026-12-11": 135,
+        "2026-12-12": 137
       }
     },
     "20261209-1929-kahani": {
@@ -393,23 +458,69 @@
           "privacy": "public"
         },
         "instagram": {
-          "views": 154,
-          "reach": 129,
+          "views": 273,
+          "reach": 235,
           "shares": 0,
           "saved": 0,
-          "likes": 6,
-          "comments": 9,
-          "avg_seconds": 14.5
+          "likes": 9,
+          "comments": 10,
+          "avg_seconds": 81.4
         },
         "facebook": {
           "views": 0,
           "avg_seconds": 0.0
         }
       },
-      "score": 155.0,
-      "views": 155,
+      "score": 260.7,
+      "views": 274,
       "daily": {
-        "2026-12-11": 155
+        "2026-12-11": 155,
+        "2026-12-12": 274
+      }
+    },
+    "20261210-0616-kahani": {
+      "title": "रेत पर उगा जंगल 🌱",
+      "topic": "Jadav Payeng, the Forest Man of India: from 1979, aged 16, he planted bamboo and trees on a bare Brahmaputra sandbar in Assam; today the Molai forest is about 1,360 acres; Padma Shri 2015",
+      "hook": "एक लड़का रेत पर पौधे लगाता रहा... और वहाँ पूरा जंगल उग आया!",
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#jadavpayeng",
+        "#forestman",
+        "#kidsstories",
+        "#hindikahani"
+      ],
+      "calendar": null,
+      "seconds": 56.3,
+      "posted_at": "2026-12-12T08:00:00+00:00",
+      "urls": {
+        "youtube": "https://youtu.be/vED5_n_gErc",
+        "facebook": "https://www.facebook.com/reel/1777456860014565",
+        "instagram": "https://www.instagram.com/reel/Dg11YCGM5i7/"
+      },
+      "platforms": {
+        "youtube": {
+          "views": 0,
+          "likes": 0,
+          "privacy": "public"
+        },
+        "instagram": {
+          "views": 181,
+          "reach": 160,
+          "shares": 0,
+          "saved": 0,
+          "likes": 4,
+          "comments": 2,
+          "avg_seconds": 12.5
+        },
+        "facebook": {
+          "views": 0,
+          "avg_seconds": 0.0
+        }
+      },
+      "score": 181.0,
+      "views": 181,
+      "daily": {
+        "2026-12-12": 181
       }
     },
     "20261210-0806-kahani": {
@@ -438,24 +549,25 @@
           "privacy": "public"
         },
         "instagram": {
-          "views": 132,
-          "reach": 118,
+          "views": 155,
+          "reach": 137,
           "shares": 0,
           "saved": 0,
           "likes": 6,
           "comments": 11,
-          "avg_seconds": 8.7
+          "avg_seconds": 8.1
         },
         "facebook": {
           "views": 3,
           "avg_seconds": 1.5
         }
       },
-      "score": 120.1,
-      "views": 137,
+      "score": 76.5,
+      "views": 160,
       "daily": {
         "2026-12-10": 118,
-        "2026-12-11": 137
+        "2026-12-11": 137,
+        "2026-12-12": 160
       }
     },
     "20261210-0830-kahani": {
@@ -484,23 +596,69 @@
           "privacy": "public"
         },
         "instagram": {
-          "views": 132,
-          "reach": 121,
+          "views": 167,
+          "reach": 149,
           "shares": 0,
           "saved": 0,
-          "likes": 5,
-          "comments": 13,
-          "avg_seconds": 9.8
+          "likes": 6,
+          "comments": 14,
+          "avg_seconds": 8.7
         },
         "facebook": {
           "views": 0,
           "avg_seconds": 0.0
         }
       },
-      "score": 133.0,
-      "views": 133,
+      "score": 153.7,
+      "views": 168,
       "daily": {
-        "2026-12-11": 133
+        "2026-12-11": 133,
+        "2026-12-12": 168
+      }
+    },
+    "20261210-0834-kahani": {
+      "title": "सेठ का हार असली या नक़ली? 😮 भाग 3",
+      "topic": "Birbal Files S1 part 3/5: Seth's necklace is glass (comic); the treasury lock wasn't broken, it was opened with the key; guard Bhima proudly says the key never leaves his waist; Birbal says tonight his magic camel will name the thief. Viewers name the thief.",
+      "hook": "सेठ के गले में चमचमाता हार... क्या यही है शाही हार?",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#mysterystory",
+        "#kidsstories"
+      ],
+      "calendar": "2026-12-12 20:00",
+      "seconds": 47.6,
+      "posted_at": "2026-12-12T13:30:00+00:00",
+      "urls": {
+        "youtube": "https://youtu.be/2JQNOpS7fU0",
+        "facebook": "https://www.facebook.com/reel/1077364252044666",
+        "instagram": "https://www.instagram.com/reel/Dg2elISNnUz/"
+      },
+      "platforms": {
+        "youtube": {
+          "views": 0,
+          "likes": 0,
+          "privacy": "public"
+        },
+        "instagram": {
+          "views": 95,
+          "reach": 80,
+          "shares": 0,
+          "saved": 0,
+          "likes": 3,
+          "comments": 5,
+          "avg_seconds": 6.6
+        },
+        "facebook": {
+          "views": 0,
+          "avg_seconds": 0.0
+        }
+      },
+      "score": 95.0,
+      "views": 95,
+      "daily": {
+        "2026-12-12": 95
       }
     }
   }
