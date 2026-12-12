@@ -2439,7 +2439,7 @@
       "id": "20261210-1544-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1544-kahani",
-      "status": "queued",
+      "status": "dropped",
       "created": "2026-12-10T15:52:55+00:00",
       "title": "कुओं की शादी! 💍",
       "topic": "Classic Tenali Raman tale: Tenali leaves the court after an argument; to find him King Krishnadevaraya announces that the capital's wells are getting married and every village must send its wells; one village replies that its wells are ready but, by custom, the city wells must first come to welcome them; the king knows only Tenali could answer like that",
@@ -2463,7 +2463,8 @@
         "#tenaliram",
         "#funnystory",
         "#kidsstories"
-      ]
+      ],
+      "dropped": "duplicate of 20261210-1313-kahani (same story tenali-kuon-ki-shaadi); owner asked to drop one copy"
     },
     {
       "id": "20261210-1557-kahani",
@@ -2907,7 +2908,7 @@
       "id": "20261210-1853-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1853-kahani",
-      "status": "queued",
+      "status": "dropped",
       "created": "2026-12-10T18:59:35+00:00",
       "title": "पौधे भी जवाब देते हैं! 🌱",
       "topic": "True story: scientist Jagadish Chandra Bose showed that plants respond to heat, cold, touch and light; he built the crescograph, a machine that magnified a plant's very slow growth thousands of times so it could be seen and recorded",
@@ -2930,7 +2931,8 @@
         "#science",
         "#truestory",
         "#kidsstories"
-      ]
+      ],
+      "dropped": "duplicate of 20261210-1302-kahani (same story, J. C. Bose plants); owner asked to drop one copy"
     },
     {
       "id": "20261210-1902-kahani",
