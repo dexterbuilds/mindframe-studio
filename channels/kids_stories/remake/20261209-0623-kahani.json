@@ -1,0 +1,12 @@
+{"patch": [
+ {"cast": [["ramu", 0.42, "work", "calm", "r", {"hold": "hammer"}]], "props": [["plants", 0.8]], "sfx": [["chop", "कुल्हाड़ी"]]},
+ {"cast": [["ramu", 0.45, "work", "surprised", "r", {"hold": "hammer"}]], "sfx": [["chop", "काटते"]]},
+ {"cast": [["ramu", 0.5, "head_in_hands", "sad", "f"]]},
+ {"cast": [["devi", 0.62, "stand", "happy", "l", {"hold": "hammer"}], ["ramu", 0.26, "stand", "surprised", "r"]]},
+ {},
+ {},
+ {},
+ {},
+ {"cast": [["ramu", 0.15, "walk", "happy", "r", {"to": 0.6, "hold": "hammer"}]]},
+ {}
+]}

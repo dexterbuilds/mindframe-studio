@@ -1,0 +1,8 @@
+{"patch": [
+ {"cast": [["ramu", 0.35, "work", "calm", "r", {"hold": "hammer"}], ["sahukar", 0.7, "stand", "neutral", "l"]]},
+ {}, {},
+ {"cast": [["ramu", 0.45, "work", "happy", "r", {"hold": "hammer"}]]},
+ {}, {}, {}, {}, {},
+ {"cast": [["sahukar", 0.6, "walk", "sad", "r", {"to": 1.15}], ["ramu", 0.3, "wave", "happy", "r"]]},
+ {}
+]}

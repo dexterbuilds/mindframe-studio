@@ -1,0 +1,10 @@
+{"patch": [
+ {"cast": [["golu", 0.42, "sit", "happy", "f", {"hold": "book"}]]},
+ {},
+ {"cast": [["golu", 0.45, "cheer", "happy", "f", {"hold": "book"}]]},
+ {}, {},
+ {"cast": [["golu", 0.5, "crouch", "anxious", "f"]]},
+ {"cast": [["golu", 0.5, "talk", "sad", "f"]]},
+ {"cast": [["golu", 0.42, "sit", "hopeful", "f", {"hold": "book"}]]},
+ {}, {}, {}
+]}

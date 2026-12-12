@@ -1,0 +1,12 @@
+{"patch": [
+ {"cast": [["tenali", 0.1, "walk", "calm", "r", {"to": 0.5}]]},
+ {},
+ {"cast": [["tenali", 0.45, "stroke_beard", "calm", "f"]]},
+ {"cast": [["tenali", 0.4, "crouch", "anxious", "r"]], "sfx": [["footsteps", "चुपके"]]},
+ {},
+ {"cast": [["tenali", 0.35, "point", "happy", "r"], ["tenali_beta", 0.66, "stand", "surprised", "l"]], "fx": ["rain"]},
+ {}, {},
+ {"cast": [["raja", 0.55, "talk", "surprised", "f"]]},
+ {"cast": [["tenali", 0.42, "stand", "sad", "r"], ["raja", 0.72, "stand", "calm", "l"]]},
+ {}, {}
+]}

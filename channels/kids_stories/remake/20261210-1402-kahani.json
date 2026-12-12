@@ -1,0 +1,12 @@
+{"patch": [
+ {"cast": [["usha", 0.05, "run", "anxious", "r", {"to": 0.9}]]},
+ {"cast": [["usha_kid", 0.05, "run", "happy", "r", {"to": 0.75}]]},
+ {},
+ {"cast": [["usha", -0.05, "run", "happy", "r", {"to": 0.95}]]},
+ {"cast": [["usha", 0.45, "stand", "calm", "f"]]},
+ {"cast": [["usha", 0.15, "run", "anxious", "r", {"to": 0.8}]]},
+ {"cast": [["usha", 0.5, "stand", "hopeful", "f"]]},
+ {},
+ {"cast": [["usha", 0.7, "point", "happy", "l"], ["usha_kid", 0.0, "run", "happy", "r", {"to": 0.4}]]},
+ {}
+]}

@@ -1,0 +1,9 @@
+{"patch": [
+ {},
+ {"cast": [["birbal", 0.05, "walk", "happy", "r", {"to": 0.55}]]},
+ {"cast": [["pahredar", 0.62, "point", "happy", "l"], ["birbal", 0.3, "stand", "surprised", "r"]]},
+ {"cast": [["birbal", 0.4, "stroke_beard", "happy", "r"], ["pahredar", 0.7, "stand", "happy", "l"]]},
+ {}, {}, {}, {}, {},
+ {"sfx": [["coins", "सिक्के"]]},
+ {}, {}
+]}

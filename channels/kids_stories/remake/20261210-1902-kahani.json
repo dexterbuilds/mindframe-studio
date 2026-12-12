@@ -1,0 +1,9 @@
+{"patch": [
+ {"sfx": [["smash", "गमला"]]},
+ {}, {}, {},
+ {"cast": [["chintu", 0.45, "crouch", "calm", "r"]]},
+ {"cast": [["chintu", 0.45, "crouch", "surprised", "r"]]},
+ {}, {}, {},
+ {"cast": [["chintu", 0.35, "crouch", "happy", "r"], ["mummy", 0.62, "crouch", "happy", "l"]], "props": [["plants", 0.5], ["bucket", 0.85]]},
+ {}
+]}

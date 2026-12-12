@@ -1,0 +1,8 @@
+{"patch": [
+ {},
+ {"cast": [["vyapari", 0.05, "walk", "happy", "r", {"to": 0.56}]]},
+ {},
+ {"cast": [["akbar", 0.34, "stroke_beard", "surprised", "r"], ["vyapari", 0.7, "stand", "happy", "l"]]},
+ {"cast": [["birbal", 0.45, "point", "calm", "r"]]},
+ {}, {}, {}, {}, {}, {}
+]}

@@ -1,0 +1,7 @@
+{"patch": [
+ {}, {},
+ {"place": "beach", "cast": [["raman", 0.62, "stroke_beard", "calm", "l"]], "props": [["crowd", 0.3]]},
+ {"cast": [["raman", 0.45, "sit", "calm", "f", {"hold": "book"}]]},
+ {"cast": [["raman", 0.5, "point", "surprised", "f"]]},
+ {}, {}, {}, {}, {}
+]}

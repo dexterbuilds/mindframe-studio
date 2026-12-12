@@ -1,0 +1,12 @@
+{"patch": [
+ {"cast": [["kalpana_kid", 0.42, "sit", "happy", "f"]]},
+ {"cast": [["kalpana_kid", -0.05, "run", "happy", "r", {"to": 0.55}]], "props": [["airplane", 0.7]], "sfx": [["footsteps", "दौड़कर"]], "overlay": {"kind": "none"}},
+ {"cast": [["kalpana_kid", 0.34, "point", "happy", "r"], ["papa", 0.72, "stand", "happy", "l"]]},
+ {"cast": [["papa", 0.66, "talk", "happy", "l"], ["kalpana_kid", 0.3, "stand", "hopeful", "r", {"hold": "book"}]]},
+ {"cast": [["kalpana", 0.5, "sit", "calm", "f", {"hold": "book"}]], "props": [["crowd", 0.5], ["books", 0.15]]},
+ {"place": "office", "time": "day", "cast": [["kalpana", -0.05, "walk", "hopeful", "r", {"to": 0.5, "hold": "book"}]], "props": [["airplane", 0.75], ["books", 0.15]]},
+ {},
+ {},
+ {},
+ {"cast": [["kalpana_kid", 0.5, "point", "happy", "f"]]}
+]}

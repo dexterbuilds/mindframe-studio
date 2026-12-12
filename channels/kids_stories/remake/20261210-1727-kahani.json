@@ -1,0 +1,10 @@
+{"patch": [
+ {"cast": [["dhyan", 0.45, "work", "happy", "r", {"hold": "bat"}]]},
+ {},
+ {"cast": [["dhyan", 0.05, "walk", "calm", "r", {"to": 0.6}]]},
+ {"cast": [["dhyan", 0.1, "run", "happy", "r", {"to": 0.75, "hold": "bat"}]]},
+ {"cast": [["dhyan", 0.5, "cheer", "happy", "f", {"hold": "bat"}]]},
+ {"cast": [["dhyan_big", 0.05, "run", "happy", "r", {"to": 0.8, "hold": "bat"}]]},
+ {"cast": [["dhyan_big", 0.45, "cheer", "happy", "f", {"hold": "bat"}]]},
+ {}, {}, {}
+]}

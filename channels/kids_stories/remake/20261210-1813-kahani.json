@@ -1,0 +1,9 @@
+{"patch": [
+ {}, {},
+ {"cast": [["gadiwala", 0.5, "sit", "happy", "f", {"hold": "pot"}]]},
+ {"cast": [["gadiwala", 0.5, "talk", "happy", "f", {"hold": "pot"}]]},
+ {"cast": [["birbal", 0.3, "stroke_beard", "surprised", "r"]], "props": [["diya", 0.65]]},
+ {"props": [["diya", 0.3]]},
+ {"cast": [["birbal", 0.15, "walk", "happy", "r", {"to": 0.7}], ["gadiwala", -0.1, "walk", "calm", "r", {"to": 0.3}]]},
+ {}, {}, {}, {}
+]}

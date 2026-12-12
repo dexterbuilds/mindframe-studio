@@ -1,0 +1,9 @@
+{"patch": [
+ {},
+ {"cast": [["bachendri_kid", 0.05, "walk", "happy", "r", {"to": 0.5}]]},
+ {}, {},
+ {"cast": [["bachendri", 0.1, "walk", "calm", "r", {"to": 0.55, "hold": "rope"}]]},
+ {}, {}, {},
+ {"cast": [["bachendri", 0.3, "point", "happy", "r"], ["bachendri_kid", 0.45, "walk", "happy", "r", {"to": 0.78, "hold": "rope"}]]},
+ {}, {}
+]}

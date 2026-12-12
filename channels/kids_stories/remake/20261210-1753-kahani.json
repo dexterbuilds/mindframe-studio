@@ -1,0 +1,10 @@
+{"patch": [
+ {},
+ {"cast": [["mehman", 0.05, "walk", "happy", "r", {"to": 0.55}]]},
+ {},
+ {"cast": [["raja", 0.5, "stroke_beard", "surprised", "f"]]},
+ {}, {},
+ {"cast": [["tenali", 0.05, "walk", "happy", "r", {"to": 0.42, "hold": "javelin"}]]},
+ {"cast": [["tenali", 0.45, "point", "happy", "f", {"hold": "javelin"}]]},
+ {}, {}, {}
+]}

@@ -1,0 +1,7 @@
+{"patch": [
+ {"cast": [["kalam", 0.05, "walk", "happy", "r", {"to": 0.45}]]},
+ {}, {},
+ {"cast": [["sarabhai", 0.4, "work", "calm", "r", {"hold": "hammer"}], ["kalam", 0.68, "work", "happy", "l", {"hold": "hammer"}]]},
+ {"cast": [["kalam", 0.05, "walk", "happy", "r", {"to": 0.5}]]},
+ {}, {}, {}, {}, {}
+]}

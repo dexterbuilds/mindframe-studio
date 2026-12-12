@@ -1,0 +1,8 @@
+{"patch": [
+ {}, {},
+ {"cast": [["mithali_papa", 0.12, "walk", "happy", "r", {"to": 0.6}], ["mithali_kid", -0.1, "walk", "tired", "r", {"to": 0.3, "hold": "bat"}]]},
+ {"cast": [["mithali_kid", 0.45, "work", "happy", "r", {"hold": "bat"}]]},
+ {},
+ {"cast": [["mithali_kid", 0.1, "run", "happy", "r", {"to": 0.8, "hold": "bat"}]]},
+ {}, {}, {}, {}
+]}

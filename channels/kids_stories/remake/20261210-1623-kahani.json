@@ -1,0 +1,10 @@
+{"patch": [
+ {"cast": [["golu", 0.4, "stand", "surprised", "f", {"hold": "bat"}]], "sfx": [["smash", "छनाक"]]},
+ {"cast": [["golu", 0.35, "work", "happy", "r", {"hold": "bat"}], ["lal", 0.7, "cheer", "happy", "l"]]},
+ {},
+ {"cast": [["lal", 0.55, "run", "anxious", "r", {"to": 1.15}], ["golu", 0.3, "stand", "anxious", "r", {"hold": "bat"}]]},
+ {"cast": [["golu", 0.1, "walk", "anxious", "r", {"to": 0.5}]], "sfx": [["knock", "घंटी"]]},
+ {"sfx": [["coins", "पैसे"]]},
+ {"cast": [["sharma_uncle", 0.55, "stand", "happy", "f"]]},
+ {}, {}, {}
+]}

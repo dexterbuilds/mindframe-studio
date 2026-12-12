@@ -1,0 +1,9 @@
+{"patch": [
+ {}, {}, {},
+ {"cast": [["raju", 0.0, "walk", "happy", "r", {"to": 0.35}], ["seth", 0.7, "stand", "surprised", "l"]]},
+ {"cast": [["seth", 0.6, "cheer", "happy", "l", {"hold": "coin"}], ["raju", 0.3, "stand", "happy", "r"]], "sfx": [["coins", "रुपये"]]},
+ {"cast": [["raju", 0.4, "sit", "happy", "f"]]},
+ {},
+ {"cast": [["raju", 0.05, "walk", "happy", "r", {"to": 0.4}], ["seth", 0.72, "stand", "surprised", "l"]]},
+ {}, {}, {}
+]}

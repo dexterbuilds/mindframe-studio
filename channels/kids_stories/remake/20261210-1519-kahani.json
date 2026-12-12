@@ -1,0 +1,11 @@
+{"patch": [
+ {"cast": [["birbal", 0.4, "point", "happy", "r"], ["naukar", 0.72, "stand", "anxious", "l", {"hold": "javelin"}]]},
+ {"cast": [["akbar", 0.5, "stroke_beard", "sad", "f"]]},
+ {},
+ {"cast": [["birbal", 0.3, "point", "calm", "r", {"hold": "javelin"}], ["naukar", 0.68, "stand", "neutral", "l", {"hold": "javelin"}]]},
+ {"cast": [["birbal", 0.45, "talk", "happy", "f", {"hold": "javelin"}]]},
+ {"cast": [["naukar", 0.5, "head_in_hands", "anxious", "f"]]},
+ {"cast": [["naukar", 0.5, "work", "anxious", "r", {"hold": "knife"}]], "sfx": [["chop", "छोटी"]]},
+ {"cast": [["birbal", 0.3, "point", "happy", "r"], ["naukar", 0.62, "stand", "anxious", "l", {"hold": "javelin"}]]},
+ {}, {}, {}
+]}

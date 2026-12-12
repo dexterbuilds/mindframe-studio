@@ -1,0 +1,8 @@
+{"patch": [
+ {"cast": [["akbar", 0.6, "stand", "surprised", "l"], ["birbal", 0.3, "point", "happy", "r", {"hold": "book"}]]},
+ {}, {},
+ {"sfx": [["coins", "सिक्के"]]},
+ {},
+ {"cast": [["akbar", 0.55, "talk", "surprised", "f"]]},
+ {}, {}, {}, {}, {}
+]}

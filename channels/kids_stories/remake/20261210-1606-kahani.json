@@ -1,0 +1,8 @@
+{"patch": [
+ {"cast": [["kisan_dada", 0.45, "work", "calm", "r", {"hold": "hammer"}]]},
+ {"cast": [["yuva_raja", 0.05, "walk", "happy", "r", {"to": 0.5}]]},
+ {"cast": [["kisan_dada", 0.55, "work", "calm", "l", {"hold": "hammer"}], ["yuva_raja", 0.15, "stand", "surprised", "r"]]},
+ {}, {}, {}, {},
+ {"sfx": [["coins", "सिक्के"]]},
+ {}, {}, {}
+]}

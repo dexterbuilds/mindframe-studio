@@ -1,0 +1,7 @@
+{"patch": [
+ {}, {}, {}, {},
+ {"cast": [["jc_bose", 0.45, "work", "happy", "r", {"hold": "hammer"}]]},
+ {},
+ {"cast": [["jc_bose", 0.4, "crouch", "calm", "r"]], "props": [["plants", 0.68]]},
+ {}, {}, {}
+]}

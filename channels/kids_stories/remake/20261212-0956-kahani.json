@@ -1,0 +1,11 @@
+{"patch": [
+ {},
+ {"cast": [["madam", 0.6, "point", "calm", "l"]], "props": [["books", 0.2]], "move": "pan_left"},
+ {"cast": [["madam", 0.3, "point", "happy", "r"]]},
+ {"cast": [["golu", 0.62, "point", "surprised", "l"], ["madam", 0.25, "stand", "calm", "r"]]},
+ {"cast": [["madam", 0.45, "stand", "happy", "f"]]},
+ {"cast": [["golu", 0.5, "stroke_beard", "surprised", "f"]]},
+ {},
+ {"cast": [["madam", 0.5, "talk", "calm", "f"]]},
+ {}
+]}

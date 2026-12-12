@@ -1,0 +1,8 @@
+{"patch": [
+ {}, {},
+ {"cast": [["papa", 0.35, "crouch", "anxious", "r"], ["mummy", 0.68, "crouch", "anxious", "l"]]},
+ {}, {}, {},
+ {"cast": [["chintu", 0.05, "walk", "happy", "r", {"to": 0.45}]]},
+ {"sfx": [["creak", "खोला"]]},
+ {}, {}, {}
+]}

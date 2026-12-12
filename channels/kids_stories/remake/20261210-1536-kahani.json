@@ -1,0 +1,10 @@
+{"patch": [
+ {"cast": [["nani", 0.15, "walk", "happy", "r", {"to": 0.6}], ["golu", -0.05, "walk", "happy", "r", {"to": 0.38}], ["didi", -0.25, "walk", "happy", "r", {"to": 0.16}]]},
+ {"cast": [["golu", 0.45, "phone", "neutral", "f"]]},
+ {},
+ {"cast": [["nani", 0.15, "walk", "happy", "r", {"to": 0.6}], ["golu", -0.05, "walk", "happy", "r", {"to": 0.38}], ["didi", -0.25, "walk", "happy", "r", {"to": 0.16}]], "sfx": [["footsteps", "कंधे"]]},
+ {"props": [["laddoos", 0.75]]},
+ {"props": [["laddoos", 0.2]]},
+ {"props": [["kite", 0.3]]},
+ {}, {}, {}, {}
+]}

@@ -1,0 +1,10 @@
+{"patch": [
+ {}, {}, {},
+ {"cast": [["chintu", 0.45, "crouch", "surprised", "r"]]},
+ {},
+ {"cast": [["chintu", 0.2, "crouch", "calm", "r"]]},
+ {"cast": [["pinky", 0.6, "crouch", "happy", "l"], ["chintu", 0.2, "crouch", "surprised", "r"]], "props": [["plants", 0.85], ["bucket", 0.45]]},
+ {},
+ {"cast": [["dadaji", 0.05, "walk", "calm", "r", {"to": 0.36}], ["pinky", 0.6, "stand", "happy", "l"], ["chintu", 0.55, "walk", "happy", "r", {"to": 0.84}]]},
+ {}, {}
+]}

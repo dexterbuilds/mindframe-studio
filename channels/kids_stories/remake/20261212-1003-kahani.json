@@ -1,0 +1,9 @@
+{"patch": [
+ {},
+ {"cast": [["seth", 0.45, "stand", "happy", "r"]], "props": [["pot_fire", 0.75], ["cart", 0.15]]},
+ {}, {},
+ {"cast": [["birbal", 0.5, "work", "happy", "f", {"hold": "coin"}], ["seth", 0.18, "stand", "neutral", "r"], ["kisan", 0.82, "stand", "sad", "l"]], "sfx": [["coins", "खनकाए"]]},
+ {},
+ {"sfx": [["coins", "खनक"]]},
+ {}, {}
+]}

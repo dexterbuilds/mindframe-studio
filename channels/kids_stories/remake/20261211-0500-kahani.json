@@ -1,0 +1,7 @@
+{"patch": [
+ {"cast": [["savitribai", 0.1, "walk", "calm", "r", {"to": 0.55, "hold": "book"}]]},
+ {}, {}, {}, {},
+ {"cast": [["savitribai", 0.1, "walk", "sad", "r", {"to": 0.6, "hold": "book"}]]},
+ {}, {}, {},
+ {"cast": [["savitribai", 0.12, "walk", "happy", "r", {"to": 0.45, "hold": "book"}], ["chhatra_ladki", -0.1, "walk", "happy", "r", {"to": 0.2}]]}
+]}

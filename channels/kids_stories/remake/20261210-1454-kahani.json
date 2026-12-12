@@ -1,0 +1,10 @@
+{"patch": [
+ {},
+ {"cast": [["chilli", 0.05, "walk", "happy", "r", {"to": 0.45}]]},
+ {"cast": [["chilli", 0.45, "point", "surprised", "f"]]},
+ {"cast": [["chilli", 0.05, "run", "anxious", "r", {"to": 0.55, "hold": "rope"}]]},
+ {},
+ {},
+ {"sfx": [["thud", "धड़ाम"]]},
+ {}, {}, {}, {}
+]}

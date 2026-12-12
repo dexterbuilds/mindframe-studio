@@ -1,0 +1,9 @@
+{"patch": [
+ {"cast": [["raja", 0.68, "point", "happy", "l"], ["tenali", 0.28, "stroke_beard", "surprised", "r"]]},
+ {}, {},
+ {"cast": [["tenali", 0.4, "talk", "happy", "f", {"hold": "coin"}]], "sfx": [["coins", "मोहरें"]]},
+ {}, {},
+ {"cast": [["tenali", 0.1, "walk", "happy", "r", {"to": 0.5}], ["raja", -0.18, "walk", "calm", "r", {"to": 0.2}]], "overlay": {"kind": "none"}},
+ {"cast": [["raja", 0.5, "stand", "surprised", "f"]]},
+ {}, {}, {}
+]}

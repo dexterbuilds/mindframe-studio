@@ -1,0 +1,7 @@
+{"patch": [
+ {}, {},
+ {"cast": [["darbari", 0.28, "stroke_beard", "surprised", "r"]]},
+ {}, {}, {}, {},
+ {"cast": [["akbar", 0.68, "cheer", "happy", "l"], ["birbal", 0.3, "stand", "happy", "r", {"hold": "coin"}]], "sfx": [["coins", "सिक्का"]]},
+ {}, {}
+]}

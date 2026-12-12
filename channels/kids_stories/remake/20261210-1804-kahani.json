@@ -1,0 +1,11 @@
+{"patch": [
+ {"cast": [["amma", 0.45, "stand", "calm", "f", {"hold": "kalash"}]]},
+ {"cast": [["amma", 0.45, "sit", "calm", "f", {"hold": "kalash"}]]},
+ {"cast": [["lalchi_vyapari", 0.5, "crouch", "surprised", "f", {"hold": "kalash"}]]},
+ {},
+ {"cast": [["lalchi_vyapari", 0.55, "walk", "happy", "r", {"to": 1.15}]]},
+ {"cast": [["imandar_vyapari", 1.1, "walk", "calm", "l", {"to": 0.6}], ["amma", 0.28, "stand", "calm", "r", {"hold": "kalash"}]]},
+ {"cast": [["imandar_vyapari", 0.6, "talk", "surprised", "l", {"hold": "kalash"}], ["amma", 0.3, "stand", "surprised", "r"]]},
+ {"cast": [["imandar_vyapari", 0.55, "stand", "happy", "l", {"hold": "coin"}], ["amma", 0.3, "cheer", "happy", "r"]], "sfx": [["coins", "पैसे"]]},
+ {}, {}, {}
+]}

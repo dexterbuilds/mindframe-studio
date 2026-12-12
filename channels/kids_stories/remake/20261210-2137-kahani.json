@@ -1,0 +1,8 @@
+{"patch": [
+ {"cast": [["milkha", 0.05, "run", "happy", "r", {"to": 0.9}]]},
+ {},
+ {"cast": [["milkha", 0.1, "run", "calm", "r", {"to": 0.85}]]},
+ {}, {}, {},
+ {"cast": [["milkha", 0.15, "run", "anxious", "r", {"to": 0.8}]]},
+ {}, {}, {}
+]}

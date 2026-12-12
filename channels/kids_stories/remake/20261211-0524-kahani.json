@@ -1,0 +1,11 @@
+{"patch": [
+ {"cast": [["raja", 0.6, "walk", "angry", "r", {"to": 1.15}], ["rani", 0.22, "stand", "sad", "r"]]},
+ {"cast": [["raja", 0.75, "talk", "happy", "l", {"hold": "book"}], ["rani", 0.25, "sit", "tired", "r"]]},
+ {},
+ {"cast": [["rani", 0.27, "talk", "sad", "r"], ["tenali", 0.73, "stroke_beard", "calm", "l"]]},
+ {"cast": [["tenali", 0.02, "walk", "happy", "r", {"to": 0.3, "hold": "pinch"}], ["raja", 0.78, "sit", "neutral", "l"]]},
+ {"cast": [["tenali", 0.27, "talk", "happy", "r", {"hold": "pinch"}], ["raja", 0.73, "sit", "surprised", "l"]]},
+ {}, {}, {},
+ {"cast": [["raja", 0.8, "walk", "happy", "l", {"to": 0.45}], ["rani", 0.2, "stand", "happy", "r"]]},
+ {}
+]}

@@ -1,0 +1,8 @@
+{"patch": [
+ {},
+ {"cast": [["chitrakar", 0.55, "point", "happy", "l"]]},
+ {"cast": [["raja", 0.5, "stroke_beard", "surprised", "f"]]},
+ {}, {},
+ {"cast": [["tenali", 0.05, "walk", "happy", "r", {"to": 0.45, "hold": "book"}]]},
+ {}, {}, {}, {}, {}
+]}

@@ -1,0 +1,11 @@
+{"patch": [
+ {"cast": [["bada_bhai", 0.35, "work", "angry", "r", {"hold": "rope"}], ["chhota_bhai", 0.65, "work", "tired", "l", {"hold": "rope"}]]},
+ {"cast": [["kisan_dada", 0.5, "stand", "sad", "f"], ["bada_bhai", 0.2, "point", "angry", "r"], ["chhota_bhai", 0.8, "point", "angry", "l"]]},
+ {},
+ {"cast": [["kisan_dada", 0.4, "work", "calm", "r", {"hold": "rope"}], ["bada_bhai", 0.7, "stand", "calm", "l"]]},
+ {"cast": [["kisan_dada", 0.45, "point", "happy", "r"], ["bada_bhai", 0.72, "stand", "surprised", "l", {"hold": "rope"}]]},
+ {"cast": [["bada_bhai", 0.35, "work", "angry", "r", {"hold": "rope"}], ["chhota_bhai", 0.65, "work", "tired", "l", {"hold": "rope"}]]},
+ {},
+ {"cast": [["bada_bhai", 0.35, "cheer", "surprised", "r"], ["chhota_bhai", 0.65, "cheer", "surprised", "l"]], "sfx": [["chop", "चटाक"]]},
+ {}, {}, {}
+]}

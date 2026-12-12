@@ -1,0 +1,11 @@
+{"patch": [
+ {"cast": [["birbal", 0.05, "walk", "happy", "r", {"to": 0.35}], ["akbar", 0.7, "stand", "surprised", "l"]]},
+ {"cast": [["akbar", 0.62, "point", "angry", "l"], ["birbal", 0.3, "stand", "sad", "r"]]},
+ {},
+ {"cast": [["akbar", 0.65, "sit", "sad", "l"], ["birbal", 0.4, "walk", "sad", "l", {"to": -0.2}]]},
+ {"cast": [["birbal", 0.05, "walk", "happy", "r", {"to": 0.4}], ["darbari", 0.75, "stand", "surprised", "l"]], "sfx": [["footsteps", "चले"]]},
+ {},
+ {},
+ {"cast": [["birbal", 0.45, "crouch", "happy", "f"]]},
+ {}, {}, {}
+]}

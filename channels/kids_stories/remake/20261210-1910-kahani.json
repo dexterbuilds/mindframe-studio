@@ -1,0 +1,10 @@
+{"patch": [
+ {},
+ {"sfx": [["coins", "पैसे"]]},
+ {"cast": [["kuan_seth", 0.62, "point", "angry", "l"], ["kuan_kisan", 0.05, "walk", "happy", "r", {"to": 0.3, "hold": "pot"}]]},
+ {},
+ {"cast": [["kuan_kisan", 0.05, "walk", "sad", "r", {"to": 0.35}], ["birbal", 0.68, "stand", "calm", "l"]]},
+ {}, {}, {}, {},
+ {"cast": [["kuan_kisan", 0.45, "crouch", "happy", "r"]], "props": [["bucket", 0.7]]},
+ {}
+]}

@@ -1,0 +1,11 @@
+{"patch": [
+ {"cast": [["golu", 0.3, "run", "happy", "r", {"to": 0.85}], ["didi", 0.2, "cheer", "happy", "r"]]},
+ {"cast": [["golu", 0.5, "sit", "surprised", "f"]], "sfx": [["thud", "धड़ाम"]]},
+ {"cast": [["golu", 0.5, "head_in_hands", "sad", "f"]]},
+ {},
+ {},
+ {"cast": [["golu", 0.2, "run", "anxious", "r", {"to": 0.6}], ["didi", 0.0, "run", "happy", "r", {"to": 0.4}]]},
+ {"cast": [["didi", 0.25, "stand", "happy", "r"], ["golu", 0.45, "run", "happy", "r", {"to": 0.9}]]},
+ {"cast": [["golu", 0.1, "run", "happy", "r", {"to": 0.85}]]},
+ {}, {}, {}
+]}

@@ -1,0 +1,8 @@
+{"patch": [
+ {},
+ {"cast": [["birbal", 0.4, "stroke_beard", "sad", "f"]]},
+ {"cast": [["akbar", 0.02, "walk", "happy", "r", {"to": 0.32}], ["birbal", -0.18, "walk", "calm", "r", {"to": 0.12}]], "props": [["camel", 0.7]]},
+ {}, {}, {},
+ {"cast": [["akbar", 0.5, "stroke_beard", "surprised", "f"]], "fx": ["thought_cloud"]},
+ {}, {}, {}
+]}

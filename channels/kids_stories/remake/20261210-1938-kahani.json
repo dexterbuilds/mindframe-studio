@@ -1,0 +1,9 @@
+{"patch": [
+ {},
+ {"cast": [["akbar", 0.5, "point", "happy", "f"]]},
+ {},
+ {"cast": [["darbari", 0.5, "stroke_beard", "anxious", "f"]]},
+ {},
+ {"cast": [["birbal", 0.05, "walk", "happy", "r", {"to": 0.4, "hold": "pot"}], ["akbar", 0.75, "stand", "surprised", "l"]], "sfx": [["thud", "बोरी"]]},
+ {}, {}, {}, {}, {}
+]}

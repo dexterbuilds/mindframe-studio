@@ -1,0 +1,10 @@
+{"patch": [
+ {"cast": [["seth", 0.68, "point", "calm", "l"], ["chilli", 0.3, "stand", "happy", "r", {"hold": "pot"}]]},
+ {"cast": [["seth", 0.68, "talk", "calm", "l", {"hold": "coin"}], ["chilli", 0.3, "stand", "happy", "r", {"hold": "pot"}]], "sfx": [["coins", "आने"]]},
+ {"place": "village", "cast": [["chilli", 0.0, "walk", "happy", "r", {"to": 0.55, "hold": "pot"}]]},
+ {"cast": [["chilli", 0.25, "walk", "happy", "r", {"to": 0.6, "hold": "pot"}]]},
+ {}, {}, {},
+ {"cast": [["chilli", 0.5, "crouch", "surprised", "f"]], "sfx": [["thud", "धड़ाम"], ["smash", "घड़ा"]]},
+ {"cast": [["seth", 0.7, "point", "angry", "l"], ["chilli", 0.32, "crouch", "sad", "r"]]},
+ {"cast": [["chilli", 0.2, "walk", "calm", "r", {"to": 0.7, "hold": "pot"}]]}
+]}

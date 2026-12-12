@@ -1,0 +1,6 @@
+{"patch": [
+ {}, {}, {}, {}, {}, {}, {},
+ {"cast": [["dadi", 0.5, "talk", "happy", "f", {"hold": "laddoo"}]], "props": [["laddoos", 0.78]]},
+ {"cast": [["golu", 0.38, "cheer", "happy", "r", {"hold": "laddoo"}], ["mummy", 0.68, "stand", "happy", "l", {"hold": "laddoo"}]], "props": [["laddoos", 0.52]]},
+ {"cast": [["golu", 0.45, "wave", "happy", "f", {"hold": "laddoo"}]]}
+]}

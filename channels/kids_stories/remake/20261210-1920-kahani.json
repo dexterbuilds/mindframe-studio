@@ -1,0 +1,10 @@
+{"patch": [
+ {"cast": [["musafir", 0.45, "crouch", "happy", "r"]]},
+ {"cast": [["musafir", 0.05, "walk", "tired", "r", {"to": 0.5}]]},
+ {"cast": [["musafir", 0.45, "crouch", "calm", "r"]]},
+ {"cast": [["gaonwala", 0.65, "talk", "surprised", "l"], ["musafir", 0.32, "crouch", "happy", "r"]]},
+ {},
+ {"cast": [["gaonwala", 0.0, "walk", "happy", "r", {"to": 0.3}], ["dadi", 1.05, "walk", "happy", "l", {"to": 0.72}]]},
+ {"cast": [["musafir", 0.5, "crouch", "happy", "f"]]},
+ {}, {}, {}, {}
+]}

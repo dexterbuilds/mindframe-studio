@@ -1,0 +1,12 @@
+{"patch": [
+ {"cast": [["akbar", 0.5, "stroke_beard", "happy", "f"]]},
+ {},
+ {"cast": [["akbar", 0.08, "walk", "happy", "r", {"to": 0.36}], ["darbari", -0.2, "walk", "neutral", "r", {"to": 0.1}], ["birbal", 1.12, "walk", "calm", "l", {"to": 0.78}]], "sfx": [["footsteps", "ले"]]},
+ {"cast": [["akbar", 0.68, "point", "happy", "l"], ["birbal", 0.3, "stroke_beard", "calm", "r"]]},
+ {"cast": [["darbari", 0.5, "cheer", "happy", "f", {"hold": "egg"}]]},
+ {"cast": [["birbal", 0.78, "walk", "calm", "l", {"to": 0.4, "walkAt": 0.45}]]},
+ {"cast": [["akbar", 0.7, "talk", "happy", "l"], ["birbal", 0.3, "stand", "calm", "r"]]},
+ {},
+ {"cast": [["akbar", 0.66, "cheer", "happy", "l"], ["darbari", 0.36, "cheer", "happy", "r", {"hold": "egg"}], ["birbal", 0.12, "wave", "happy", "r"]]},
+ {}
+]}

@@ -1,0 +1,11 @@
+{"patch": [
+ {},
+ {"cast": [["garib", 0.35, "breathe", "happy", "r"], ["halwai", 0.72, "stand", "neutral", "l"]], "props": [["pot_fire", 0.85], ["laddoos", 0.6]]},
+ {"cast": [["halwai", 0.62, "point", "angry", "l"], ["garib", 0.3, "stand", "surprised", "r"]]},
+ {"cast": [["halwai", 0.15, "walk", "angry", "r", {"to": 0.6}], ["garib", -0.08, "walk", "sad", "r", {"to": 0.3}]]},
+ {},
+ {"sfx": [["coins", "खनखनाई"]]},
+ {}, {}, {},
+ {"cast": [["garib", 0.66, "cheer", "happy", "l"], ["halwai", 0.3, "stand", "sad", "r"]]},
+ {}
+]}

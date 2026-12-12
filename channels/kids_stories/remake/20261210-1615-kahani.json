@@ -1,0 +1,10 @@
+{"patch": [
+ {},
+ {"cast": [["ghamandi_raja", 0.5, "point", "angry", "f"]]},
+ {},
+ {"cast": [["ghamandi_raja", 0.5, "stand", "surprised", "f", {"hold": "newspaper"}]]},
+ {"cast": [["ghamandi_raja", 0.5, "head_in_hands", "sad", "f", {"hold": "rope"}]]},
+ {}, {},
+ {"cast": [["yuvak", 0.02, "walk", "happy", "r", {"to": 0.35, "hold": "rope"}], ["ghamandi_raja", 0.68, "stand", "surprised", "l"]]},
+ {}, {}, {}
+]}

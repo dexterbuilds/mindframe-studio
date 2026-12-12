@@ -1,0 +1,10 @@
+{"patch": [
+ {"cast": [["mummy", 0.58, "work", "sad", "l", {"hold": "knife"}], ["golu", 0.25, "stand", "surprised", "r"]], "props": [["board", 0.8]], "sfx": [["chop", "रही"]]},
+ {"cast": [["golu", 0.35, "talk", "anxious", "r"], ["mummy", 0.65, "work", "sad", "l", {"hold": "knife"}]], "props": [["board", 0.85]]},
+ {},
+ {"cast": [["mummy", 0.5, "point", "happy", "f", {"hold": "onion"}]]},
+ {"cast": [["mummy", 0.5, "work", "calm", "r", {"hold": "knife"}]], "props": [["board", 0.75]], "sfx": [["chop", "काटते"]]},
+ {}, {}, {}, {},
+ {"cast": [["golu", 0.38, "stand", "happy", "r", {"hold": "onion"}], ["mummy", 0.62, "work", "happy", "l", {"hold": "knife"}]], "props": [["board", 0.85]]},
+ {}
+]}

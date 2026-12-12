@@ -1,0 +1,11 @@
+{"patch": [
+ {"cast": [["chintu", 0.35, "point", "surprised", "r"]], "props": [["laddoos", 0.7]]},
+ {"cast": [["mummy", 0.4, "point", "calm", "r"]], "props": [["laddoos", 0.72]]},
+ {"cast": [["mummy", 0.68, "talk", "angry", "l"], ["chintu", 0.3, "stand", "surprised", "r"]], "props": [["laddoos", 0.5]]},
+ {},
+ {"cast": [["chintu", 0.4, "crouch", "surprised", "r"]]},
+ {"cast": [["chintu", -0.05, "walk", "happy", "r", {"to": 0.65}]], "sfx": [["footsteps", "आँगन"]]},
+ {"cast": [["dadaji", 0.62, "sit", "calm", "l", {"hold": "newspaper"}], ["chintu", 0.0, "walk", "happy", "r", {"to": 0.28}]]},
+ {"cast": [["dadaji", 0.6, "cheer", "happy", "l", {"hold": "laddoo"}], ["chintu", 0.25, "stand", "surprised", "r"]]},
+ {}, {}, {}
+]}

@@ -1,0 +1,11 @@
+{"patch": [
+ {"sfx": [["chop", "काट"]]},
+ {"sfx": [["chop", "काटने"]]},
+ {},
+ {"cast": [["rahgir", 0.3, "point", "surprised", "r"], ["chilli", 0.7, "sit", "happy", "l", {"hold": "hammer"}]]},
+ {},
+ {"sfx": [["thud", "धड़ाम"]]},
+ {}, {},
+ {"cast": [["chilli", 0.05, "run", "happy", "r", {"to": 0.5}], ["rahgir", 0.6, "walk", "calm", "r", {"to": 0.9}]]},
+ {}, {}
+]}

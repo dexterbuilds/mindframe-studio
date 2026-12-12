@@ -1,0 +1,9 @@
+{"patch": [
+ {},
+ {"cast": [["ramanujan_kid", 0.45, "sit", "happy", "f", {"hold": "book"}]]},
+ {},
+ {"cast": [["ramanujan", 0.5, "sit", "sad", "f"]]},
+ {"cast": [["ramanujan", 0.42, "sit", "hopeful", "f", {"hold": "newspaper"}]]},
+ {"cast": [["hardy", 0.5, "talk", "surprised", "f", {"hold": "newspaper"}]]},
+ {}, {}, {}, {}
+]}

@@ -1,0 +1,12 @@
+{"patch": [
+ {"place": "palace", "cast": [["raja", 0.66, "point", "happy", "l"], ["tenali", 0.28, "stand", "surprised", "r"]], "props": [["crowd", 0.5]]},
+ {"place": "royal_chamber", "time": "night", "cast": [["raja", 0.5, "lie", "happy", "f"]], "props": [], "fx": ["thought_cloud", "sparkles"], "move": "push_in"},
+ {"place": "palace", "cast": [["raja", 0.62, "talk", "happy", "l", {"hold": "coin"}]], "props": [["chest", 0.25], ["crowd", 0.45]], "sfx": [["coins", "सिक्के"]]},
+ {"place": "village", "cast": [["tenali", 0.72, "stroke_beard", "anxious", "l"]], "props": [["crowd", 0.32], ["rocks", 0.12], ["hammer", 0.5]], "move": "pan_right"},
+ {"place": "palace", "cast": [["tenali", -0.1, "walk", "happy", "r", {"to": 0.42}], ["baba", -0.32, "walk", "neutral", "r", {"to": 0.18}], ["raja", 0.8, "stand", "neutral", "l"]], "sfx": [["footsteps", "आए"]], "move": "drift"},
+ {"cast": [["baba", 0.3, "point", "angry", "r"], ["raja", 0.72, "stand", "surprised", "l"]]},
+ {"cast": [["raja", 0.6, "talk", "surprised", "l"]], "fx": []},
+ {"cast": [["tenali", 0.3, "point", "happy", "r"], ["raja", 0.7, "stroke_beard", "surprised", "l"]]},
+ {"cast": [["tenali", 0.3, "cheer", "happy", "r", {"hold": "coin"}], ["raja", 0.7, "cheer", "happy", "l"]], "props": [["chest", 0.5]], "sfx": [["coins", "इनाम"]]},
+ {"place": "village", "time": "evening", "cast": [["tenali", 0.5, "wave", "happy", "f"]], "props": [["hammer", 0.2], ["rocks", 0.8]]}
+]}

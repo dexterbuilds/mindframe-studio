@@ -1,0 +1,11 @@
+{"patch": [
+ {"cast": [["sindhu_kid", 0.0, "walk", "hopeful", "r", {"to": 0.6, "hold": "bat"}]]},
+ {"cast": [["sindhu_kid", 0.45, "cheer", "happy", "f", {"hold": "bat"}]]},
+ {"cast": [["sindhu_kid", -0.05, "walk", "tired", "r", {"to": 0.6, "hold": "bat"}]]},
+ {"cast": [["sindhu_kid", 0.45, "sit", "tired", "f", {"hold": "book"}]]},
+ {"cast": [["sindhu_kid", 0.36, "cheer", "happy", "r", {"hold": "bat"}], ["gopichand", 0.72, "point", "happy", "l"]]},
+ {"cast": [["sindhu", 0.46, "work", "calm", "r", {"hold": "bat"}]]},
+ {}, {},
+ {"cast": [["sindhu_kid", 0.0, "walk", "hopeful", "r", {"to": 0.34}], ["sindhu", 0.68, "wave", "happy", "l"]]},
+ {}
+]}

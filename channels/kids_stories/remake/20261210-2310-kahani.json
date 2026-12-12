@@ -1,0 +1,7 @@
+{"patch": [
+ {}, {}, {},
+ {"cast": [["golu", 0.2, "run", "happy", "r", {"to": 0.85}], ["lal", 0.05, "run", "happy", "r", {"to": 0.5}]]},
+ {"cast": [["lal", 0.4, "sit", "sad", "f"], ["golu", 0.72, "stand", "surprised", "l"]], "sfx": [["thud", "गिर"]]},
+ {"cast": [["golu", 0.8, "run", "anxious", "l", {"to": 0.4}]]},
+ {}, {}, {}, {}, {}
+]}

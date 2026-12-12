@@ -1,0 +1,11 @@
+{"patch": [
+ {"cast": [["tenzing", 0.15, "walk", "hopeful", "r", {"to": 0.55, "hold": "rope"}]]},
+ {"cast": [["tenzing", 0.1, "walk", "calm", "r", {"to": 0.5, "hold": "pot"}]]},
+ {"cast": [["tenzing", 0.5, "head_in_hands", "sad", "f"]]},
+ {"cast": [["tenzing", 0.72, "walk", "sad", "l", {"to": 0.2}]]},
+ {},
+ {"cast": [["tenzing", 0.08, "walk", "hopeful", "r", {"to": 0.4, "hold": "rope"}], ["hillary", -0.15, "walk", "calm", "r", {"to": 0.15}]]},
+ {}, {},
+ {"cast": [["tenzing", 0.45, "crouch", "calm", "f", {"hold": "laddoo"}]]},
+ {}
+]}

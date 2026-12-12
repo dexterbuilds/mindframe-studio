@@ -1,0 +1,10 @@
+{"patch": [
+ {"cast": [["paniwala", 0.15, "walk", "calm", "r", {"to": 0.6, "hold": "pot"}]]},
+ {"cast": [["paniwala", 0.05, "walk", "calm", "r", {"to": 0.55, "hold": "pot"}]]},
+ {},
+ {"cast": [["paniwala", 0.1, "walk", "tired", "r", {"to": 0.6, "hold": "pot"}]]},
+ {},
+ {},
+ {"cast": [["paniwala", 0.1, "walk", "happy", "r", {"to": 0.6, "hold": "pot"}]]},
+ {}, {}, {}
+]}

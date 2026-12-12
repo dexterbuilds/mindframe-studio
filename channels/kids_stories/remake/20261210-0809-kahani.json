@@ -1,0 +1,9 @@
+{"patch": [
+ {"cast": [["akbar", 0.68, "stroke_beard", "surprised", "l"], ["birbal", 0.28, "point", "happy", "r"]]},
+ {}, {}, {}, {},
+ {"place": "corridor", "cast": [["birbal", 0.05, "walk", "happy", "r", {"to": 0.45}], ["akbar", -0.2, "walk", "calm", "r", {"to": 0.2}]], "sfx": [["footsteps", "ले"]]},
+ {"place": "corridor", "cast": [["birbal", 0.3, "point", "happy", "r"], ["akbar", 0.7, "stand", "calm", "l"]]},
+ {"place": "corridor", "cast": [["akbar", 0.5, "stroke_beard", "surprised", "f"]]},
+ {"place": "corridor"},
+ {}
+]}

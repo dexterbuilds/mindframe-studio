@@ -1,0 +1,9 @@
+{"patch": [
+ {"cast": [["lal", 0.05, "walk", "hopeful", "r", {"to": 0.6, "hold": "book"}]]},
+ {"cast": [["lal", 0.45, "stand", "sad", "f", {"hold": "book"}]]},
+ {},
+ {"cast": [["lal", 0.3, "run", "happy", "r", {"to": 1.15, "hold": "book"}]]},
+ {},
+ {"place": "village", "cast": [["lal", -0.05, "walk", "hopeful", "r", {"to": 0.6, "hold": "book"}]], "props": [], "fx": ["rain"]},
+ {}, {}, {}, {}
+]}

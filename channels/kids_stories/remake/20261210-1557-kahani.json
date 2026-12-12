@@ -1,0 +1,10 @@
+{"patch": [
+ {},
+ {"cast": [["teli", 0.0, "walk", "angry", "r", {"to": 0.3}], ["phalwala", 1.05, "walk", "angry", "l", {"to": 0.7}]]},
+ {"cast": [["teli", 0.4, "talk", "angry", "f", {"hold": "coin"}]], "sfx": [["coins", "सिक्कों"]]},
+ {"cast": [["phalwala", 0.6, "point", "angry", "l"]]},
+ {"cast": [["birbal", 0.45, "stroke_beard", "calm", "f"]]},
+ {},
+ {"cast": [["birbal", 0.45, "crouch", "calm", "r", {"hold": "coin"}]], "sfx": [["coins", "डाल"]]},
+ {}, {}, {}, {}
+]}

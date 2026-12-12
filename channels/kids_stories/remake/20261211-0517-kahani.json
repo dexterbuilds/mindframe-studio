@@ -1,0 +1,7 @@
+{"patch": [
+ {}, {}, {}, {}, {},
+ {"place": "storeroom", "cast": [["ginti_mantri", 0.35, "crouch", "calm", "r"]]},
+ {"place": "storeroom", "cast": [["ginti_mantri", 0.35, "crouch", "surprised", "r"]]},
+ {"place": "storeroom", "cast": [["ginti_mantri", 0.25, "head_in_hands", "anxious", "r"], ["shatranj_raja", 0.75, "stand", "surprised", "l"]]},
+ {}, {}, {}
+]}

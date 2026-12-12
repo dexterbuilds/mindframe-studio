@@ -1,0 +1,12 @@
+{"patch": [
+ {"cast": [["meena", 0.45, "stand", "happy", "f", {"hold": "kalash"}]], "sfx": [["coins", "सिक्का"]]},
+ {},
+ {},
+ {"cast": [["papa", 0.62, "talk", "happy", "l", {"hold": "coin"}], ["meena", 0.32, "stand", "happy", "r"]], "sfx": [["coins", "पैसे"]]},
+ {"cast": [["meena", 0.45, "stand", "happy", "f", {"hold": "kalash"}]], "sfx": [["clink", "टन"]]},
+ {"cast": [["meena", 0.45, "sit", "happy", "f", {"hold": "kalash"}]]},
+ {"cast": [["meena", 0.05, "walk", "happy", "r", {"to": 0.4}], ["papa", -0.15, "walk", "happy", "r", {"to": 0.15}]], "sfx": [["smash", "तोड़ी"]]},
+ {}, {},
+ {"cast": [["dadi", 0.1, "walk", "happy", "r", {"to": 0.6}]]},
+ {}
+]}

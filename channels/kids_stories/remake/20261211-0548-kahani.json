@@ -1,0 +1,12 @@
+{"patch": [
+ {},
+ {"cast": [["golu", 0.3, "sit", "calm", "r"], ["simran", 1.05, "run", "happy", "l", {"to": 0.68}]]},
+ {}, {},
+ {"cast": [["bauji", 0.12, "stand", "happy", "r"], ["golu", 0.8, "walk", "surprised", "l", {"to": 0.45}]]},
+ {},
+ {"cast": [["simran", 0.12, "cheer", "happy", "r", {"hold": "laddoo"}], ["golu", 0.42, "cheer", "happy", "l", {"hold": "laddoo"}]]},
+ {}, {},
+ {"cast": [["golu", 0.12, "cheer", "happy", "r", {"hold": "laddoo"}], ["simran", 0.42, "cheer", "happy", "l"]]},
+ {"cast": [["golu", 0.4, "talk", "happy", "r", {"hold": "laddoo"}], ["simran", 0.72, "stand", "happy", "l"]]},
+ {}
+]}

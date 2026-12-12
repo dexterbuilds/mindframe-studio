@@ -1,0 +1,11 @@
+{"patch": [
+ {},
+ {"cast": [["golu", 0.35, "stand", "surprised", "r", {"hold": "newspaper"}], ["rohan", 0.68, "sit", "calm", "l"]]},
+ {"cast": [["golu", 0.35, "stand", "calm", "r", {"hold": "newspaper"}], ["rohan", 0.7, "sit", "sad", "l"]]},
+ {}, {},
+ {"cast": [["rohan", 0.5, "sit", "happy", "f", {"hold": "book"}]]},
+ {"cast": [["golu", 0.45, "sit", "happy", "f", {"hold": "lamp"}]]},
+ {"cast": [["rohan", 0.5, "stand", "surprised", "f", {"hold": "lamp"}]]},
+ {"cast": [["rohan", 0.5, "cheer", "happy", "f", {"hold": "lamp"}]]},
+ {}, {}
+]}

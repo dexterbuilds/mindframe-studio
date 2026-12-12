@@ -1,0 +1,9 @@
+{"patch": [
+ {}, {}, {},
+ {"cast": [["bindu", 0.45, "crouch", "hopeful", "r"]], "props": [["bucket", 0.7]]},
+ {"cast": [["bindu", -0.05, "walk", "sad", "r", {"to": 0.25, "hold": "pot"}]]},
+ {"cast": [["bindu", 0.45, "stand", "sad", "f", {"hold": "pot"}]]},
+ {}, {},
+ {"cast": [["budha_raja", 0.62, "talk", "happy", "l"], ["bindu", 0.32, "stand", "surprised", "r", {"hold": "pot"}]]},
+ {}, {}
+]}
