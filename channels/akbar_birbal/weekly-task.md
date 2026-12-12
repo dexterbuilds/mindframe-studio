@@ -19,10 +19,12 @@ kids page's settings.
    options). If it is missing or empty, pick the option you judge strongest and say so in your report.
 4. Write the case (series/s<N>/build.py, N = next number) following every rule in SERIES_GUIDE.md: fair-play mystery,
    suspense + comedy, 6 parts, 135-148 words and <= 15 lines per part, <= 3 cast per part, engine vocabulary only,
-   approved voices only, Part 6 ends with 3 fresh case options. Run the build.
+   approved voices only, Part 6 ends with 3 fresh case options. **Every line's shot shows what the line says** (its
+   room, the walk/run, the action, the sounds it names: see "Show what the words say"). Run the build.
 5. Render all 6 parts with `--voice elevenlabs` (one at a time; wait while `pgrep -f render.mjs` shows a kids render).
-   Check every part: duration <= 88 s, `qc: OK`, and look at a contact sheet of frames. Fix the script and re-render
-   anything wrong. Nothing is done until you have looked at the frames.
+   Check every part: duration <= 88 s, `qc: OK`, and look at a frame from the middle of every line against its text.
+   Fix wrong shots and re-render with `--reuse-voice out/<that vid>`: ElevenLabs credits cost the owner money, so a
+   part is voiced ONCE; visual fixes never re-voice. Nothing is done until you have looked at the frames.
 6. Write series/s<N>/POSTING.md: per part the date (Tue-Sun of this week) at 20:00, a copy-paste caption (title line,
    2-line hook, the question, hashtags #akbarbirbal #birbal #mysterystory #hindistory + 1 case tag) and the pinned
    comment. Add the case to seasons.md. Delete next-case.txt if it existed.

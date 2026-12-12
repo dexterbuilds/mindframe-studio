@@ -3,7 +3,7 @@ import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import type {Actor, Beat, Plan} from '../../core/types';
 import {camera2d, camTransform, stageMetrics} from '../../core/camera2d';
-import {PLACES, bandX} from '../../core/world';
+import {PLACES, actorAt, bandXU} from '../../core/world';
 import {hash} from '../../core/util';
 import {Set2D, Seat, type Art} from './Set2D';
 import {Character2D} from './Character2D';
@@ -16,10 +16,13 @@ import {FONT} from '../../core/Overlays';
 import {spring, useCurrentFrame, useVideoConfig} from 'remotion';
 import {ActorFx, ScreenFx} from './Fx2D';
 import {brandSpot} from '../../core/Overlays';
+import {SoundWords} from './SoundWords';
 
-export const Scene2D: React.FC<{plan: Plan; beat: Beat; index: number; t: number; art: Art}> = ({plan, beat, index, t, art}) => {
+export const Scene2D: React.FC<{plan: Plan; beat: Beat; index: number; t: number; art: Art}> = ({plan, beat: beat0, index, t, art}) => {
+  // walking actors: everyone is drawn where they are at this moment
+  const beat = beat0.cast.some((a) => a.to !== undefined) ? {...beat0, cast: beat0.cast.map((a) => actorAt(a, beat0.start, beat0.end, t))} : beat0;
   const {W, H, vertical, ground, unit} = stageMetrics(plan);
-  const cam = camera2d(plan, beat, t);
+  const cam = camera2d(plan, beat0, t);
   const def = PLACES[beat.place] ?? PLACES.living_room;
   const HALF: Record<string, number> = {sofa: 48, bench: 36, armchair: 14, chair: 14, throne: 30};
   const seatUnder = (px: number) => def.items.some((i) => HALF[i.thing] && Math.abs(i.x * W - px) < HALF[i.thing] * unit);
@@ -36,7 +39,7 @@ export const Scene2D: React.FC<{plan: Plan; beat: Beat; index: number; t: number
   const id = `${index}`;
   // where an actor stands (or lies) and where their head is, in set space
   const spot = (a: Actor) => {
-    let x = bandX(a.x, W, vertical);
+    let x = bandXU(a.x, W, vertical);
     let lieY: number | undefined;
     if (a.pose === 'lie') {
       if (bed) {
@@ -89,7 +92,7 @@ export const Scene2D: React.FC<{plan: Plan; beat: Beat; index: number; t: number
                     words={plan.words}
                     prev={(() => {
                       const pa = same?.cast.find((b) => b.id === a.id);
-                      return pa && same ? {actor: pa, tEnd: same.end - same.start} : undefined;
+                      return pa && same ? {actor: actorAt(pa, same.start, same.end, same.end), tEnd: same.end - same.start} : undefined;
                     })()}
                     lookAt={talker && talker.id !== a.id ? Math.sign(spot(talker).x - x) : 0}
                   />
@@ -107,7 +110,7 @@ export const Scene2D: React.FC<{plan: Plan; beat: Beat; index: number; t: number
                     words={plan.words}
                     prev={(() => {
                       const pa = same?.cast.find((b) => b.id === a.id);
-                      return pa && same ? {actor: pa, tEnd: same.end - same.start} : undefined;
+                      return pa && same ? {actor: actorAt(pa, same.start, same.end, same.end), tEnd: same.end - same.start} : undefined;
                     })()}
                     lookAt={talker && talker.id !== a.id ? Math.sign(spot(talker).x - x) : 0}
                   />
@@ -168,6 +171,7 @@ export const Scene2D: React.FC<{plan: Plan; beat: Beat; index: number; t: number
           </div>
         );
       })()}
+      {beat.sfx?.length ? <SoundWords beat={beat} t={t} cam={cam} W={W} H={H} vertical={vertical} focusX={focus?.x} /> : null}
       {anime && (
         <AbsoluteFill
           style={{

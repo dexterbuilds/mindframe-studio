@@ -7,7 +7,7 @@ Each mood has its own key, chords and tempo; the bed crossfades when the mood ch
 import numpy as np
 import soundfile as sf
 
-from .common import log, run
+from .common import CHANNELS, ROOT, log, run
 
 SR = 44100
 NOTE = {"C": 0, "C#": 1, "D": 2, "D#": 3, "E": 4, "F": 5, "F#": 6, "G": 7, "G#": 8, "A": 9, "A#": 10, "B": 11}
@@ -112,6 +112,88 @@ def chime(f=880, dur=1.2):
     return ((np.sin(2 * np.pi * f * t) + 0.5 * np.sin(2 * np.pi * f * 1.5 * t)) * np.exp(-t * 4) * 0.06).astype(np.float32)
 
 
+# ---- story sound effects (beat["sfx"]): a recorded/generated file when the channel has one
+#      (channels/<ch>/sfx/<id>.mp3|wav, then assets/sfx/), else a small synthesised stand-in
+SFX_GAIN = {"anklet": 0.9, "growl": 0.8, "clink": 0.7, "coins": 0.75, "thud": 0.9, "creak": 0.6, "laugh": 0.7, "gasp": 0.6,
+            "footsteps": 0.45, "chop": 0.6, "knock": 0.7, "lock": 0.7}
+
+
+def _decode(path):
+    import subprocess
+
+    out = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True, check=True).stdout
+    return np.frombuffer(out, np.float32).copy()
+
+
+def _bell(rng, dur=0.35, lo=3000, hi=7500, n=6, decay=0.09):
+    t = np.arange(int(dur * SR)) / SR
+    x = np.zeros_like(t, dtype=np.float32)
+    for _ in range(n):
+        f = rng.uniform(lo, hi)
+        x += (np.sin(2 * np.pi * f * t + rng.uniform(0, 6.3)) * np.exp(-t / (decay * rng.uniform(0.6, 1.4)))).astype(np.float32)
+    return x / n
+
+
+def _thump(f=70, dur=0.35, noise=0.3, rng=None):
+    t = np.arange(int(dur * SR)) / SR
+    x = np.sin(2 * np.pi * f * t * (1 - 0.3 * t)) * np.exp(-t / 0.08)
+    if rng is not None:
+        x += rng.standard_normal(len(t)) * noise * np.exp(-t / 0.02)
+    return x.astype(np.float32)
+
+
+def _place(parts, total):
+    out = np.zeros(int(total * SR), np.float32)
+    for at, w in parts:
+        i = int(at * SR)
+        out[i : i + len(w)] += w[: max(0, len(out) - i)]
+    return out
+
+
+def synth_sfx(sid, rng):
+    if sid == "anklet":  # ghungroo: a shake of little bells on each of three slow steps
+        return _place([(k * 0.5 + j * 0.035, _bell(rng) * 0.6) for k in range(3) for j in range(5)], 1.6)
+    if sid == "clink":
+        return _bell(rng, 0.6, 1800, 5200, 5, 0.18)
+    if sid == "coins":
+        return _place([(rng.uniform(0, 1.2), _bell(rng, 0.4, 1800, 5200, 4, 0.12) * rng.uniform(0.4, 1)) for _ in range(16)], 1.8)
+    if sid == "thud":
+        return _place([(0, _thump(60, 0.5, 0.5, rng)), (0.12, _thump(50, 0.3, 0.2, rng) * 0.5)], 0.6)
+    if sid == "growl":
+        t = np.arange(int(1.4 * SR)) / SR
+        n = np.convolve(rng.standard_normal(len(t)), np.ones(220) / 220, mode="same") * 6
+        return (n * (0.6 + 0.4 * np.sin(2 * np.pi * 7 * t)) * np.minimum(1, t / 0.2) * np.minimum(1, (1.4 - t) / 0.4)).astype(np.float32)
+    if sid == "creak":
+        t = np.arange(int(1.0 * SR)) / SR
+        f = 320 + 120 * np.sin(2 * np.pi * 0.8 * t)
+        ph = np.cumsum(2 * np.pi * f / SR)
+        return (((ph / np.pi) % 2 - 1) * 0.25 * np.minimum(1, t / 0.1) * np.minimum(1, (1 - t) / 0.2)).astype(np.float32)
+    if sid == "footsteps":
+        return _place([(k * 0.45, _thump(90, 0.2, 0.4, rng) * 0.6) for k in range(4)], 1.9)
+    if sid in ("chop", "knock"):
+        return _place([(k * 0.28, _thump(240 if sid == "chop" else 160, 0.12, 0.6, rng)) for k in range(3 if sid == "chop" else 2)], 0.9)
+    if sid == "smash":  # a clay pot or glass breaking: a knock, a burst of shards, a few pieces landing
+        burst = [(rng.uniform(0, 0.08), _bell(rng, 0.3, 2500, 8000, 6, 0.05) * rng.uniform(0.5, 1)) for _ in range(10)]
+        bits = [(0.25 + rng.uniform(0, 0.5), _bell(rng, 0.15, 3000, 7000, 3, 0.03) * rng.uniform(0.2, 0.5)) for _ in range(6)]
+        return _place([(0, _thump(120, 0.25, 0.9, rng))] + burst + bits, 1.0)
+    if sid == "lock":
+        return _place([(0, _bell(rng, 0.2, 1500, 3500, 3, 0.03)), (0, _thump(300, 0.1, 0.5, rng))], 0.25)
+    return np.zeros(int(0.1 * SR), np.float32)  # laugh / gasp: only from a file
+
+
+def sfx_sound(cfg, sid, rng):
+    ch = (cfg.get("channel") or {}).get("niche") or ""
+    for d in ([CHANNELS / ch / "sfx"] if ch else []) + [ROOT / "assets" / "sfx"]:
+        for ext in ("wav", "mp3"):
+            f = d / f"{sid}.{ext}"
+            if f.exists():
+                try:
+                    return _decode(f)
+                except Exception as e:  # a broken file falls back to the stand-in
+                    log(f"sound: could not read {f.name}: {e}")
+    return synth_sfx(sid, rng)
+
+
 def _resample(x, sr_in):
     if sr_in == SR:
         return x
@@ -154,7 +236,25 @@ def mix(cfg, plan, voice_wav, out_wav, seed=1):
             i = int((b["start"] + 0.05) * SR)
             c = chime(rng.choice([784, 880, 988]))
             sfx[i : i + len(c)] += c[: n - i]
-    mixed = voice + m[:n] * gain + sfx * 0.6
+    # story sound effects, each once (a split beat repeats its list)
+    seen, story = set(), np.zeros(n, np.float32)
+    cache = {}
+    for b in plan["beats"]:
+        for e in b.get("sfx") or []:
+            key = (e["id"], round(e["t"], 2))
+            if key in seen:
+                continue
+            seen.add(key)
+            if e["id"] not in cache:
+                w = sfx_sound(cfg, e["id"], rng)
+                cache[e["id"]] = w / (np.max(np.abs(w)) or 1) * SFX_GAIN.get(e["id"], 0.6)
+            w = cache[e["id"]]
+            i = int(e["t"] * SR)
+            if 0 <= i < n:
+                story[i : i + len(w)] += w[: n - i]
+    if seen:
+        log(f"sound: {len(seen)} story sound effects")
+    mixed = voice + m[:n] * gain + sfx * 0.6 + story * 0.55
     fade = int(1.2 * SR)
     mixed[-fade:] *= np.linspace(1, 0, fade)
     stereo = np.stack([mixed, mixed], axis=1)

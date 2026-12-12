@@ -41,6 +41,15 @@ inbox/20270105-1230-raste-ka-patthar.json; reasons in drafts/short-form-v2/READM
    in at most 1 story in 3, worded differently each time: "tell / ask a friend", never "send" or "follow".
 8. No fixed phrases: rules 1, 6 and 7 are moves, not sentences to repeat (YouTube does not monetize templated
    storylines).
+9. Pictures show what the words say (owner, 2026-12-12). Every line gets its own shot of what that line describes:
+   - the room it names: kitchen, treasury, royal_kitchen, corridor, royal_chamber, storeroom and more
+     (prompts/director.md);
+   - the walk it describes: "to" plus "walkAt", so the person crosses the set and does not walk on the spot;
+   - the action, through the pose (work, run, crouch, point) and "hold" (lamp, book, pot, rope, knife, laddoo...);
+   - the sound it names, through "sfx", heard and drawn as a sound-word.
+   The motion pass (studio/motion.py, `motion_pass: true` in channel.yaml) adds a walk, sound or held object that a
+   line names and its shot left out. It is a safety net; write the shots yourself.
+   No ghost laugh, no growl or roar, nothing scary.
 
 ## Never
 Violence, fear, ghosts, death shown on screen, insults, body shaming, brands, adult themes, scary sounds, "follow or

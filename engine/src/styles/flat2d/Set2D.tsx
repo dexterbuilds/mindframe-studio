@@ -6,6 +6,9 @@
 import React from 'react';
 import type {Place, Prop, TimeOfDay} from '../../core/types';
 import {drawStoryThing} from '../kahani/storyThings';
+import {roomLights} from '../kahani/palaceRooms';
+
+const ROOMS = new Set<string>(['treasury', 'royal_kitchen', 'corridor', 'royal_chamber', 'storeroom']);
 import {PLACES, SKIES, type Item, type PlaceDef} from '../../core/world';
 import {hash, mix, shade} from '../../core/util';
 
@@ -610,7 +613,8 @@ export const Set2D: React.FC<{place: Place; time: TimeOfDay; W: number; H: numbe
       ))}
       {/* time-of-day light */}
       {p.time !== 'day' && <rect x={L} y={-p.H * 0.2} width={span} height={p.H * 1.4} fill={sky.tint} opacity={0.12} style={{mixBlendMode: 'multiply'}} />}
-      {p.time === 'night' && <rect x={L} y={-p.H * 0.2} width={span} height={p.H * 1.4} fill="#141b45" opacity={def.indoor ? 0.22 : 0.18} />}
+      {p.time === 'night' && <rect x={L} y={-p.H * 0.2} width={span} height={p.H * 1.4} fill="#141b45" opacity={def.indoor ? (kahani && ROOMS.has(p.place) ? 0.42 : 0.22) : 0.18} />}
+      {roomLights(c)}
     </g>
   );
 };

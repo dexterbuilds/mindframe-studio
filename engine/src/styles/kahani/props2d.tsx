@@ -207,7 +207,7 @@ function diya(c: PCtx, x: number, y: number, u: number) {
   );
 }
 
-function chest(c: PCtx, x: number, u: number, open: boolean) {
+function chest(c: PCtx, x: number, u: number, open: boolean, empty = false, gold = false) {
   const g = c.ground;
   return (
     <g stroke={c.ink} strokeWidth={c.sw * 0.8} strokeLinejoin="round">
@@ -215,8 +215,8 @@ function chest(c: PCtx, x: number, u: number, open: boolean) {
       <rect x={x - 24 * u} y={g - 26 * u} width={48 * u} height={26 * u} fill="#8b5a2b" />
       {open ? (
         <>
-          {Array.from({length: 6}).map((_, k) => (
-            <circle key={k} cx={x - 16 * u + k * 6.5 * u} cy={g - 27 * u - (k % 2) * 3 * u} r={5 * u} fill="#9e9e9e" />
+          {!empty && Array.from({length: 6}).map((_, k) => (
+            <circle key={k} cx={x - 16 * u + k * 6.5 * u} cy={g - 27 * u - (k % 2) * 3 * u} r={5 * u} fill={gold ? '#f4c430' : '#9e9e9e'} />
           ))}
           <path d={`M${x - 24 * u},${g - 26 * u} L${x - 28 * u},${g - 50 * u} L${x + 20 * u},${g - 50 * u} L${x + 24 * u},${g - 26 * u} Z`} fill="#a0693a" />
         </>
@@ -470,6 +470,142 @@ function bonfire(c: PCtx, x: number, u0: number) {
   );
 }
 
+/** a half-eaten red onion on the floor, glinting: a clue */
+function onionClue(c: PCtx, x: number, u: number) {
+  const g = c.ground + 6 * u;
+  const tw = (Math.sin(c.t * 4) + 1) / 2;
+  return (
+    <g stroke={c.ink} strokeWidth={c.sw * 0.8}>
+      <circle cx={x} cy={g - 9 * u} r={20 * u} fill="#fff3b0" opacity={0.22 + 0.1 * tw} stroke="none" />
+      <ellipse cx={x} cy={g + 1 * u} rx={12 * u} ry={3 * u} fill="#000" opacity={0.18} stroke="none" />
+      <path d={`M${x - 11 * u},${g - 2 * u} Q${x - 12 * u},${g - 17 * u} ${x},${g - 19 * u} Q${x + 12 * u},${g - 17 * u} ${x + 11 * u},${g - 2 * u} Q${x},${g + 2 * u} ${x - 11 * u},${g - 2 * u} Z`} fill="#9b2c55" />
+      <path d={`M${x + 2 * u},${g - 18 * u} A9,9 0 0 0 ${x + 11 * u},${g - 6 * u} L${x + 4 * u},${g - 8 * u} Z`} fill="#f7d6e4" />
+      <path d={`M${x + 4 * u},${g - 15 * u} A5,5 0 0 0 ${x + 9 * u},${g - 8 * u}`} fill="none" stroke="#d48bb0" strokeWidth={c.sw * 0.5} />
+      <line x1={x} y1={g - 19 * u} x2={x - 2 * u} y2={g - 25 * u} stroke="#6a994e" strokeWidth={2 * u} />
+      <path d={`M${x + 16 * u},${g - 24 * u} l${2 * u},${5 * u} l${5 * u},${2 * u} l${-5 * u},${2 * u} l${-2 * u},${5 * u} l${-2 * u},${-5 * u} l${-5 * u},${-2 * u} l${5 * u},${-2 * u} Z`} fill="#fffbe6" stroke="none" opacity={tw} />
+    </g>
+  );
+}
+
+/** white powder spilled on the floor with a trail of white footprints */
+function flourTrail(c: PCtx, x: number, u: number) {
+  const g = c.ground + 8 * u;
+  return (
+    <g stroke="none">
+      <path d={`M${x - 34 * u},${g} Q${x - 20 * u},${g - 7 * u} ${x},${g - 5 * u} Q${x + 24 * u},${g - 6 * u} ${x + 30 * u},${g + 1 * u} Q${x + 4 * u},${g + 6 * u} ${x - 34 * u},${g} Z`} fill="#fbfaf5" opacity={0.95} />
+      {Array.from({length: 14}).map((_, k) => (
+        <circle key={k} cx={x - 40 * u + hash(k) * 80 * u} cy={g - 3 * u + hash(k + 9) * 8 * u} r={(1 + hash(k + 3) * 2) * u} fill="#ffffff" />
+      ))}
+      {[0, 1, 2, 3].map((k) => (
+        <ellipse key={`f${k}`} cx={x + 46 * u + k * 22 * u} cy={g + (k % 2 ? 6 : 0) * u} rx={6 * u} ry={2.6 * u} fill="#f4f1ea" opacity={0.85 - k * 0.17} />
+      ))}
+    </g>
+  );
+}
+
+/** a kalash lying on its side, a heap of gold coins spilled out of it, and two onions */
+function coinsSpill(c: PCtx, x: number, u: number) {
+  const g = c.ground + 4 * u;
+  const pour = Math.min(1, c.tb / 0.8);
+  return (
+    <g stroke={c.ink} strokeWidth={c.sw * 0.7}>
+      {sh(c, x, 50 * u)}
+      <g transform={`rotate(-80 ${x - 26 * u} ${g - 12 * u})`}>
+        <ellipse cx={x - 26 * u} cy={g - 12 * u} rx={13 * u} ry={12 * u} fill="#c9a227" />
+        <rect x={x - 32 * u} y={g - 30 * u} width={12 * u} height={7 * u} fill="#b38b1e" />
+      </g>
+      {Array.from({length: 22}).map((_, k) => {
+        const a = hash(k + 2);
+        const cx = x - 10 * u + a * 56 * u * pour;
+        const cy = g - 2 * u - hash(k + 11) * 12 * u * (1 - Math.abs(a - 0.4));
+        return <ellipse key={k} cx={cx} cy={cy} rx={5 * u} ry={2.2 * u} fill={k % 3 ? '#f4c430' : '#ffd95a'} strokeWidth={c.sw * 0.4} />;
+      })}
+      {[0, 1].map((k) => {
+        const ox = x + (18 + k * 16) * u;
+        const oy = g - 6 * u;
+        return <path key={`o${k}`} d={`M${ox},${oy - 9 * u} Q${ox + 9 * u},${oy - 1 * u} ${ox},${oy + 6 * u} Q${ox - 9 * u},${oy - 1 * u} ${ox},${oy - 9 * u} Z`} fill="#9b2c55" />;
+      })}
+      {[0, 1, 2].map((k) => {
+        const on = (Math.sin(c.t * 4 + k * 2.1) + 1) / 2;
+        const sx = x + (k * 22 - 4) * u;
+        const sy = g - (16 + k * 3) * u;
+        return <path key={`s${k}`} d={`M${sx},${sy - 6 * u} L${sx + 1.6 * u},${sy - 1.6 * u} L${sx + 6 * u},${sy} L${sx + 1.6 * u},${sy + 1.6 * u} L${sx},${sy + 6 * u} L${sx - 1.6 * u},${sy + 1.6 * u} L${sx - 6 * u},${sy} L${sx - 1.6 * u},${sy - 1.6 * u} Z`} fill="#fffbe6" stroke="none" opacity={on} />;
+      })}
+    </g>
+  );
+}
+
+/** a low wooden chopping board with onions, cut rings and a knife */
+function board(c: PCtx, x: number, u: number) {
+  const g = c.ground + 2 * u;
+  return (
+    <g stroke={c.ink} strokeWidth={c.sw * 0.7}>
+      {sh(c, x, 30 * u)}
+      <rect x={x - 28 * u} y={g - 8 * u} width={56 * u} height={8 * u} rx={2 * u} fill="#c08552" />
+      {[-14, -2].map((dx) => (
+        <path key={dx} d={`M${x + dx * u},${g - 20 * u} Q${x + (dx + 8) * u},${g - 13 * u} ${x + dx * u},${g - 8 * u} Q${x + (dx - 8) * u},${g - 13 * u} ${x + dx * u},${g - 20 * u} Z`} fill="#9b2c55" />
+      ))}
+      {[10, 17].map((dx) => (
+        <ellipse key={dx} cx={x + dx * u} cy={g - 9.5 * u} rx={5 * u} ry={1.8 * u} fill="#f7d6e4" />
+      ))}
+      {[0, 1, 2, 3, 4, 5].map((k) => (
+        <circle key={`p${k}`} cx={x - 40 * u + hash(k) * 10 * u} cy={g - 2 * u - hash(k + 4) * 4 * u} r={2.4 * u} fill="#e9a6c4" />
+      ))}
+    </g>
+  );
+}
+
+/** a brass thaal piled with laddoos */
+function laddoos(c: PCtx, x: number, u: number) {
+  const g = c.ground - 46 * u;
+  return (
+    <g stroke={c.ink} strokeWidth={c.sw * 0.7}>
+      <rect x={x - 4 * u} y={g} width={8 * u} height={46 * u} fill="#7a4f2f" />
+      <ellipse cx={x} cy={c.ground} rx={16 * u} ry={3 * u} fill="#5a3a26" />
+      <ellipse cx={x} cy={g} rx={26 * u} ry={6 * u} fill="#d4a017" />
+      {[[-12, 0], [0, 0], [12, 0], [-6, -8], [6, -8], [0, -15]].map(([dx, dy], k) => (
+        <circle key={k} cx={x + dx * u} cy={g - 5 * u + dy * u} r={6.5 * u} fill="#f4a261" />
+      ))}
+    </g>
+  );
+}
+
+/** a square hawan kund with a fire, and a kalash with mango leaves beside it */
+function hawan(c: PCtx, x: number, u: number) {
+  const g = c.ground;
+  const f = 1 + 0.18 * Math.sin(c.t * 14);
+  return (
+    <g stroke={c.ink} strokeWidth={c.sw * 0.8}>
+      {sh(c, x, 40 * u)}
+      <circle cx={x} cy={g - 30 * u} r={40 * u * f} fill="#ff9f1c" opacity={0.2} stroke="none" />
+      <path d={`M${x - 30 * u},${g - 20 * u} L${x + 30 * u},${g - 20 * u} L${x + 24 * u},${g} L${x - 24 * u},${g} Z`} fill="#b5703c" />
+      {[0, 1, 2].map((k) => (
+        <rect key={k} x={x - 30 * u + k * 20 * u} y={g - 20 * u} width={20 * u} height={5 * u} fill={k % 2 ? '#d62828' : '#f4c430'} strokeWidth={c.sw * 0.4} />
+      ))}
+      <path d={`M${x - 18 * u},${g - 20 * u} Q${x - 12 * u},${g - 48 * u * f} ${x - 4 * u},${g - 30 * u} Q${x},${g - 62 * u * f} ${x + 6 * u},${g - 32 * u} Q${x + 12 * u},${g - 46 * u * f} ${x + 18 * u},${g - 20 * u} Z`} fill="#ff7b00" />
+      <path d={`M${x - 9 * u},${g - 20 * u} Q${x},${g - 42 * u * f} ${x + 9 * u},${g - 20 * u} Z`} fill="#ffd166" stroke="none" />
+      <ellipse cx={x + 44 * u} cy={g - 12 * u} rx={11 * u} ry={11 * u} fill="#c9a227" />
+      <rect x={x + 39 * u} y={g - 28 * u} width={10 * u} height={6 * u} fill="#b38b1e" />
+      {[-4, 0, 4].map((dx) => (
+        <path key={dx} d={`M${x + 44 * u + dx * u},${g - 28 * u} q${dx * u},${-6 * u} ${(dx * 2 + 1) * u},${-8 * u}`} fill="none" stroke="#2d6a4f" strokeWidth={2 * u} />
+      ))}
+    </g>
+  );
+}
+
+/** a big iron padlock and chain, as on a locked door */
+function bigLock(c: PCtx, x: number, u: number) {
+  const y = c.ground - 92 * u;
+  return (
+    <g stroke={c.ink} strokeWidth={c.sw * 0.9}>
+      <path d={`M${x - 10 * u},${y} L${x - 10 * u},${y - 12 * u} Q${x},${y - 26 * u} ${x + 10 * u},${y - 12 * u} L${x + 10 * u},${y}`} fill="none" stroke="#495057" strokeWidth={4 * u} />
+      <rect x={x - 15 * u} y={y - 2 * u} width={30 * u} height={26 * u} rx={4 * u} fill="#c9a227" />
+      <circle cx={x} cy={y + 9 * u} r={3.4 * u} fill="#2b2350" />
+      <rect x={x - 1.3 * u} y={y + 9 * u} width={2.6 * u} height={8 * u} fill="#2b2350" stroke="none" />
+    </g>
+  );
+}
+
 /** props in front of the set; `sky` props draw in a second pass so they cross over buildings */
 export const Props2D: React.FC<{props: Prop[]; W: number; H: number; ground: number; u: number; t: number; tb: number; dur: number; ink: string; sw: number; vertical: boolean; night: boolean}> = (p) => {
   const c: PCtx = p;
@@ -507,7 +643,21 @@ export const Props2D: React.FC<{props: Prop[]; W: number; H: number; ground: num
           case 'diya':
             return <g key={i}>{diya(c, x, p.ground, u)}</g>;
           case 'chest':
-            return <g key={i}>{chest(c, x, u, q.label === 'open')}</g>;
+            return <g key={i}>{chest(c, x, u, !!q.label && ['open', 'empty', 'gold'].includes(q.label), q.label === 'empty', q.label === 'gold')}</g>;
+          case 'onion':
+            return <g key={i}>{onionClue(c, x, u)}</g>;
+          case 'flour':
+            return <g key={i}>{flourTrail(c, x, u)}</g>;
+          case 'coins_spill':
+            return <g key={i}>{coinsSpill(c, x, u)}</g>;
+          case 'board':
+            return <g key={i}>{board(c, x, u)}</g>;
+          case 'laddoos':
+            return <g key={i}>{laddoos(c, x, u)}</g>;
+          case 'hawan':
+            return <g key={i}>{hawan(c, x, u)}</g>;
+          case 'lock':
+            return <g key={i}>{bigLock(c, x, u)}</g>;
           case 'bucket':
             return <g key={i}>{bucket(c, x, u)}</g>;
           case 'books':

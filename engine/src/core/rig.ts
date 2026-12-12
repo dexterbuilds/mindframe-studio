@@ -80,6 +80,39 @@ export function poseAngles(pose: Pose, t: number, tt: number, seed: number): Ang
       a.lift = -Math.abs(Math.cos(t * Math.PI * 2 * 0.9)) * 1.6;
       break;
     }
+    case 'run': {
+      const s = Math.sin(t * Math.PI * 2 * 1.8);
+      a.arm = [
+        [20 + s * 30, 70],
+        [20 - s * 30, 70],
+      ];
+      a.leg = [
+        [4 + s * 26, Math.max(0, -s) * 50],
+        [4 - s * 26, Math.max(0, s) * 50],
+      ];
+      a.lift = -Math.abs(Math.cos(t * Math.PI * 2 * 1.8)) * 3;
+      a.lean = 6;
+      break;
+    }
+    case 'crouch':
+      a.leg = [
+        [40, -80],
+        [40, -80],
+      ];
+      a.lift = 22;
+      a.arm = [
+        [40, 10],
+        [50, 10],
+      ];
+      a.lean = 10;
+      a.tilt = 8;
+      break;
+    case 'stroke_beard': {
+      const r = Math.sin(t * Math.PI * 2 * 1.6);
+      a.arm[1] = [-10 + r * 4, 150];
+      a.tilt = 6;
+      break;
+    }
     case 'sit':
       a.leg = [
         [12, -12],

@@ -158,10 +158,24 @@
    "cast": [
     {
      "id": "birbal",
-     "x": 0.5,
+     "x": 0.15,
      "pose": "stand",
      "expression": "calm",
+     "facing": "right"
+    },
+    {
+     "id": "akbar",
+     "x": 0.5,
+     "pose": "sit",
+     "expression": "neutral",
      "facing": "front"
+    },
+    {
+     "id": "mulla",
+     "x": 0.85,
+     "pose": "stand",
+     "expression": "neutral",
+     "facing": "left"
     }
    ],
    "shot": "wide",
@@ -187,14 +201,15 @@
    "cast": [
     {
      "id": "birbal",
-     "x": 0.3,
+     "x": 0.22,
      "pose": "talk",
      "expression": "calm",
-     "facing": "right"
+     "facing": "right",
+     "hold": "pinch"
     },
     {
      "id": "akbar",
-     "x": 0.68,
+     "x": 0.55,
      "pose": "sit",
      "expression": "neutral",
      "facing": "left"
@@ -222,9 +237,9 @@
     {
      "id": "akbar",
      "x": 0.5,
-     "pose": "talk",
+     "pose": "sit",
      "expression": "surprised",
-     "facing": "front"
+     "facing": "left"
     }
    ],
    "shot": "close",
@@ -246,10 +261,11 @@
    "cast": [
     {
      "id": "birbal",
-     "x": 0.5,
+     "x": 0.3,
      "pose": "point",
      "expression": "happy",
-     "facing": "front"
+     "facing": "right",
+     "hold": "pinch"
     }
    ],
    "shot": "close",
@@ -272,11 +288,25 @@
    "time": "day",
    "cast": [
     {
+     "id": "birbal",
+     "x": 0.15,
+     "pose": "stand",
+     "expression": "calm",
+     "facing": "right"
+    },
+    {
      "id": "akbar",
      "x": 0.5,
      "pose": "sit",
      "expression": "neutral",
      "facing": "front"
+    },
+    {
+     "id": "mulla",
+     "x": 0.85,
+     "pose": "stand",
+     "expression": "anxious",
+     "facing": "left"
     }
    ],
    "shot": "wide",
@@ -301,10 +331,10 @@
    "cast": [
     {
      "id": "mulla",
-     "x": 0.5,
-     "pose": "head_in_hands",
+     "x": 0.7,
+     "pose": "stroke_beard",
      "expression": "anxious",
-     "facing": "front"
+     "facing": "left"
     }
    ],
    "shot": "close",
@@ -317,7 +347,13 @@
     "speed_lines"
    ],
    "mood": "tense",
-   "cut": "cut"
+   "cut": "cut",
+   "sfx": [
+    {
+     "id": "gasp",
+     "at": 0.55
+    }
+   ]
   },
   {
    "line": 6,
@@ -326,15 +362,15 @@
    "cast": [
     {
      "id": "birbal",
-     "x": 0.3,
+     "x": 0.2,
      "pose": "point",
      "expression": "happy",
      "facing": "right"
     },
     {
      "id": "mulla",
-     "x": 0.7,
-     "pose": "stand",
+     "x": 0.8,
+     "pose": "stroke_beard",
      "expression": "anxious",
      "facing": "left"
     }
@@ -358,10 +394,10 @@
    "cast": [
     {
      "id": "mulla",
-     "x": 0.5,
-     "pose": "talk",
+     "x": 0.7,
+     "pose": "stroke_beard",
      "expression": "anxious",
-     "facing": "front"
+     "facing": "left"
     }
    ],
    "shot": "close",
@@ -383,10 +419,10 @@
    "cast": [
     {
      "id": "birbal",
-     "x": 0.5,
+     "x": 0.3,
      "pose": "point",
      "expression": "happy",
-     "facing": "front"
+     "facing": "right"
     }
    ],
    "shot": "close",
@@ -413,7 +449,7 @@
      "x": 0.5,
      "pose": "point",
      "expression": "angry",
-     "facing": "front"
+     "facing": "right"
     }
    ],
    "shot": "close",
@@ -437,10 +473,10 @@
    "cast": [
     {
      "id": "mulla",
-     "x": 0.5,
+     "x": 0.6,
      "pose": "stand",
      "expression": "anxious",
-     "facing": "front"
+     "facing": "left"
     }
    ],
    "shot": "medium",
@@ -465,14 +501,14 @@
    "cast": [
     {
      "id": "birbal",
-     "x": 0.3,
+     "x": 0.18,
      "pose": "stand",
      "expression": "calm",
      "facing": "right"
     },
     {
      "id": "mulla",
-     "x": 0.7,
+     "x": 0.82,
      "pose": "point",
      "expression": "angry",
      "facing": "left"
@@ -492,15 +528,22 @@
   },
   {
    "line": 12,
-   "place": "palace",
+   "place": "storeroom",
    "time": "day",
    "cast": [
     {
+     "id": "birbal",
+     "x": 0.3,
+     "pose": "crouch",
+     "expression": "surprised",
+     "facing": "right"
+    },
+    {
      "id": "mulla",
-     "x": 0.5,
-     "pose": "stand",
+     "x": 0.95,
+     "pose": "stroke_beard",
      "expression": "happy",
-     "facing": "front"
+     "facing": "left"
     }
    ],
    "shot": "wide",
@@ -512,12 +555,20 @@
    "props": [
     {
      "id": "chest",
-     "x": 0.82
+     "x": 0.55,
+     "label": "empty"
     }
    ],
    "fx": [],
    "mood": "mystery",
-   "cut": "cut"
+   "cut": "cut",
+   "sfx": [
+    {
+     "id": "creak",
+     "at": 0.05,
+     "x": 0.55
+    }
+   ]
   },
   {
    "line": 13,
@@ -526,14 +577,14 @@
    "cast": [
     {
      "id": "birbal",
-     "x": 0.3,
-     "pose": "stand",
+     "x": 0.18,
+     "pose": "stroke_beard",
      "expression": "calm",
      "facing": "right"
     },
     {
      "id": "mulla",
-     "x": 0.7,
+     "x": 0.85,
      "pose": "stand",
      "expression": "happy",
      "facing": "left"
@@ -549,7 +600,12 @@
      "कुएँ में?"
     ]
    },
-   "props": [],
+   "props": [
+    {
+     "id": "hawan",
+     "x": 0.5
+    }
+   ],
    "fx": [],
    "mood": "mystery",
    "cut": "cut"

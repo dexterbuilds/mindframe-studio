@@ -10,21 +10,28 @@ answered, the render cannot break and the picture follows the channel rules:
 
 import random
 
+from . import motion
 from .common import channel_cast, language, log, stable_seed
 
 PLACES = ["bedroom", "living_room", "kitchen", "office", "classroom", "cafe", "therapy_room", "park", "city_street", "rooftop", "beach", "forest", "bus_stop", "mind_space",
-          "village", "mountain", "palace", "cricket_ground", "launch_pad", "lake"]
+          "village", "mountain", "palace", "cricket_ground", "launch_pad", "lake",
+          "treasury", "royal_kitchen", "corridor", "royal_chamber", "storeroom"]
 TIMES = ["day", "evening", "night", "dawn"]
-POSES = ["stand", "sit", "walk", "lie", "hug_self", "head_in_hands", "breathe", "wave", "point", "phone", "talk", "cheer", "hug", "work"]
+POSES = ["stand", "sit", "walk", "lie", "hug_self", "head_in_hands", "breathe", "wave", "point", "phone", "talk", "cheer", "hug", "work", "run", "crouch", "stroke_beard"]
 EXPRS = ["neutral", "happy", "sad", "anxious", "calm", "surprised", "tired", "angry", "hopeful"]
 SHOTS = ["wide", "medium", "close"]
 MOVES = ["static", "push_in", "pull_out", "pan_left", "pan_right", "drift"]
 FX = ["rain", "snow", "sparkles", "petals", "dust", "thought_cloud", "heart_glow", "storm_cloud", "speed_lines", "light_rays"]
 OVERLAYS = ["none", "title", "keypoint", "breath", "quote", "list", "stat"]
 PROPS = ["coin", "stumps", "bat", "ball", "newspapers", "birds", "rocket", "airplane", "hammer", "rocks", "pot_fire", "diya", "chest", "bucket", "books",
-         "trophy", "crowd", "plants", "stars", "cart", "chalk_line", "camel", "kite", "bonfire", "pass"]
+         "trophy", "crowd", "plants", "stars", "cart", "chalk_line", "camel", "kite", "bonfire", "pass",
+         "onion", "flour", "coins_spill", "board", "laddoos", "hawan", "lock"]
 STYLES = ["2d", "anime", "3d", "toon", "kahani"]
-HOLDS = ["bat", "hammer", "newspaper", "coin", "rope", "book", "pot", "javelin", "egg"]
+HOLDS = ["bat", "hammer", "newspaper", "coin", "rope", "book", "pot", "javelin", "egg",
+         "lamp", "onion", "knife", "kalash", "kalash_tip", "pinch", "laddoo"]
+SFX = ["anklet", "growl", "clink", "coins", "thud", "creak", "laugh", "gasp", "footsteps", "chop", "knock", "lock", "smash"]
+LIE_OK = ("bedroom", "park", "beach", "living_room", "mind_space", "village", "forest",
+          "palace", "treasury", "royal_kitchen", "corridor", "royal_chamber", "storeroom")
 MOODS = ["calm", "hopeful", "tense", "sad", "upbeat", "mystery"]
 CUTS = ["cut", "fade", "wipe"]
 
@@ -39,7 +46,7 @@ SYN = {
     "full": "wide", "establishing": "wide", "zoom_in": "push_in", "dolly_in": "push_in", "zoom_out": "pull_out", "dolly_out": "pull_out",
     "pan": "pan_right", "hold": "static", "sparkle": "sparkles", "hearts": "heart_glow", "cloud": "thought_cloud", "thoughts": "thought_cloud",
     "dissolve": "fade", "crossfade": "fade", "slide": "wipe",
-    "court": "palace", "darbar": "palace", "fort": "palace", "hill": "mountain", "hills": "mountain", "river": "lake", "pond": "lake",
+    "court": "palace", "darbar": "palace", "khazana": "treasury", "vault": "treasury", "rasoi": "royal_kitchen", "hallway": "corridor", "hall": "corridor", "shayankaksh": "royal_chamber", "store": "storeroom", "fort": "palace", "hill": "mountain", "hills": "mountain", "river": "lake", "pond": "lake",
     "stadium": "cricket_ground", "ground": "cricket_ground", "maidan": "cricket_ground", "rocket_site": "launch_pad", "gaon": "village",
     "farm": "village", "hammering": "work", "digging": "work", "working": "work", "pulling": "work", "number": "stat", "big_number": "stat",
     "newspaper": "newspapers", "paper": "newspapers", "bird": "birds", "plane": "airplane", "box": "chest", "lamp": "diya", "star": "stars",
@@ -62,7 +69,7 @@ def pick(v, allowed, default):
 
 
 LOOK_KEYS = {"skin", "hair", "hairStyle", "top", "bottom", "accent", "body", "height", "glasses", "beard", "head", "outfit", "mustache", "bindi", "earrings",
-             "hat", "kid", "pattern"}
+             "hat", "kid", "pattern", "anklets", "ghost"}
 
 
 def looks(script, seed, fixed=None):
@@ -130,6 +137,46 @@ def _overlay(o, beat_len):
     return out
 
 
+def _num(v, lo, hi):
+    try:
+        return min(hi, max(lo, float(v)))
+    except (TypeError, ValueError):
+        return None
+
+
+def _walk(a, x):
+    """a walk across the set: 'to' (end x; past 0..1 enters/leaves the frame) and 'walkAt' (start, fraction of the
+    beat). A 'walk' or 'run' with a side facing and no 'to' walks 0.3 that way instead of on the spot."""
+    to = _num(a.get("to"), -0.35, 1.35)
+    pose = a.get("pose")
+    if to is None and pose in ("walk", "run") and a.get("facing") in ("left", "right"):
+        to = min(0.98, max(0.02, x + (0.3 if a["facing"] == "right" else -0.3)))
+    if to is None or abs(to - x) < 0.01:
+        return {}
+    out = {"to": round(to, 3)}
+    at = _num(a.get("walkAt"), 0, 0.9)
+    if at:
+        out["walkAt"] = round(at, 3)
+    return out
+
+
+def _sfx(raw, start, end, xs):
+    """sound effects of one line: [{"id", "at": 0..1 of the line, "x"?, "word"?}] -> absolute times"""
+    out = []
+    for q in raw if isinstance(raw, list) else []:
+        if not isinstance(q, dict) or q.get("id") not in SFX:
+            continue
+        at = _num(q.get("at"), 0, 1)
+        e = {"id": q["id"], "t": round(start + (0.2 if at is None else at) * max(0.1, end - start), 3)}
+        x = _num(q.get("x"), -0.2, 1.2)
+        if x is not None:
+            e["x"] = x
+        if isinstance(q.get("word"), str):
+            e["word"] = q["word"][:24]
+        out.append(e)
+    return out[:4]
+
+
 def _actors(raw, cast_ids, speaker, place, rng):
     seen, actors = set(), []
     for a in raw if isinstance(raw, list) else []:
@@ -140,6 +187,9 @@ def _actors(raw, cast_ids, speaker, place, rng):
             x = min(1.0, max(0.0, float(a.get("x", 0.5))))
         except (TypeError, ValueError):
             x = 0.5
+        if a.get("to") is not None:  # a walk may start outside the frame
+            x = _num(a.get("x", 0.5), -0.35, 1.35)
+            x = 0.5 if x is None else x
         actors.append(
             {
                 "id": a["id"],
@@ -150,6 +200,7 @@ def _actors(raw, cast_ids, speaker, place, rng):
                 "talking": False,
             }
             | ({"hold": a["hold"]} if a.get("hold") in HOLDS else {})
+            | _walk(a, x)
         )
     if speaker in cast_ids and speaker not in seen:
         actors.insert(0, {"id": speaker, "x": 0.5, "pose": "talk", "expression": "neutral", "facing": "front", "talking": True})
@@ -157,10 +208,11 @@ def _actors(raw, cast_ids, speaker, place, rng):
         actors = [{"id": cast_ids[0], "x": 0.5, "pose": "stand", "expression": "neutral", "facing": "front", "talking": False}]
     actors = actors[:3]
     # spacing: spread evenly if any two are closer than 0.25
-    xs = sorted(a["x"] for a in actors)
+    still = [a for a in actors if "to" not in a]  # walkers keep their path
+    xs = sorted(a["x"] for a in still)
     if any(b - a < 0.25 for a, b in zip(xs, xs[1:])):
-        slots = {1: [0.5], 2: [0.3, 0.72], 3: [0.18, 0.5, 0.82]}[len(actors)]
-        for a, x in zip(sorted(actors, key=lambda a: a["x"]), slots):
+        slots = {1: [0.5], 2: [0.3, 0.72], 3: [0.18, 0.5, 0.82]}[len(still)]
+        for a, x in zip(sorted(still, key=lambda a: a["x"]), slots):
             a["x"] = x
     # two people hugging stand inside each other's reach, facing in (spread apart, it reads as two self-hugs)
     huggers = sorted((a for a in actors if a["pose"] == "hug"), key=lambda a: a["x"])
@@ -177,7 +229,7 @@ def _actors(raw, cast_ids, speaker, place, rng):
         a["talking"] = a["id"] == speaker
         if a["pose"] == "hug" and len(actors) < 2:
             a["pose"] = "hug_self"
-        if a["pose"] == "lie" and place not in ("bedroom", "park", "beach", "living_room", "mind_space", "village", "forest"):
+        if a["pose"] == "lie" and place not in LIE_OK:
             a["pose"] = "sit"
         if len(actors) > 1 and a["facing"] == "front" and a["talking"]:
             a["facing"] = "right" if a["x"] < 0.5 else "left"
@@ -223,6 +275,8 @@ def frame_for(cfg, seconds):
 def compile_plan(cfg, script, words, shots, style, vid):
     rng = random.Random(stable_seed(vid, "compile"))
     lines = words["lines"]
+    if cfg.get("motion_pass"):  # show what each line says (studio/motion.py)
+        shots = motion.apply(shots, lines)
     cast = looks(script, vid, channel_cast(cfg))
     cast_ids = [c["id"] for c in cast]
     endcard_s = 4.0
@@ -278,6 +332,9 @@ def compile_plan(cfg, script, words, shots, style, vid):
         props = _props(s.get("props"), place)
         if props:
             beat["props"] = props
+        sfx = _sfx(s.get("sfx"), ln["start"], ln["end"], [a["x"] for a in actors])
+        if sfx:
+            beat["sfx"] = sfx
         bub = " ".join(str(s.get("bubble") or "").split())
         if bub and speaker in cast_ids:  # a bubble belongs to the character speaking this line
             beat["bubble"] = bub if len(bub) <= 44 else bub[:44].rsplit(" ", 1)[0] + "…"

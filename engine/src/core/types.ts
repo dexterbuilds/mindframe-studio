@@ -24,7 +24,13 @@ export type Place =
   | 'palace'
   | 'cricket_ground'
   | 'launch_pad'
-  | 'lake';
+  | 'lake'
+  // palace inner rooms
+  | 'treasury'
+  | 'royal_kitchen'
+  | 'corridor'
+  | 'royal_chamber'
+  | 'storeroom';
 
 export type TimeOfDay = 'day' | 'evening' | 'night' | 'dawn';
 
@@ -42,7 +48,10 @@ export type Pose =
   | 'talk'
   | 'cheer'
   | 'hug'
-  | 'work'; // hammering / pulling / digging: one arm swings up and strikes down
+  | 'work' // hammering / pulling / digging: one arm swings up and strikes down
+  | 'run' // a fast run: long strides, pumping arms, leaning in (give the actor a `to` to cross the set)
+  | 'crouch' // bent down low, hands reaching to the floor (picking something up, hiding, peering)
+  | 'stroke_beard'; // one hand rubbing the chin/beard (thinking, or a guilty brush)
 
 export type Expression =
   | 'neutral'
@@ -98,7 +107,14 @@ export type PropId =
   | 'camel' // walks slowly to the right
   | 'kite' // flown from the hand of the actor at this x; label 'cut' = string cut, it drifts away; 'many' = more kites in the sky
   | 'bonfire' // a big festival bonfire (Lohri) with rising sparks
-  | 'pass'; // not drawn: tells the mountain set to show the path cut clean through
+  | 'pass' // not drawn: tells the mountain set to show the path cut clean through
+  | 'onion' // a (half-eaten) onion lying on the floor, a glinting clue
+  | 'flour' // white powder spilled on the floor with footprints in it, a clue
+  | 'coins_spill' // a tipped-over kalash with gold coins pouring out (and two onions)
+  | 'board' // a chopping board with onions and a knife
+  | 'laddoos' // a brass plate piled with laddoos
+  | 'hawan' // a square hawan kund with flames and a kalash beside it
+  | 'lock'; // a big padlock on a door (someone locked in) // not drawn: tells the mountain set to show the path cut clean through
 
 export type Prop = {id: PropId; x: number; s?: number; label?: string};
 
@@ -125,6 +141,8 @@ export type Look = {
   hat?: 'none' | 'crown' | 'turban' | 'cap' | 'gamchha';
   kid?: boolean; // a child: shorter, bigger head
   pattern?: 'plain' | 'checks' | 'stripes';
+  anklets?: boolean; // silver ghungroo anklets that jingle when the feet move
+  ghost?: boolean; // a pale glow and a hovering sway (a 'ghost' in a white sheet of flour)
 };
 
 export type CastMember = {id: string; name: string; look: Look};
@@ -139,8 +157,34 @@ export type Actor = {
   /** absolute seconds this actor's mouth moves (the words they speak in this beat) */
   speech?: Array<[number, number]>;
   /** kahani style: an object in the hand (pose 'work' holds a hammer unless told otherwise) */
-  hold?: 'bat' | 'hammer' | 'newspaper' | 'coin' | 'rope' | 'book' | 'pot' | 'javelin' | 'egg';
+  hold?: Hold;
+  /** walks (or runs, with pose 'run') from x to this x during the beat; values past 0..1 enter/leave the frame */
+  to?: number;
+  /** when the walk starts, as a fraction of the beat (default 0) */
+  walkAt?: number;
 };
+
+export type Hold =
+  | 'bat'
+  | 'hammer'
+  | 'newspaper'
+  | 'coin'
+  | 'rope'
+  | 'book'
+  | 'pot' // a matka balanced on the head
+  | 'javelin'
+  | 'egg'
+  | 'lamp' // a lit diya carried in the hand
+  | 'onion' // a half-eaten onion
+  | 'knife' // a kitchen knife (with pose 'work' it chops)
+  | 'kalash' // a brass kalash hugged at the chest
+  | 'kalash_tip' // a kalash tipped upside down, coins pouring out
+  | 'pinch' // a pinch of white powder on the fingertips
+  | 'laddoo'; // a laddoo
+
+/** a sound effect at an absolute time; 2D styles also draw its sound-word (छन! खन! धड़ाम!) */
+export type SfxId = 'anklet' | 'growl' | 'clink' | 'coins' | 'thud' | 'creak' | 'laugh' | 'gasp' | 'footsteps' | 'chop' | 'knock' | 'lock' | 'smash';
+export type Sfx = {id: SfxId; t: number; x?: number; word?: string};
 
 /** stat = a label (text) over one big value (items[0]), e.g. "बाईस साल" / "₹1" */
 export type Overlay = {kind: OverlayKind; text?: string; items?: string[]};
@@ -162,6 +206,8 @@ export type Beat = {
   props?: Prop[];
   /** kahani style: show the spoken line in a speech bubble over the speaker (dialogue beats) */
   bubble?: string;
+  /** sound effects in this beat (absolute seconds) */
+  sfx?: Sfx[];
 };
 
 export type Plan = {

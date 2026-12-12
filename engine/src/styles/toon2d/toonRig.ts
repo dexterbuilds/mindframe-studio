@@ -147,6 +147,46 @@ export function toonPose(pose: Pose, b: Body, t: number, tt: number, seed: numbe
       p.lean = d * 1.6;
       break;
     }
+    case 'run': {
+      // long strides, knees high, arms pumping, leaning into the run
+      const w = tt * Math.PI * 2 * 2.6;
+      const s = Math.sin(w);
+      hipY = -b.leg + 1.5 - Math.abs(Math.cos(w)) * 3;
+      p.hipY = hipY;
+      p.feet = [
+        {x: -3 + d * s * 9, y: -Math.max(0, s) * 9},
+        {x: 3 - d * s * 9, y: -Math.max(0, -s) * 9},
+      ];
+      p.hands = [
+        {x: -(b.sw + 1) - d * s * 8, y: hipY - 8 - Math.max(0, d * s) * 6},
+        {x: b.sw + 1 + d * s * 8, y: hipY - 8 - Math.max(0, -d * s) * 6},
+      ];
+      p.lean = d * 5;
+      p.tilt = d * 6;
+      break;
+    }
+    case 'crouch': {
+      // squatting low, reaching to the floor in front
+      hipY = -b.leg * 0.55;
+      p.hipY = hipY;
+      p.feet = [{x: -7, y: 0}, {x: 7, y: 0}];
+      const reach = Math.sin(tt * 1.6 + seed) * 1.2;
+      p.hands = mirror([{x: b.sw + 4, y: hipY + 2}, {x: b.sw + 13 + reach, y: -3}], d);
+      p.lean = d * 5;
+      p.tilt = d * 8;
+      p.nod = 2.5;
+      p.gaze = -1;
+      break;
+    }
+    case 'stroke_beard': {
+      // the near hand at the chin, rubbing up and down; the other on the hip
+      const r = Math.sin(tt * Math.PI * 2 * 1.6);
+      p.hands = mirror([{x: b.sw + 1, y: hipY - 2}, {x: b.R * 0.35, y: ny() - b.R * 0.05 + r * 2.4}], d);
+      p.tilt = d * 4 + r * 0.6;
+      p.nod = 0.6;
+      p.gaze = 0.3;
+      break;
+    }
     case 'sit':
       hipY = -34;
       p.hipY = hipY;

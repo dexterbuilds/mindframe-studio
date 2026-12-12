@@ -12,6 +12,8 @@
 """
 
 import argparse
+import pathlib
+import shutil
 import datetime as dt
 import json
 import os
@@ -43,6 +45,19 @@ def gh_output(**kv):
                 f.write(f"{k}={v}\n")
 
 
+def reuse_voice(src, script, work):
+    """copy voice.wav + words.json from an earlier run of the SAME lines (new shots, no new TTS: paid voices cost money)"""
+    src = pathlib.Path(src)
+    old = json.loads((src / "script.json").read_text())
+    key = lambda s: [(ln.get("speaker"), ln.get("text")) for ln in s["lines"]]  # noqa: E731
+    if key(old) != key(script):
+        raise SystemExit(f"--reuse-voice {src}: the lines changed, so the old voice doesn't fit (re-voice instead)")
+    shutil.copy(src / "voice.wav", work / "voice.wav")
+    shutil.copy(src / "words.json", work / "words.json")
+    log(f"voice: reused {src.name} (no TTS calls)")
+    return json.loads((work / "words.json").read_text())
+
+
 def prepare(cfg, args):
     now = dt.datetime.now(dt.UTC)
     seed = common.stable_seed(now.isoformat())
@@ -69,7 +84,7 @@ def prepare(cfg, args):
     if probs:
         raise SystemExit(f"script failed the safety gate: {probs}")
     common.write_json(work / "script.json", script)
-    words = voice.synth(cfg, script, work, engine=args.voice)
+    words = reuse_voice(args.reuse_voice, script, work) if args.reuse_voice else voice.synth(cfg, script, work, engine=args.voice)
     shots, dinfo = director.plan(cfg, sess, script, style, seed)
     plan = compiler.compile_plan(cfg, script, words, shots, style, vid)
     bad = compiler.check(plan)
@@ -201,6 +216,7 @@ def main(argv):
     ap.add_argument("--voice", default="auto", choices=["auto", "elevenlabs", "gemini", "parler", "edge", "kokoro", "fake"])
     ap.add_argument("--channel", default=None, help="channels/<name>/channel.yaml on top of config.yaml (or set CHANNEL)")
     ap.add_argument("--no-judge", action="store_true")
+    ap.add_argument("--reuse-voice", default=None, help="out/<vid> of an earlier run with the same lines: reuse its voice (no TTS)")
     ap.add_argument("--vid")
     ap.add_argument("--range")
     args = ap.parse_args(argv)
