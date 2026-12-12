@@ -1,5 +1,5 @@
 import type {Beat, Plan} from './types';
-import {bandX} from './world';
+import {actorAt, bandX, bandXU} from './world';
 import {clamp, lerp, smooth} from './util';
 import {toonHeadY} from '../styles/toon2d/toonRig';
 import {kahaniHeadY} from '../styles/kahani/CharacterKahani';
@@ -18,7 +18,8 @@ export function stageMetrics(plan: Plan) {
 
 const ZOOM = {wide: 1, medium: 1.55, close: 2.45};
 
-export function camera2d(plan: Plan, beat: Beat, t: number): Cam {
+export function camera2d(plan: Plan, beat0: Beat, t: number): Cam {
+  const beat = beat0.cast.some((a) => a.to !== undefined) ? {...beat0, cast: beat0.cast.map((a) => actorAt(a, beat0.start, beat0.end, t))} : beat0;
   const {W, H, vertical, ground, unit} = stageMetrics(plan);
   const p = smooth(t, beat.start, beat.end);
   const focus = beat.cast.find((a) => a.id === beat.focus) ?? beat.cast[0];
@@ -27,7 +28,9 @@ export function camera2d(plan: Plan, beat: Beat, t: number): Cam {
   let cx = W / 2;
   let cy = H / 2;
   if (beat.shot !== 'wide' && focus) {
-    const ax = bandX(focus.x, W, vertical);
+    // a walker crosses the frame: the camera holds the middle of the walk and only half-follows
+    const raw = beat0.cast.find((a) => a.id === focus.id);
+    const ax = raw && raw.to !== undefined ? lerp(bandXU((clamp(raw.x, 0, 1) + clamp(raw.to, 0, 1)) / 2, W, vertical), clamp(bandXU(focus.x, W, vertical), 0, W), 0.4) : clamp(bandXU(focus.x, W, vertical), 0, W);
     const lying = focus.pose === 'lie';
     cx = ax;
     const look = plan.style === 'toon' || plan.style === 'kahani' ? plan.cast.find((c) => c.id === focus.id)?.look : undefined;

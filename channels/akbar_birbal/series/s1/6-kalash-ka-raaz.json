@@ -90,6 +90,32 @@
     "height": 1.1,
     "glasses": false
    }
+  },
+  {
+   "id": "bhola",
+   "name": "Bhola",
+   "gender": "male",
+   "role": "royal cook, short and round, scared of ghosts",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "hairStyle": "bald",
+    "hair": "#1f1a24",
+    "skin": "#a66e4a",
+    "top": "#f2d16b",
+    "outfit": "shirt",
+    "bottom": "#3d405b",
+    "accent": "#d62828",
+    "hat": "gamchha",
+    "mustache": true,
+    "beard": false,
+    "body": "round",
+    "height": 0.92,
+    "glasses": false
+   }
   }
  ],
  "lines": [
@@ -158,10 +184,18 @@
    "cast": [
     {
      "id": "birbal",
-     "x": 0.5,
-     "pose": "stand",
+     "x": 0.15,
+     "pose": "stroke_beard",
      "expression": "calm",
-     "facing": "front"
+     "facing": "right"
+    },
+    {
+     "id": "mulla",
+     "x": 0.85,
+     "pose": "stand",
+     "expression": "anxious",
+     "facing": "left",
+     "hold": "kalash"
     }
    ],
    "shot": "wide",
@@ -172,8 +206,8 @@
    },
    "props": [
     {
-     "id": "pot_fire",
-     "x": 0.82
+     "id": "hawan",
+     "x": 0.45
     }
    ],
    "fx": [],
@@ -187,14 +221,14 @@
    "cast": [
     {
      "id": "birbal",
-     "x": 0.3,
+     "x": 0.15,
      "pose": "talk",
      "expression": "happy",
      "facing": "right"
     },
     {
      "id": "akbar",
-     "x": 0.68,
+     "x": 0.52,
      "pose": "sit",
      "expression": "neutral",
      "facing": "left"
@@ -205,12 +239,7 @@
    "overlay": {
     "kind": "none"
    },
-   "props": [
-    {
-     "id": "pot_fire",
-     "x": 0.82
-    }
-   ],
+   "props": [],
    "fx": [],
    "mood": "upbeat",
    "cut": "cut",
@@ -224,11 +253,11 @@
    "cast": [
     {
      "id": "mulla",
-     "x": 0.5,
+     "x": 0.7,
      "pose": "stand",
-     "expression": "anxious",
-     "facing": "front",
-     "hold": "pot"
+     "expression": "surprised",
+     "facing": "left",
+     "hold": "kalash"
     }
    ],
    "shot": "close",
@@ -250,11 +279,11 @@
    "cast": [
     {
      "id": "mulla",
-     "x": 0.5,
+     "x": 0.7,
      "pose": "talk",
      "expression": "anxious",
-     "facing": "front",
-     "hold": "pot"
+     "facing": "left",
+     "hold": "kalash"
     }
    ],
    "shot": "close",
@@ -276,18 +305,18 @@
    "cast": [
     {
      "id": "birbal",
-     "x": 0.3,
+     "x": 0.18,
      "pose": "point",
      "expression": "happy",
      "facing": "right"
     },
     {
      "id": "mulla",
-     "x": 0.7,
+     "x": 0.82,
      "pose": "stand",
      "expression": "anxious",
      "facing": "left",
-     "hold": "pot"
+     "hold": "kalash"
     }
    ],
    "shot": "medium",
@@ -309,24 +338,42 @@
    "cast": [
     {
      "id": "birbal",
-     "x": 0.5,
+     "x": 0.3,
      "pose": "stand",
      "expression": "happy",
-     "facing": "front",
-     "hold": "pot"
+     "facing": "right",
+     "hold": "kalash_tip"
+    },
+    {
+     "id": "mulla",
+     "x": 0.9,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "left"
     }
    ],
-   "shot": "close",
+   "shot": "medium",
    "move": "push_in",
    "overlay": {
     "kind": "none"
    },
-   "props": [],
+   "props": [
+    {
+     "id": "coins_spill",
+     "x": 0.6
+    }
+   ],
    "fx": [
     "sparkles"
    ],
    "mood": "tense",
-   "cut": "cut"
+   "cut": "cut",
+   "sfx": [
+    {
+     "id": "coins",
+     "at": 0.45
+    }
+   ]
   },
   {
    "line": 6,
@@ -335,10 +382,17 @@
    "cast": [
     {
      "id": "akbar",
-     "x": 0.25,
+     "x": 0.12,
      "pose": "stand",
      "expression": "surprised",
      "facing": "right"
+    },
+    {
+     "id": "mulla",
+     "x": 0.9,
+     "pose": "head_in_hands",
+     "expression": "anxious",
+     "facing": "left"
     }
    ],
    "shot": "wide",
@@ -352,9 +406,8 @@
    },
    "props": [
     {
-     "id": "chest",
-     "x": 0.5,
-     "label": "open"
+     "id": "coins_spill",
+     "x": 0.5
     }
    ],
    "fx": [
@@ -371,10 +424,11 @@
    "cast": [
     {
      "id": "akbar",
-     "x": 0.5,
+     "x": 0.35,
      "pose": "cheer",
      "expression": "happy",
-     "facing": "front"
+     "facing": "right",
+     "hold": "onion"
     }
    ],
    "shot": "close",
@@ -396,10 +450,10 @@
    "cast": [
     {
      "id": "mulla",
-     "x": 0.5,
+     "x": 0.65,
      "pose": "head_in_hands",
      "expression": "sad",
-     "facing": "front"
+     "facing": "left"
     }
    ],
    "shot": "close",
@@ -421,14 +475,14 @@
    "cast": [
     {
      "id": "akbar",
-     "x": 0.32,
+     "x": 0.2,
      "pose": "point",
      "expression": "angry",
      "facing": "right"
     },
     {
      "id": "mulla",
-     "x": 0.7,
+     "x": 0.8,
      "pose": "stand",
      "expression": "sad",
      "facing": "left"
@@ -448,15 +502,23 @@
   },
   {
    "line": 10,
-   "place": "palace",
+   "place": "royal_kitchen",
    "time": "day",
    "cast": [
     {
      "id": "mulla",
-     "x": 0.5,
+     "x": 0.3,
      "pose": "work",
      "expression": "sad",
-     "facing": "front"
+     "facing": "right",
+     "hold": "knife"
+    },
+    {
+     "id": "bhola",
+     "x": 0.85,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "left"
     }
    ],
    "shot": "medium",
@@ -464,10 +526,22 @@
    "overlay": {
     "kind": "none"
    },
-   "props": [],
+   "props": [
+    {
+     "id": "board",
+     "x": 0.52
+    }
+   ],
    "fx": [],
    "mood": "upbeat",
-   "cut": "cut"
+   "cut": "cut",
+   "sfx": [
+    {
+     "id": "chop",
+     "at": 0.15,
+     "x": 0.4
+    }
+   ]
   },
   {
    "line": 11,
@@ -476,14 +550,14 @@
    "cast": [
     {
      "id": "birbal",
-     "x": 0.3,
+     "x": 0.2,
      "pose": "stand",
      "expression": "happy",
      "facing": "right"
     },
     {
      "id": "akbar",
-     "x": 0.68,
+     "x": 0.78,
      "pose": "cheer",
      "expression": "happy",
      "facing": "left"
@@ -510,10 +584,10 @@
    "cast": [
     {
      "id": "birbal",
-     "x": 0.5,
+     "x": 0.4,
      "pose": "stand",
      "expression": "calm",
-     "facing": "front"
+     "facing": "right"
     }
    ],
    "shot": "close",
@@ -537,14 +611,14 @@
    "cast": [
     {
      "id": "akbar",
-     "x": 0.3,
+     "x": 0.2,
      "pose": "cheer",
      "expression": "happy",
      "facing": "right"
     },
     {
      "id": "birbal",
-     "x": 0.7,
+     "x": 0.8,
      "pose": "wave",
      "expression": "happy",
      "facing": "left"
@@ -568,5 +642,6 @@
  ],
  "style": "kahani",
  "language": "hi",
- "format": "story"
+ "format": "story",
+ "max_cast": 4
 }

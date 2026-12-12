@@ -141,7 +141,7 @@ def normalize(script):
             continue
         sp = common.slugify(str(ln.get("speaker", "narrator")), 16).replace("-", "_")
         lines.append({"speaker": sp if sp in ids else "narrator", "text": " ".join(str(ln["text"]).split())})
-    s["cast"] = cast[:3]
+    s["cast"] = cast[: max(1, min(5, int(s.get("max_cast") or 3)))]  # a hand-made series script may allow a 4th/5th character
     s["lines"] = lines
     s["hashtags"] = [h if h.startswith("#") else "#" + h for h in (s.get("hashtags") or []) if isinstance(h, str)][:5]
     return s

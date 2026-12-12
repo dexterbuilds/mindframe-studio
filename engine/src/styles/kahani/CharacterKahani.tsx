@@ -72,6 +72,25 @@ export const CharacterKahani: React.FC<{
     const pd = prev.actor.facing === 'left' ? -1 : prev.actor.facing === 'right' ? 1 : 0;
     P = blendPose(toonPose(prev.actor.pose, B, prev.tEnd, t, seed, pd || lookAt, prev.actor.talking), P, settle(clamp(tBeat / 0.36)));
   }
+  // some things in the hand set where the hand goes (a lamp held out, a kalash hugged at the chest)
+  {
+    const fd0 = faceDir < 0 ? -1 : 1;
+    const fi = fd0 < 0 ? 0 : 1;
+    const ny0 = P.hipY - B.torso;
+    const free = !['work', 'point', 'cheer', 'wave', 'lie', 'head_in_hands', 'hug', 'stroke_beard', 'crouch'].includes(actor.pose);
+    const set = (i: number, h: P) => {
+      const hs: [P, P] = [P.hands[0], P.hands[1]];
+      hs[i] = h;
+      P = {...P, hands: hs};
+    };
+    if (actor.hold === 'kalash' && actor.pose !== 'lie' && actor.pose !== 'crouch') {
+      P = {...P, hands: [{x: -(B.sw - 1), y: ny0 + 15}, {x: B.sw - 1, y: ny0 + 15}]};
+    } else if (actor.hold === 'kalash_tip') {
+      P = {...P, hands: fd0 > 0 ? [{x: B.sw - 3, y: ny0 - 16}, {x: B.sw + 6, y: ny0 - 18}] : [{x: -(B.sw + 6), y: ny0 - 18}, {x: -(B.sw - 3), y: ny0 - 16}]};
+    } else if (free && actor.hold === 'lamp') set(fi, {x: fd0 * (B.sw + 7), y: ny0 + 12});
+    else if (free && actor.hold === 'onion') set(fi, {x: fd0 * (B.sw + 8), y: ny0 + 2 + Math.sin(t * 2) * 0.8});
+    else if (free && (actor.hold === 'pinch' || actor.hold === 'laddoo')) set(fi, {x: fd0 * (R * 0.95), y: ny0 - R * 0.55 + Math.sin(t * 1.5) * 0.6});
+  }
   const wph = (t * 1.5 + hash(seed)) % 1;
   const hit = isWork && wph > 0.62 && wph < 0.75;
   const ex: Expression = actor.expression;
@@ -254,6 +273,18 @@ export const CharacterKahani: React.FC<{
         </clipPath>
       </defs>
       {!lie && <ellipse cx={0} cy={0} rx={17} ry={2.8} fill="#000" opacity={0.2} />}
+      {look.ghost && (
+        <>
+          <defs>
+            <radialGradient id={`${cid}-gl`}>
+              <stop offset="0%" stopColor="#ffffff" stopOpacity={0.75} />
+              <stop offset="55%" stopColor="#dfe9ff" stopOpacity={0.35} />
+              <stop offset="100%" stopColor="#cfe0ff" stopOpacity={0} />
+            </radialGradient>
+          </defs>
+          <ellipse cx={0} cy={P.hipY - B.torso * 0.6} rx={48 + Math.sin(t * 2.2) * 3} ry={78 + Math.sin(t * 2.2) * 4} fill={`url(#${cid}-gl)`} />
+        </>
+      )}
       {hairBack()}
       {/* legs + shoes (a saree hides them) */}
       {!B.long &&
@@ -269,6 +300,18 @@ export const CharacterKahani: React.FC<{
             />
           </g>
         ))}
+      {look.anklets &&
+        legs.map((l, i) => {
+          const jig = actor.pose === 'walk' || actor.pose === 'run' ? Math.sin(t * 30 + i * 2) * 0.7 : 0;
+          return (
+            <g key={`ank${i}`} stroke={KINK} strokeWidth={LW * 0.5}>
+              <ellipse cx={l.c.x} cy={l.c.y - 5.2} rx={3} ry={1.1} fill="#d9dde3" />
+              {[-2, -0.7, 0.7, 2].map((dx, q) => (
+                <circle key={q} cx={l.c.x + dx + jig * (q % 2 ? 1 : -1)} cy={l.c.y - 3.8 + Math.abs(jig) * 0.4} r={0.95} fill={q % 2 ? '#f4c430' : '#e9ecef'} />
+              ))}
+            </g>
+          );
+        })}
       {B.long &&
         legs.map((l, i) => <ellipse key={`f${i}`} cx={l.c.x + f * 1.5} cy={l.c.y - 1.4} rx={3.6} ry={1.8} fill={shoe} stroke={KINK} strokeWidth={LW * 0.7} />)}
       {/* back arm first when facing sideways */}
@@ -438,6 +481,85 @@ export const CharacterKahani: React.FC<{
             </g>
           );
         }
+        if (hold === 'lamp') {
+          const fl = 1 + 0.15 * Math.sin(t * 17 + seed);
+          return (
+            <g stroke={KINK} strokeWidth={LW * 0.7}>
+              <circle cx={hnd.x} cy={hnd.y - 7} r={16 * fl} fill="#ffcf5a" opacity={0.28} stroke="none" />
+              <path d={`M${hnd.x - 6},${hnd.y - 3} Q${hnd.x},${hnd.y + 3.5} ${hnd.x + 6},${hnd.y - 3} Z`} fill="#b5651d" />
+              <path d={`M${hnd.x + fd * 1.5},${hnd.y - 12 * fl} Q${hnd.x + fd * 1.5 + 2.6},${hnd.y - 6.5} ${hnd.x + fd * 1.5},${hnd.y - 3.6} Q${hnd.x + fd * 1.5 - 2.6},${hnd.y - 6.5} ${hnd.x + fd * 1.5},${hnd.y - 12 * fl} Z`} fill="#ffb703" />
+            </g>
+          );
+        }
+        if (hold === 'onion' || hold === 'laddoo') {
+          const oy = hnd.y - 4.5;
+          if (hold === 'laddoo') return <circle cx={hnd.x} cy={oy} r={4} fill="#f4a261" stroke={KINK} strokeWidth={LW * 0.7} />;
+          return (
+            <g stroke={KINK} strokeWidth={LW * 0.7}>
+              <circle cx={hnd.x} cy={oy - 3} r={10 + Math.sin(t * 4) * 1.2} fill="#fff3b0" opacity={0.25} stroke="none" />
+              <path d={`M${hnd.x},${oy - 7} Q${hnd.x + 6.5},${oy - 1.5} ${hnd.x},${oy + 4.5} Q${hnd.x - 6.5},${oy - 1.5} ${hnd.x},${oy - 7} Z`} fill="#9b2c55" />
+              {/* the bite */}
+              <path d={`M${hnd.x + 2.2},${oy - 4.4} A2.4,2.4 0 0 0 ${hnd.x + 4.6},${oy - 0.4} L${hnd.x + 2.8},${oy - 1.2} Z`} fill="#f7d6e4" />
+              <line x1={hnd.x} y1={oy - 7} x2={hnd.x - 0.8} y2={oy - 10} stroke="#6a994e" strokeWidth={1} />
+            </g>
+          );
+        }
+        if (hold === 'knife')
+          return (
+            <g stroke={KINK} strokeWidth={LW * 0.7}>
+              {isWork && <path d={`M${lo.x},${lo.y - 5} Q${lo.x + 5},${lo.y - 1} ${lo.x},${lo.y + 3} Q${lo.x - 5},${lo.y - 1} ${lo.x},${lo.y - 5} Z`} fill="#9b2c55" />}
+              <g transform={`rotate(${fd * -70} ${hnd.x} ${hnd.y})`}>
+                <rect x={hnd.x - 1.3} y={hnd.y - 2} width={2.6} height={5} fill="#5a3a26" />
+                <path d={`M${hnd.x - 1.4},${hnd.y + 3} L${hnd.x + 1.4},${hnd.y + 3} L${hnd.x + 1.2},${hnd.y + 13} L${hnd.x - 1.4},${hnd.y + 9} Z`} fill="#dee2e6" />
+              </g>
+              {hit && [0, 1].map((q) => <line key={q} x1={lo.x + fd * 4} y1={lo.y + 2} x2={lo.x + fd * (8 + q * 2)} y2={lo.y - q * 3} strokeWidth={0.9} />)}
+            </g>
+          );
+        if (hold === 'kalash') {
+          const cx = (arms[0].c.x + arms[1].c.x) / 2;
+          const cy = arms[0].c.y - 3;
+          return (
+            <g stroke={KINK} strokeWidth={LW * 0.8}>
+              <ellipse cx={cx} cy={cy} rx={9.5} ry={8.5} fill="#c9a227" />
+              <rect x={cx - 4} y={cy - 12} width={8} height={4.5} fill="#b38b1e" />
+              <ellipse cx={cx} cy={cy - 12.2} rx={5.6} ry={1.6} fill="#e9c46a" />
+              {[-3, 0, 3].map((dx) => (
+                <path key={dx} d={`M${cx + dx},${cy - 13} q${dx * 0.8},-5 ${dx * 1.6 + 1},-6`} fill="none" stroke="#2d6a4f" strokeWidth={1.4} />
+              ))}
+              <path d={`M${cx - 8.6},${cy - 1} Q${cx},${cy + 2.5} ${cx + 8.6},${cy - 1}`} fill="none" stroke="#d62828" strokeWidth={1.2} />
+              <ellipse cx={cx - 3.5} cy={cy - 3} rx={1.6} ry={3} fill="#fff" opacity={0.4} stroke="none" />
+              {arms.map((l, i) => <circle key={i} cx={l.c.x} cy={l.c.y} r={2.9} fill={skin} />)}
+            </g>
+          );
+        }
+        if (hold === 'kalash_tip') {
+          const cx = hnd.x + fd * 4;
+          const cy = hnd.y - 6;
+          const mouthX = cx + fd * 8;
+          const mouthY = cy + 8;
+          return (
+            <g stroke={KINK} strokeWidth={LW * 0.8}>
+              <g transform={`rotate(${fd * 135} ${cx} ${cy})`}>
+                <ellipse cx={cx} cy={cy} rx={9.5} ry={8.5} fill="#c9a227" />
+                <rect x={cx - 4} y={cy - 12} width={8} height={4.5} fill="#b38b1e" />
+              </g>
+              {Array.from({length: 9}).map((_, q) => {
+                const ph = (tBeat * 1.4 + q / 9) % 1;
+                const y = mouthY + ph * (-mouthY);
+                return <ellipse key={q} cx={mouthX + Math.sin(q * 2.3) * 3 + fd * ph * 4} cy={y} rx={2.6} ry={1.2} fill="#f4c430" strokeWidth={LW * 0.4} transform={`rotate(${q * 40 + tBeat * 300} ${mouthX} ${y})`} />;
+              })}
+            </g>
+          );
+        }
+        if (hold === 'pinch')
+          return (
+            <g stroke="none">
+              {[0, 1, 2, 3, 4].map((q) => (
+                <circle key={q} cx={hnd.x + Math.sin(q * 1.9 + t * 2) * 2.2} cy={hnd.y - 3.5 - ((t * 3 + q * 0.4) % 2) * 2.5} r={0.9 + (q % 2) * 0.5} fill="#ffffff" opacity={0.9} />
+              ))}
+              <circle cx={hnd.x} cy={hnd.y - 3} r={2} fill="#fbfaf5" stroke={KINK} strokeWidth={LW * 0.4} />
+            </g>
+          );
         if (hold === 'book') return <rect x={hnd.x - 6} y={hnd.y - 4} width={12} height={9} rx={1} fill="#3f88c5" stroke={KINK} strokeWidth={LW * 0.7} />;
         // rope: from both hands down past the feet (pulling a bucket up a well)
         return <path d={`M${lo.x},${lo.y} L${hnd.x},${hnd.y} L${hnd.x + fd * 14},${hnd.y + 40}`} stroke="#c9a16a" strokeWidth={1.6} fill="none" />;

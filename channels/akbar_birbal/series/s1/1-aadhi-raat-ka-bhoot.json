@@ -61,7 +61,9 @@
     "mustache": true,
     "body": "slim",
     "height": 1.1,
-    "glasses": false
+    "glasses": false,
+    "anklets": true,
+    "ghost": true
    }
   },
   {
@@ -156,14 +158,14 @@
  "shots": [
   {
    "line": 0,
-   "place": "palace",
+   "place": "royal_chamber",
    "time": "night",
    "cast": [
     {
      "id": "akbar",
-     "x": 0.5,
-     "pose": "walk",
-     "expression": "calm",
+     "x": 0.35,
+     "pose": "sit",
+     "expression": "tired",
      "facing": "right"
     }
    ],
@@ -173,50 +175,60 @@
     "kind": "title",
     "text": "बीरबल फ़ाइल्स • भाग 1"
    },
-   "props": [
-    {
-     "id": "diya",
-     "x": 0.86
-    }
-   ],
+   "props": [],
    "fx": [],
    "mood": "mystery",
    "cut": "cut"
   },
   {
    "line": 1,
-   "place": "palace",
+   "place": "corridor",
    "time": "night",
    "cast": [
     {
      "id": "akbar",
-     "x": 0.4,
+     "x": -0.15,
      "pose": "walk",
      "expression": "happy",
-     "facing": "right"
+     "facing": "right",
+     "hold": "lamp",
+     "to": 0.95,
+     "walkAt": 0.3
     }
    ],
    "shot": "medium",
-   "move": "drift",
+   "move": "static",
    "overlay": {
     "kind": "none"
    },
    "props": [],
    "fx": [],
    "mood": "upbeat",
-   "cut": "cut"
+   "cut": "cut",
+   "sfx": [
+    {
+     "id": "growl",
+     "at": 0.05
+    },
+    {
+     "id": "footsteps",
+     "at": 0.45,
+     "word": ""
+    }
+   ]
   },
   {
    "line": 2,
-   "place": "palace",
+   "place": "corridor",
    "time": "night",
    "cast": [
     {
      "id": "akbar",
-     "x": 0.5,
+     "x": 0.55,
      "pose": "stand",
      "expression": "anxious",
-     "facing": "front"
+     "facing": "right",
+     "hold": "lamp"
     }
    ],
    "shot": "close",
@@ -225,23 +237,36 @@
     "kind": "none"
    },
    "props": [],
-   "fx": [
-    "dust"
-   ],
+   "fx": [],
    "mood": "mystery",
-   "cut": "cut"
+   "cut": "cut",
+   "sfx": [
+    {
+     "id": "anklet",
+     "at": 0.12
+    }
+   ]
   },
   {
    "line": 3,
-   "place": "palace",
+   "place": "treasury",
    "time": "night",
    "cast": [
     {
+     "id": "akbar",
+     "x": 0.02,
+     "pose": "crouch",
+     "expression": "anxious",
+     "facing": "right",
+     "hold": "lamp"
+    },
+    {
      "id": "bhoot",
-     "x": 0.5,
-     "pose": "stand",
+     "x": 0.85,
+     "pose": "walk",
      "expression": "angry",
-     "facing": "front"
+     "facing": "left",
+     "to": 0.58
     }
    ],
    "shot": "wide",
@@ -251,27 +276,34 @@
    },
    "props": [
     {
-     "id": "diya",
-     "x": 0.86
+     "id": "flour",
+     "x": 0.82
     }
    ],
    "fx": [
     "dust"
    ],
    "mood": "tense",
-   "cut": "cut"
+   "cut": "cut",
+   "sfx": [
+    {
+     "id": "anklet",
+     "at": 0.0,
+     "x": 0.7
+    }
+   ]
   },
   {
    "line": 4,
-   "place": "palace",
+   "place": "treasury",
    "time": "night",
    "cast": [
     {
      "id": "bhoot",
-     "x": 0.5,
+     "x": 0.55,
      "pose": "point",
      "expression": "angry",
-     "facing": "front"
+     "facing": "left"
     }
    ],
    "shot": "close",
@@ -290,15 +322,16 @@
   },
   {
    "line": 5,
-   "place": "palace",
+   "place": "treasury",
    "time": "night",
    "cast": [
     {
      "id": "akbar",
-     "x": 0.5,
+     "x": 0.3,
      "pose": "stand",
      "expression": "surprised",
-     "facing": "front"
+     "facing": "right",
+     "hold": "lamp"
     }
    ],
    "shot": "close",
@@ -317,19 +350,21 @@
   },
   {
    "line": 6,
-   "place": "palace",
+   "place": "corridor",
    "time": "night",
    "cast": [
     {
      "id": "akbar",
-     "x": 0.3,
-     "pose": "walk",
-     "expression": "anxious",
-     "facing": "left"
+     "x": 1.25,
+     "pose": "run",
+     "expression": "surprised",
+     "facing": "left",
+     "hold": "lamp",
+     "to": -0.35
     }
    ],
    "shot": "wide",
-   "move": "pan_left",
+   "move": "static",
    "overlay": {
     "kind": "none"
    },
@@ -338,16 +373,23 @@
     "speed_lines"
    ],
    "mood": "upbeat",
-   "cut": "cut"
+   "cut": "cut",
+   "sfx": [
+    {
+     "id": "footsteps",
+     "at": 0.1,
+     "word": "धप! धप! धप!"
+    }
+   ]
   },
   {
    "line": 7,
-   "place": "palace",
+   "place": "treasury",
    "time": "day",
    "cast": [
     {
      "id": "birbal",
-     "x": 0.25,
+     "x": 0.22,
      "pose": "stand",
      "expression": "surprised",
      "facing": "right"
@@ -365,8 +407,8 @@
    "props": [
     {
      "id": "chest",
-     "x": 0.5,
-     "label": "open"
+     "x": 0.74,
+     "label": "empty"
     }
    ],
    "fx": [],
@@ -375,19 +417,19 @@
   },
   {
    "line": 8,
-   "place": "palace",
+   "place": "treasury",
    "time": "day",
    "cast": [
     {
      "id": "birbal",
-     "x": 0.3,
+     "x": 0.22,
      "pose": "stand",
      "expression": "calm",
      "facing": "right"
     },
     {
      "id": "akbar",
-     "x": 0.68,
+     "x": 0.78,
      "pose": "talk",
      "expression": "anxious",
      "facing": "left"
@@ -407,19 +449,19 @@
   },
   {
    "line": 9,
-   "place": "palace",
+   "place": "treasury",
    "time": "day",
    "cast": [
     {
      "id": "birbal",
-     "x": 0.32,
+     "x": 0.22,
      "pose": "talk",
      "expression": "happy",
      "facing": "right"
     },
     {
      "id": "akbar",
-     "x": 0.7,
+     "x": 0.78,
      "pose": "stand",
      "expression": "angry",
      "facing": "left"
@@ -439,15 +481,15 @@
   },
   {
    "line": 10,
-   "place": "palace",
+   "place": "treasury",
    "time": "day",
    "cast": [
     {
      "id": "akbar",
-     "x": 0.5,
+     "x": 0.6,
      "pose": "point",
      "expression": "angry",
-     "facing": "front"
+     "facing": "left"
     }
    ],
    "shot": "close",
@@ -464,23 +506,29 @@
   },
   {
    "line": 11,
-   "place": "palace",
+   "place": "treasury",
    "time": "day",
    "cast": [
     {
      "id": "birbal",
-     "x": 0.5,
+     "x": -0.2,
      "pose": "walk",
      "expression": "calm",
-     "facing": "right"
+     "facing": "right",
+     "to": 0.3
     }
    ],
    "shot": "wide",
-   "move": "drift",
+   "move": "static",
    "overlay": {
     "kind": "none"
    },
-   "props": [],
+   "props": [
+    {
+     "id": "flour",
+     "x": 0.55
+    }
+   ],
    "fx": [
     "dust"
    ],
@@ -489,15 +537,16 @@
   },
   {
    "line": 12,
-   "place": "palace",
+   "place": "treasury",
    "time": "day",
    "cast": [
     {
      "id": "birbal",
-     "x": 0.5,
+     "x": 0.35,
      "pose": "stand",
      "expression": "surprised",
-     "facing": "front"
+     "facing": "right",
+     "hold": "pinch"
     }
    ],
    "shot": "close",
@@ -505,7 +554,12 @@
    "overlay": {
     "kind": "none"
    },
-   "props": [],
+   "props": [
+    {
+     "id": "flour",
+     "x": 0.55
+    }
+   ],
    "fx": [
     "sparkles"
    ],
@@ -514,15 +568,16 @@
   },
   {
    "line": 13,
-   "place": "palace",
+   "place": "treasury",
    "time": "day",
    "cast": [
     {
      "id": "birbal",
-     "x": 0.5,
+     "x": 0.35,
      "pose": "point",
      "expression": "happy",
-     "facing": "front"
+     "facing": "right",
+     "hold": "pinch"
     }
    ],
    "shot": "close",
@@ -530,7 +585,12 @@
    "overlay": {
     "kind": "none"
    },
-   "props": [],
+   "props": [
+    {
+     "id": "flour",
+     "x": 0.55
+    }
+   ],
    "fx": [
     "light_rays"
    ],
@@ -541,22 +601,23 @@
   },
   {
    "line": 14,
-   "place": "palace",
+   "place": "treasury",
    "time": "day",
    "cast": [
     {
      "id": "akbar",
-     "x": 0.3,
+     "x": 0.15,
      "pose": "stand",
      "expression": "surprised",
      "facing": "right"
     },
     {
      "id": "birbal",
-     "x": 0.7,
+     "x": 0.85,
      "pose": "stand",
      "expression": "happy",
-     "facing": "left"
+     "facing": "left",
+     "hold": "pinch"
     }
    ],
    "shot": "wide",
@@ -569,7 +630,12 @@
      "आटा?"
     ]
    },
-   "props": [],
+   "props": [
+    {
+     "id": "flour",
+     "x": 0.5
+    }
+   ],
    "fx": [],
    "mood": "mystery",
    "cut": "cut"

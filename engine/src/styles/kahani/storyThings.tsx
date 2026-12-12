@@ -5,6 +5,7 @@ import React from 'react';
 import {hash, mix, shade} from '../../core/util';
 import type {Item} from '../../core/world';
 import type {Ctx} from '../flat2d/Set2D';
+import {drawRoomThing} from './palaceRooms';
 
 const shadow = (c: Ctx, x: number, w: number) => (
   <ellipse cx={x} cy={c.ground + c.u * 2} rx={w} ry={c.u * 5} fill="#000" opacity={c.art === 'kahani' ? 0.16 : 0.1} />
@@ -317,7 +318,7 @@ export function drawStoryThing(c: Ctx, it: Item, i: number): React.ReactNode {
     case 'stall':
       return stall(c, x, u, i);
     default:
-      return null;
+      return drawRoomThing(c, it, i);
   }
 }
 

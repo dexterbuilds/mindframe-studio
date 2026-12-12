@@ -153,26 +153,29 @@
    "time": "day",
    "cast": [
     {
+     "id": "akbar",
+     "x": 0.5,
+     "pose": "sit",
+     "expression": "neutral",
+     "facing": "front"
+    },
+    {
      "id": "mulla",
-     "x": 0.4,
+     "x": 1.3,
      "pose": "walk",
      "expression": "happy",
-     "facing": "right",
-     "hold": "pot"
+     "facing": "left",
+     "hold": "kalash",
+     "to": 0.85
     }
    ],
    "shot": "wide",
-   "move": "push_in",
+   "move": "static",
    "overlay": {
     "kind": "title",
     "text": "बीरबल फ़ाइल्स • भाग 4"
    },
-   "props": [
-    {
-     "id": "pot_fire",
-     "x": 0.82
-    }
-   ],
+   "props": [],
    "fx": [],
    "mood": "mystery",
    "cut": "cut"
@@ -184,11 +187,11 @@
    "cast": [
     {
      "id": "mulla",
-     "x": 0.5,
+     "x": 0.78,
      "pose": "talk",
      "expression": "surprised",
-     "facing": "front",
-     "hold": "pot"
+     "facing": "left",
+     "hold": "kalash"
     }
    ],
    "shot": "close",
@@ -213,9 +216,9 @@
     {
      "id": "akbar",
      "x": 0.5,
-     "pose": "talk",
+     "pose": "sit",
      "expression": "anxious",
-     "facing": "front"
+     "facing": "right"
     }
    ],
    "shot": "close",
@@ -237,18 +240,18 @@
    "cast": [
     {
      "id": "birbal",
-     "x": 0.3,
+     "x": 0.18,
      "pose": "stand",
      "expression": "surprised",
      "facing": "right"
     },
     {
      "id": "mulla",
-     "x": 0.7,
+     "x": 0.82,
      "pose": "point",
      "expression": "angry",
      "facing": "left",
-     "hold": "pot"
+     "hold": "kalash"
     }
    ],
    "shot": "medium",
@@ -271,11 +274,26 @@
    "time": "day",
    "cast": [
     {
+     "id": "birbal",
+     "x": 0.15,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "right"
+    },
+    {
      "id": "akbar",
      "x": 0.5,
      "pose": "sit",
      "expression": "surprised",
      "facing": "front"
+    },
+    {
+     "id": "mulla",
+     "x": 0.85,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "left",
+     "hold": "kalash"
     }
    ],
    "shot": "wide",
@@ -291,7 +309,13 @@
    ],
    "fx": [],
    "mood": "tense",
-   "cut": "cut"
+   "cut": "cut",
+   "sfx": [
+    {
+     "id": "gasp",
+     "at": 0.05
+    }
+   ]
   },
   {
    "line": 5,
@@ -300,10 +324,10 @@
    "cast": [
     {
      "id": "birbal",
-     "x": 0.5,
+     "x": 0.3,
      "pose": "talk",
      "expression": "happy",
-     "facing": "front"
+     "facing": "right"
     }
    ],
    "shot": "close",
@@ -325,22 +349,22 @@
    "cast": [
     {
      "id": "mulla",
-     "x": 0.5,
+     "x": 0.8,
      "pose": "talk",
      "expression": "angry",
-     "facing": "front",
-     "hold": "pot"
+     "facing": "left",
+     "hold": "kalash"
     }
    ],
-   "shot": "close",
+   "shot": "medium",
    "move": "push_in",
    "overlay": {
     "kind": "none"
    },
    "props": [
     {
-     "id": "pot_fire",
-     "x": 0.82
+     "id": "hawan",
+     "x": 0.3
     }
    ],
    "fx": [],
@@ -356,18 +380,18 @@
    "cast": [
     {
      "id": "birbal",
-     "x": 0.3,
-     "pose": "stand",
+     "x": 0.15,
+     "pose": "stroke_beard",
      "expression": "calm",
      "facing": "right"
     },
     {
      "id": "mulla",
-     "x": 0.7,
+     "x": 0.8,
      "pose": "stand",
      "expression": "anxious",
      "facing": "left",
-     "hold": "pot"
+     "hold": "kalash"
     }
    ],
    "shot": "medium",
@@ -375,7 +399,12 @@
    "overlay": {
     "kind": "none"
    },
-   "props": [],
+   "props": [
+    {
+     "id": "hawan",
+     "x": 0.48
+    }
+   ],
    "fx": [
     "thought_cloud"
    ],
@@ -389,25 +418,30 @@
    "cast": [
     {
      "id": "mulla",
-     "x": 0.5,
-     "pose": "stand",
+     "x": 0.6,
+     "pose": "crouch",
      "expression": "anxious",
-     "facing": "front",
-     "hold": "pot"
+     "facing": "left",
+     "hold": "kalash"
     }
    ],
    "shot": "close",
    "move": "push_in",
    "overlay": {
-    "kind": "keypoint",
-    "text": "खन!"
+    "kind": "none"
    },
    "props": [],
    "fx": [
     "sparkles"
    ],
    "mood": "mystery",
-   "cut": "cut"
+   "cut": "cut",
+   "sfx": [
+    {
+     "id": "clink",
+     "at": 0.78
+    }
+   ]
   },
   {
    "line": 9,
@@ -417,9 +451,9 @@
     {
      "id": "akbar",
      "x": 0.5,
-     "pose": "talk",
+     "pose": "sit",
      "expression": "sad",
-     "facing": "front"
+     "facing": "left"
     }
    ],
    "shot": "close",
@@ -441,18 +475,17 @@
    "cast": [
     {
      "id": "birbal",
-     "x": 0.3,
+     "x": 0.18,
      "pose": "stand",
      "expression": "sad",
      "facing": "right"
     },
     {
      "id": "mulla",
-     "x": 0.7,
-     "pose": "stand",
+     "x": 0.82,
+     "pose": "stroke_beard",
      "expression": "happy",
-     "facing": "left",
-     "hold": "pot"
+     "facing": "left"
     }
    ],
    "shot": "medium",
@@ -460,7 +493,12 @@
    "overlay": {
     "kind": "none"
    },
-   "props": [],
+   "props": [
+    {
+     "id": "hawan",
+     "x": 0.5
+    }
+   ],
    "fx": [],
    "mood": "sad",
    "cut": "cut"
@@ -472,10 +510,10 @@
    "cast": [
     {
      "id": "birbal",
-     "x": 0.5,
+     "x": 0.35,
      "pose": "point",
      "expression": "hopeful",
-     "facing": "front"
+     "facing": "right"
     }
    ],
    "shot": "close",
@@ -499,18 +537,17 @@
    "cast": [
     {
      "id": "birbal",
-     "x": 0.3,
+     "x": 0.18,
      "pose": "stand",
      "expression": "hopeful",
      "facing": "right"
     },
     {
      "id": "mulla",
-     "x": 0.7,
-     "pose": "stand",
+     "x": 0.82,
+     "pose": "stroke_beard",
      "expression": "happy",
-     "facing": "left",
-     "hold": "pot"
+     "facing": "left"
     }
    ],
    "shot": "wide",
@@ -522,7 +559,12 @@
      "या महल छोड़ेंगे?"
     ]
    },
-   "props": [],
+   "props": [
+    {
+     "id": "hawan",
+     "x": 0.5
+    }
+   ],
    "fx": [],
    "mood": "mystery",
    "cut": "cut"

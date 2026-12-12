@@ -1,6 +1,6 @@
 // Shared world description: every style draws the same place with the same things in the same spots,
 // so the director's "place" means one thing whatever the style.
-import type {Place, TimeOfDay} from './types';
+import type {Actor, Place, TimeOfDay} from './types';
 
 export type Thing =
   | 'bed'
@@ -44,7 +44,20 @@ export type Thing =
   | 'cliff'
   | 'pass'
   | 'fort'
-  | 'stall';
+  | 'stall'
+  // palace inner rooms (styles/kahani/palaceRooms.tsx)
+  | 'vault_door'
+  | 'coin_heap'
+  | 'torch'
+  | 'chulha'
+  | 'onion_string'
+  | 'sacks'
+  | 'pot_shelf'
+  | 'jaali'
+  | 'door'
+  | 'corridor_wall'
+  | 'canopy_bed'
+  | 'curtain';
 
 export type Item = {thing: Thing; x: number; s?: number; back?: boolean}; // x = -0.3..1.3 across the set, back = behind people
 
@@ -294,6 +307,73 @@ export const PLACES: Record<Place, PlaceDef> = {
       {thing: 'pillar', x: 0.96, back: true},
     ],
   },
+  // palace inner rooms: a story that moves room to room shows a different room each time
+  treasury: {
+    indoor: true,
+    wall: '#9c8a70',
+    wall2: '#7a6a55',
+    floor: '#5a4636',
+    accent: '#c9a227',
+    items: [
+      {thing: 'vault_door', x: 0.5, back: true},
+      {thing: 'torch', x: 0.2, back: true},
+      {thing: 'torch', x: 0.8, back: true},
+      {thing: 'coin_heap', x: 0.04, back: true},
+      {thing: 'coin_heap', x: 0.98, back: true},
+    ],
+  },
+  royal_kitchen: {
+    indoor: true,
+    wall: '#ecc896',
+    wall2: '#d39c5e',
+    floor: '#9c5b3b',
+    accent: '#c0392b',
+    items: [
+      {thing: 'pot_shelf', x: 0.42, back: true},
+      {thing: 'onion_string', x: 0.12, back: true},
+      {thing: 'onion_string', x: 0.2, back: true},
+      {thing: 'chulha', x: 0.86, back: true},
+      {thing: 'sacks', x: 0.04, back: true},
+    ],
+  },
+  corridor: {
+    indoor: true,
+    wall: '#ecd3a0',
+    wall2: '#c9a66b',
+    floor: '#6e2a26',
+    accent: '#2a9d8f',
+    items: [
+      {thing: 'corridor_wall', x: 0.5, back: true},
+      {thing: 'torch', x: 0.28, back: true},
+      {thing: 'torch', x: 0.78, back: true},
+    ],
+  },
+  royal_chamber: {
+    indoor: true,
+    wall: '#ead0b0',
+    wall2: '#c99a70',
+    floor: '#5e2a4a',
+    accent: '#7b2cbf',
+    items: [
+      {thing: 'jaali', x: 0.12, back: true},
+      {thing: 'canopy_bed', x: 0.62, back: true},
+      {thing: 'curtain', x: -0.12, back: true},
+      {thing: 'curtain', x: 1.12, back: true},
+    ],
+  },
+  storeroom: {
+    indoor: true,
+    wall: '#a88c6e',
+    wall2: '#8b6f53',
+    floor: '#5f4a3a',
+    accent: '#8b5a36',
+    items: [
+      {thing: 'jaali', x: 0.82, s: 0.7, back: true},
+      {thing: 'door', x: 0.42, back: true},
+      {thing: 'sacks', x: 0.06, back: true},
+      {thing: 'sacks', x: 0.96, s: 0.9, back: true},
+    ],
+  },
   cricket_ground: {
     indoor: false,
     wall: '#a7d39a',
@@ -350,3 +430,33 @@ export const bandX = (x: number, w: number, vertical: boolean) => {
   const hi = vertical ? 0.8 : 0.82;
   return (lo + (hi - lo) * Math.min(1, Math.max(0, x))) * w;
 };
+
+/** like bandX but not clamped, so a walk can start or end outside the frame */
+export const bandXU = (x: number, w: number, vertical: boolean) => {
+  const lo = vertical ? 0.2 : 0.18;
+  const hi = vertical ? 0.8 : 0.82;
+  return (lo + (hi - lo) * x) * w;
+};
+
+/** where an actor is at time t: a walk (or run) from a.x to a.to inside the beat, at a natural pace */
+export function moveAt(a: Actor, start: number, end: number, t: number): {x: number; moving: boolean; dir: number; arrived: boolean} {
+  if (a.to === undefined || Math.abs(a.to - a.x) < 0.01) return {x: a.x, moving: false, dir: 0, arrived: false};
+  const run = a.pose === 'run';
+  const dist = Math.abs(a.to - a.x);
+  const t0 = start + Math.min(0.9, Math.max(0, a.walkAt ?? 0)) * (end - start);
+  const dur = Math.max(0.5, Math.min(end - t0, dist / (run ? 0.75 : 0.26)));
+  const p = Math.min(1, Math.max(0, (t - t0) / dur));
+  // constant pace with a short ease at both ends (a step to start, a step to stop)
+  const e = p < 0.08 ? (p * p) / 0.16 : p > 0.92 ? 1 - ((1 - p) * (1 - p)) / 0.16 : p;
+  return {x: a.x + (a.to - a.x) * e, moving: p > 0 && p < 1, dir: Math.sign(a.to - a.x), arrived: p >= 1};
+}
+
+/** the actor as drawn at time t: walking while it moves, standing (facing its way) before and after */
+export function actorAt(a: Actor, start: number, end: number, t: number): Actor {
+  const m = moveAt(a, start, end, t);
+  if (!m.dir) return a;
+  const facing = m.dir > 0 ? 'right' : 'left';
+  if (m.moving) return {...a, x: m.x, pose: a.pose === 'run' ? 'run' : 'walk', facing};
+  const still = a.pose === 'walk' || a.pose === 'run' ? 'stand' : a.pose;
+  return {...a, x: m.x, pose: still, facing: m.arrived && a.facing !== 'front' ? a.facing : facing};
+}

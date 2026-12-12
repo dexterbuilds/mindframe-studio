@@ -74,6 +74,9 @@ compilation:
 
 calendar: channels/content-calendar.md   # Make writes planned rows in order; Post sends each in its own slot
 formats: ["story"]
+# Show what each line says: walking on movement words, a sound on its word, held objects, palace rooms
+# (studio/motion.py; owner 2026-12-12, after the Akbar-Birbal re-render).
+motion_pass: true
 
 writer:
   ideas: "You are the head writer of a Hindi children's story channel (folk tales and true stories of great Indians). JSON only."

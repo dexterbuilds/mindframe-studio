@@ -4,7 +4,7 @@ import {ThreeCanvas} from '@remotion/three';
 import {useThree} from '@react-three/fiber';
 import * as THREE from 'three';
 import type {Beat, Plan} from '../../core/types';
-import {PLACES, SKIES} from '../../core/world';
+import {PLACES, SKIES, actorAt} from '../../core/world';
 import {hash} from '../../core/util';
 import {stageMetrics} from '../../core/camera2d';
 import {faceBox, headFxSpots} from '../../core/headfx';
@@ -29,13 +29,14 @@ const CamRig: React.FC<{c: Cam3}> = ({c}) => {
   return null;
 };
 
-export const Scene3D: React.FC<{plan: Plan; beat: Beat; t: number}> = ({plan, beat, t}) => {
+export const Scene3D: React.FC<{plan: Plan; beat: Beat; t: number}> = ({plan, beat: beat0, t}) => {
+  const beat = beat0.cast.some((a) => a.to !== undefined) ? {...beat0, cast: beat0.cast.map((a) => actorAt(a, beat0.start, beat0.end, t))} : beat0;
   const vertical = plan.height > plan.width;
   const sky = SKIES[beat.time];
   const def = PLACES[beat.place] ?? PLACES.living_room;
   const bed = def.items.find((i) => i.thing === 'bed');
   const sunCol = beat.time === 'evening' ? '#ffb27a' : beat.time === 'dawn' ? '#ffd2b0' : beat.time === 'night' ? '#8fa3ff' : '#fff6e5';
-  const c3 = camera3d(plan, beat, t);
+  const c3 = camera3d(plan, beat0, t);
   // where each actor is: x, lying height, depth (on a seat / in bed), seat
   const stage = beat.cast.flatMap((a, i) => {
     const who = plan.cast.find((c) => c.id === a.id) ?? plan.cast[0];
