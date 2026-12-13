@@ -95,6 +95,11 @@ export const Scene2D: React.FC<{plan: Plan; beat: Beat; index: number; t: number
                       return pa && same ? {actor: actorAt(pa, same.start, same.end, same.end), tEnd: same.end - same.start} : undefined;
                     })()}
                     lookAt={talker && talker.id !== a.id ? Math.sign(spot(talker).x - x) : 0}
+                    crowd={beat.cast.reduce((m, b) => {
+                      if (b === a || b.pose === 'lie') return m;
+                      const d = spot(b).x - x;
+                      return Math.abs(d) < 80 * unit ? m | (d < 0 ? 1 : 2) : m;
+                    }, 0)}
                   />
                 ) : toon ? (
                   <CharacterToon

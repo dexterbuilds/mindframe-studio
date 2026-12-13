@@ -158,8 +158,23 @@ def remake(cfg, src, shots_file, vid=None):
     return work
 
 
+def same_story(ours, theirs):
+    """two script.json dicts tell the same story: same topic, same number of lines, same first line"""
+    def key(s):
+        lines = s.get("lines") or []
+        return (" ".join(str(s.get("topic") or "").split()), len(lines), (lines[0].get("text") if lines else "").strip())
+    return key(ours) == key(theirs)
+
+
 def replace(work, tag):
-    """swap the remade video into its queued GitHub Release (same tag: the queue and history stay as they are)"""
+    """swap the remade video into its queued GitHub Release (same tag: the queue and history stay as they are).
+    Refuses when the release holds another story: a work folder that belongs to a different video once put the
+    J. C. Bose video into Birbal's flower-story release (2026-12-12 and again 2026-12-13)."""
+    got = run(["gh", "release", "download", tag, "-p", "script.json", "-O", "-"], capture=True)
+    theirs = json.loads(got.stdout)
+    ours = json.loads((work / "script.json").read_text())
+    if not same_story(ours, theirs):
+        raise SystemExit(f"{tag} holds {theirs.get('title')!r}, but this remake is {ours.get('title')!r}: wrong source folder, nothing uploaded")
     files = [work / "final.mp4", work / "thumb.jpg", work / "script.json"]
     run(["gh", "release", "upload", tag, *[f for f in files if f.exists()], "--clobber"])
     log(f"replaced the video in {tag}")

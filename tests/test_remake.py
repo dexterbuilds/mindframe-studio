@@ -41,3 +41,24 @@ def test_overlay_adds_only_the_new_sounds(tmp_path):
     assert len(y) == len(x)
     assert np.allclose(y[: int(1.9 * sr)], x[: int(1.9 * sr)], atol=1e-3)  # the old coins are not doubled
     assert np.abs(y[int(2.0 * sr): int(2.3 * sr)] - x[int(2.0 * sr): int(2.3 * sr)]).max() > 0.01  # the thud is in
+
+
+def test_replace_refuses_another_storys_release(tmp_path, monkeypatch):
+    # 2026-12-13: a work folder that belonged to the J. C. Bose video was remade into Birbal's flower-story release
+    import json, types
+    from studio import remake
+    flower = {"title": "सबसे अच्छा फूल कौन सा?", "topic": "Birbal: best flower", "lines": [{"text": "गुलाब, कमल..."}] * 11}
+    plants = {"title": "पौधे भी जवाब देते हैं!", "topic": "J. C. Bose", "lines": [{"text": "क्या पौधे..."}] * 10}
+    (tmp_path / "script.json").write_text(json.dumps(plants, ensure_ascii=False))
+    calls = []
+    def fake_run(cmd, **kw):
+        calls.append(cmd)
+        return types.SimpleNamespace(stdout=json.dumps(flower, ensure_ascii=False), returncode=0)
+    monkeypatch.setattr(remake, "run", fake_run)
+    import pytest
+    with pytest.raises(SystemExit, match="wrong source folder"):
+        remake.replace(tmp_path, "video-20261210-1302-kahani")
+    assert not any("upload" in c for c in calls)
+    (tmp_path / "script.json").write_text(json.dumps(flower, ensure_ascii=False))
+    remake.replace(tmp_path, "video-20261210-1302-kahani")
+    assert any("upload" in c for c in calls)

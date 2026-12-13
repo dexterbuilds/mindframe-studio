@@ -26,15 +26,18 @@ const stem = (h: number, lean: number) => (
 );
 
 /** detailed held things: flowers (marigold, rose, lotus, cotton boll), a cloth potli, a scroll */
-function heldThing(hold: string, hnd: {x: number; y: number}, fd: number, t: number, seed: number): React.ReactNode {
-  const sway = Math.sin(t * 1.3 + seed) * 4;
+function heldThing(hold: string, hnd: {x: number; y: number}, fd: number, t: number, seed: number, tight = false): React.ReactNode {
+  const sway = Math.sin(t * 1.3 + seed) * (tight ? 2 : 4);
   const K = {stroke: KINK, strokeWidth: LW * 0.55, strokeLinejoin: 'round' as const};
-  const at = (h: number, body: React.ReactNode) => (
-    <g transform={`translate(${hnd.x} ${hnd.y}) rotate(${fd * 8 + sway} 0 0)`}>
-      {stem(h, fd * 2)}
-      <g transform={`translate(${fd * 2} ${-h})`}>{body}</g>
-    </g>
-  );
+  const at = (h0: number, body: React.ReactNode) => {
+    const h = tight ? h0 * 0.7 : h0; // tucked in: a shorter stem keeps the bloom below the neighbours' faces
+    return (
+      <g transform={`translate(${hnd.x} ${hnd.y}) rotate(${fd * 8 + sway} 0 0)`}>
+        {stem(h, fd * 2)}
+        <g transform={`translate(${fd * 2} ${-h})`}>{body}</g>
+      </g>
+    );
+  };
   if (hold === 'flower') {
     // a marigold (genda): rings of ruffled orange petals, darker towards the middle
     const ring = (r: number, n: number, col: string, off: number) => (
@@ -181,12 +184,20 @@ export const CharacterKahani: React.FC<{
   words: Word[];
   prev?: {actor: Actor; tEnd: number};
   lookAt?: number;
-}> = ({actor, who, x, ground, u, t, tBeat, seed, lieY, words, prev, lookAt = 0}) => {
+  /** someone stands close on the left (1) and/or right (2): a thing being shown goes to the free side */
+  crowd?: number;
+}> = ({actor, who, x, ground, u, t, tBeat, seed, lieY, words, prev, lookAt = 0, crowd = 0}) => {
   const look = who.look;
   const B = kahaniBody(look);
   const R = B.R;
   const dir = actor.facing === 'left' ? -1 : actor.facing === 'right' ? 1 : 0;
   const faceDir = dir || lookAt;
+  // a thing being shown is held out on the facing side, unless someone stands close there (it would cover their
+  // face): then on the free side, or tucked in at the chest when people stand close on both sides
+  const blocked = (sd: number) => !!(crowd & (sd < 0 ? 1 : 2));
+  const want = faceDir < 0 ? -1 : 1;
+  const showSd = blocked(want) && !blocked(-want) ? -want : want;
+  const tight = blocked(want) && blocked(-want);
   const isWork = actor.pose === 'work';
   let P = toonPose(actor.pose, B, tBeat, t, seed, faceDir, actor.talking);
   if (prev && prev.actor.pose !== actor.pose && tBeat < 0.36) {
@@ -212,8 +223,9 @@ export const CharacterKahani: React.FC<{
     else if (free && actor.hold === 'onion') set(fi, {x: fd0 * (B.sw + 8), y: ny0 + 2 + Math.sin(t * 2) * 0.8});
     else if (free && (actor.hold === 'pinch' || actor.hold === 'laddoo')) set(fi, {x: fd0 * (R * 0.95), y: ny0 - R * 0.55 + Math.sin(t * 1.5) * 0.6});
     // a thing being shown (a flower, a scroll): held up beside the face so the viewer sees it while it is named
-    else if (free && actor.hold && SHOWN.has(actor.hold)) set(fi, {x: fd0 * (B.sw + 9), y: ny0 + 1 + Math.sin(t * 1.6 + seed) * 0.7});
-    else if (free && actor.hold === 'potli') set(fi, {x: fd0 * (B.sw + 8), y: ny0 + 6});
+    else if (free && actor.hold && SHOWN.has(actor.hold))
+      set(showSd < 0 ? 0 : 1, {x: showSd * (tight ? B.sw + 2 : B.sw + 9), y: ny0 + (tight ? 9 : 1) + Math.sin(t * 1.6 + seed) * 0.7});
+    else if (free && actor.hold === 'potli') set(showSd < 0 ? 0 : 1, {x: showSd * (tight ? B.sw + 2 : B.sw + 8), y: ny0 + 6});
   }
   const wph = (t * 1.5 + hash(seed)) % 1;
   const hit = isWork && wph > 0.62 && wph < 0.75;
@@ -708,7 +720,7 @@ export const CharacterKahani: React.FC<{
               <circle cx={hnd.x} cy={hnd.y - 3} r={2} fill="#fbfaf5" stroke={KINK} strokeWidth={LW * 0.4} />
             </g>
           );
-        if (SHOWN.has(hold) || hold === 'potli') return heldThing(hold, hnd, fd, t, seed);
+        if (SHOWN.has(hold) || hold === 'potli') return heldThing(hold, arms[showSd < 0 ? 0 : 1].c, showSd, t, seed, tight);
         if (hold === 'book') return <rect x={hnd.x - 6} y={hnd.y - 4} width={12} height={9} rx={1} fill="#3f88c5" stroke={KINK} strokeWidth={LW * 0.7} />;
         // rope: from both hands down past the feet (pulling a bucket up a well)
         return <path d={`M${lo.x},${lo.y} L${hnd.x},${hnd.y} L${hnd.x + fd * 14},${hnd.y + 40}`} stroke="#c9a16a" strokeWidth={1.6} fill="none" />;
