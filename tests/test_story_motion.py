@@ -115,3 +115,30 @@ def test_motion_pass_only_where_turned_on():
     shots = [{"place": "park", "cast": [{"id": "golu", "x": 0.5, "pose": "stand"}]}]
     assert "sfx" not in compiler.compile_plan(dict(cfg, motion_pass=False), s, words, shots, "kahani", "m0")["beats"][0]
     assert compiler.compile_plan(dict(cfg, motion_pass=True), s, words, shots, "kahani", "m1")["beats"][0]["sfx"][0]["id"] == "thud"
+
+
+def test_motion_shows_what_a_speaker_names():
+    # owner 2026-12-13: "when Birbal says the flower, show him holding the flower"
+    b = [{"id": "birbal", "x": 0.4, "pose": "stand", "facing": "right"}]
+    assert _one("हुज़ूर, सबसे अच्छा फूल है... कपास का फूल!", cast=b, place="park")["cast"][0].get("hold") is None  # narrator line
+    from studio import motion
+    lines = [_ln(0, "हुज़ूर, सबसे अच्छा फूल है... कपास का फूल!", "birbal"), _ln(1, "कपास? ना ख़ुशबू, ना रंग!"), _ln(2, "फिर सब चुप।")]
+    got = [[a.get("hold") for a in s["cast"]] for s in motion.apply([{"place": "park", "cast": b}] * 3, lines)]
+    assert got == [["cotton"], ["cotton"], [None]]  # named -> held; still named -> still held; not named -> put away
+    assert motion.apply([{"place": "park", "cast": b}], [_ln(0, "गुलाब, जहाँपनाह!", "birbal")])[0]["cast"][0]["hold"] == "rose"
+    assert motion.apply([{"place": "park", "cast": b}], [_ln(0, "सबसे अच्छा फूल कौन सा है?", "birbal")])[0]["cast"][0].get("hold") is None
+    assert _one("तेनाली ने पोटली खोली।")["cast"][0]["hold"] == "potli"
+
+
+def test_no_two_people_look_alike():
+    from studio import compiler
+    fixed = {"birbal": {"look": {"hat": "turban", "mustache": True, "beard": False, "body": "slim", "plume": True}}}
+    script = {"cast": [{"id": "birbal", "name": "Birbal", "gender": "male"},
+                       {"id": "ginti_mantri", "name": "Mantri", "gender": "male", "look": {"hat": "turban", "mustache": True, "body": "slim", "plume": True}},
+                       {"id": "sipahi", "name": "Sipahi", "gender": "male", "look": {"hat": "turban", "mustache": True, "body": "slim"}}]}
+    cast = compiler.looks(script, 1, fixed)
+    sigs = [compiler._sig(c["look"]) for c in cast]
+    assert len(set(sigs)) == 3, sigs
+    assert cast[0]["look"]["hat"] == "turban" and cast[0]["look"]["plume"]  # Birbal keeps his look
+    assert not any(c["look"].get("plume") for c in cast[1:])  # the kalgi is Birbal's alone
+    assert all(c["look"]["hat"] != "turban" for c in cast[1:])

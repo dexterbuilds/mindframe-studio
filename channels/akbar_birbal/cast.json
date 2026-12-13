@@ -47,10 +47,11 @@
     "accent": "#f77f00",
     "hat": "turban",
     "mustache": true,
-    "body": "average",
-    "height": 1.0,
+    "body": "slim",
+    "height": 1.04,
     "glasses": false,
-    "beard": false
+    "beard": false,
+    "plume": true
    },
    "bio": "Birbal: calm, witty minister; answers with a clever trick, never with anger."
   },
@@ -65,17 +66,17 @@
     "kokoro": "hm_omega"
    },
    "look": {
-    "hairStyle": "short",
+    "hairStyle": "receding",
     "hair": "#2b2b2b",
     "skin": "#c68b62",
     "top": "#e76f51",
     "outfit": "kurti",
     "bottom": "#f4f1ea",
     "accent": "#f4c430",
-    "hat": "turban",
-    "mustache": true,
+    "hat": "topi",
+    "mustache": false,
     "body": "round",
-    "height": 0.98,
+    "height": 0.94,
     "glasses": false,
     "beard": false
    },

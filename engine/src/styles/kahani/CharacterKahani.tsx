@@ -12,6 +12,127 @@ import {blendPose, ik, settle, toonPose, type Body, type P} from '../toon2d/toon
 export const KINK = '#2a1d17';
 const LW = 1.9;
 
+/** things held up to be shown while the words name them (motion pass: "...कपास का फूल!") */
+const SHOWN = new Set<string>(['flower', 'rose', 'lotus', 'cotton', 'scroll']);
+
+/** a stem with two leaves, from the hand up to the bloom (local coords: hand at 0,0) */
+const stem = (h: number, lean: number) => (
+  <g>
+    <path d={`M0,0 Q${lean * 0.6},${-h * 0.5} ${lean},${-h}`} fill="none" stroke="#2d6a4f" strokeWidth={1.5} strokeLinecap="round" />
+    <path d={`M${lean * 0.25},${-h * 0.35} q-6,-2 -8,-7 q6,0 8,7 Z`} fill="#52b788" stroke={KINK} strokeWidth={0.7} />
+    <path d={`M${lean * 0.45},${-h * 0.6} q6,-2 8,-7 q-6,0 -8,7 Z`} fill="#40916c" stroke={KINK} strokeWidth={0.7} />
+    <path d={`M${lean * 0.25 - 1.5},${-h * 0.35 - 1.5} l-4,-3`} stroke="#2d6a4f" strokeWidth={0.5} />
+  </g>
+);
+
+/** detailed held things: flowers (marigold, rose, lotus, cotton boll), a cloth potli, a scroll */
+function heldThing(hold: string, hnd: {x: number; y: number}, fd: number, t: number, seed: number): React.ReactNode {
+  const sway = Math.sin(t * 1.3 + seed) * 4;
+  const K = {stroke: KINK, strokeWidth: LW * 0.55, strokeLinejoin: 'round' as const};
+  const at = (h: number, body: React.ReactNode) => (
+    <g transform={`translate(${hnd.x} ${hnd.y}) rotate(${fd * 8 + sway} 0 0)`}>
+      {stem(h, fd * 2)}
+      <g transform={`translate(${fd * 2} ${-h})`}>{body}</g>
+    </g>
+  );
+  if (hold === 'flower') {
+    // a marigold (genda): rings of ruffled orange petals, darker towards the middle
+    const ring = (r: number, n: number, col: string, off: number) => (
+      <g>
+        {Array.from({length: n}).map((_, k) => {
+          const a = (k / n) * Math.PI * 2 + off;
+          return <ellipse key={k} cx={Math.cos(a) * r} cy={Math.sin(a) * r * 0.9} rx={3.1} ry={2.3} transform={`rotate(${(a * 180) / Math.PI} ${Math.cos(a) * r} ${Math.sin(a) * r * 0.9})`} fill={col} {...K} strokeWidth={0.5} />;
+        })}
+      </g>
+    );
+    return at(17, (
+      <g>
+        {ring(6.2, 12, '#f8961e', 0)}
+        {ring(4, 9, '#f3722c', 0.3)}
+        {ring(2, 6, '#e85d04', 0.6)}
+        <circle r={1.6} fill="#9d4400" />
+      </g>
+    ));
+  }
+  if (hold === 'rose')
+    // a red rose: a cup of outer petals, a spiral bud, a light edge
+    return at(18, (
+      <g {...K}>
+        <path d="M-6.5,0 Q-7.5,-7 -2,-8 Q0,-5 2,-8 Q7.5,-7 6.5,0 Q4,5.5 0,5.5 Q-4,5.5 -6.5,0 Z" fill="#c1121f" />
+        <path d="M-4.5,-1 Q-4,-6.5 0,-6.5 Q4,-6.5 4.5,-1 Q2,2.5 0,2.5 Q-2,2.5 -4.5,-1 Z" fill="#e5383b" />
+        <path d="M-2.2,-2.5 Q0,-5 2.2,-2.5 Q0,-0.5 -1,-2.2" fill="none" stroke="#7a0010" strokeWidth={0.7} />
+        <path d="M-5.5,1 Q0,4 5.5,1" fill="none" stroke="#7a0010" strokeWidth={0.6} />
+        <path d="M-4.6,-4 Q-3.4,-6 -1.6,-6.4" fill="none" stroke="#ff8fa3" strokeWidth={0.8} />
+        <path d="M-5,5 l-3,3 M5,5 l3,3 M0,6 l0,3.5" stroke="#2d6a4f" strokeWidth={1.2} />
+      </g>
+    ));
+  if (hold === 'lotus')
+    // a pink lotus: pointed petals fanned open, a yellow seed head
+    return at(16, (
+      <g {...K} strokeWidth={0.55}>
+        {[-62, -32, 32, 62].map((a) => (
+          <path key={a} d="M0,2 Q-3.2,-4 0,-10 Q3.2,-4 0,2 Z" transform={`rotate(${a})`} fill="#f4acb7" />
+        ))}
+        {[-15, 15].map((a) => (
+          <path key={a} d="M0,2 Q-3.4,-5 0,-11 Q3.4,-5 0,2 Z" transform={`rotate(${a})`} fill="#ff8fab" />
+        ))}
+        <path d="M0,2 Q-3.6,-5 0,-12 Q3.6,-5 0,2 Z" fill="#ffb3c6" />
+        <path d="M0,-1 L0,-9" stroke="#e5989b" strokeWidth={0.5} />
+        <ellipse cx={0} cy={0.5} rx={3.2} ry={1.6} fill="#ffd166" />
+        <path d="M-9,3 Q0,7 9,3 Q0,4.5 -9,3 Z" fill="#52b788" />
+      </g>
+    ));
+  if (hold === 'cotton')
+    // a cotton boll (kapas): white fluffy locks bursting from a dry brown star of a pod
+    return at(17, (
+      <g>
+        {[0, 72, 144, 216, 288].map((a) => (
+          <path key={a} d="M0,0 L-2.4,6 L0,9.5 L2.4,6 Z" transform={`rotate(${a + 36})`} fill="#7f5539" stroke={KINK} strokeWidth={0.55} strokeLinejoin="round" />
+        ))}
+        {[[-3.6, -1.6, 4.2], [3.6, -1.6, 4.2], [-2.2, 2.8, 3.8], [2.2, 2.8, 3.8], [0, -3.4, 4.6]].map(([x, y, r], k) => (
+          <circle key={k} cx={x} cy={y} r={r} fill={k === 4 ? '#ffffff' : '#f8f9fa'} stroke={KINK} strokeWidth={0.55} />
+        ))}
+        {[[-3.6, -1.6], [3.6, -1.6], [0, -3.4]].map(([x, y], k) => (
+          <path key={k} d={`M${x - 2},${y + 1.4} q2,1.2 4,0`} fill="none" stroke="#ced4da" strokeWidth={0.6} />
+        ))}
+        <circle cx={-1.2} cy={-5} r={1.4} fill="#ffffff" opacity={0.9} />
+        {[0, 1, 2].map((k) => (
+          <circle key={`w${k}`} cx={Math.sin(t * 0.9 + k * 2.1) * 8} cy={-9 - ((t * 4 + k * 3) % 9)} r={0.7} fill="#ffffff" opacity={0.75} />
+        ))}
+      </g>
+    ));
+  if (hold === 'scroll')
+    // a royal scroll held out, half unrolled: two wooden rollers, cream paper, lines of writing, a red seal
+    return (
+      <g transform={`translate(${hnd.x} ${hnd.y - 6}) rotate(${fd * -8 + sway * 0.4})`} {...K}>
+        <rect x={-8} y={-9} width={16} height={19} fill="#fdf0d5" />
+        {[-5, -2, 1, 4].map((y) => (
+          <line key={y} x1={-5.5} y1={y} x2={y === 4 ? 2 : 5.5} y2={y} stroke="#9c6644" strokeWidth={0.6} />
+        ))}
+        <circle cx={4.5} cy={6.5} r={1.8} fill="#c1121f" strokeWidth={0.5} />
+        {[-9.5, 9.5].map((y) => (
+          <g key={y}>
+            <rect x={-10} y={y - 1.6} width={20} height={3.2} rx={1.6} fill="#e9d8a6" />
+            <circle cx={-10.5} cy={y} r={1.5} fill="#99582a" />
+            <circle cx={10.5} cy={y} r={1.5} fill="#99582a" />
+          </g>
+        ))}
+      </g>
+    );
+  // potli: a little cloth bag hanging from the hand by its gathered neck, a gold drawstring
+  return (
+    <g transform={`translate(${hnd.x} ${hnd.y}) rotate(${sway * 0.6})`} {...K}>
+      <path d="M-2.5,1.5 Q-9,6 -8,12 Q-6.5,17 0,17 Q6.5,17 8,12 Q9,6 2.5,1.5 Z" fill="#9d0208" />
+      <path d="M-5.5,9 Q0,11 5.5,9" fill="none" stroke="#f4c430" strokeWidth={0.7} />
+      <circle cx={-3} cy={13} r={0.9} fill="#f4c430" stroke="none" />
+      <circle cx={2.5} cy={14} r={0.9} fill="#f4c430" stroke="none" />
+      <path d="M-3,-1 L-2.5,1.5 L2.5,1.5 L3,-1 Z" fill="#6a040f" />
+      <path d="M-2.5,1.5 Q-5,4 -4,6.5 M2.5,1.5 Q5,4 4,6.5" fill="none" stroke="#f4c430" strokeWidth={0.9} />
+      <ellipse cx={-4} cy={7} rx={1.4} ry={2} fill="#ffffff" opacity={0.18} stroke="none" />
+    </g>
+  );
+}
+
 export function kahaniBody(look: Look): Body {
   const kid = !!look.kid;
   const round = look.body === 'round';
@@ -90,6 +211,9 @@ export const CharacterKahani: React.FC<{
     } else if (free && actor.hold === 'lamp') set(fi, {x: fd0 * (B.sw + 7), y: ny0 + 12});
     else if (free && actor.hold === 'onion') set(fi, {x: fd0 * (B.sw + 8), y: ny0 + 2 + Math.sin(t * 2) * 0.8});
     else if (free && (actor.hold === 'pinch' || actor.hold === 'laddoo')) set(fi, {x: fd0 * (R * 0.95), y: ny0 - R * 0.55 + Math.sin(t * 1.5) * 0.6});
+    // a thing being shown (a flower, a scroll): held up beside the face so the viewer sees it while it is named
+    else if (free && actor.hold && SHOWN.has(actor.hold)) set(fi, {x: fd0 * (B.sw + 9), y: ny0 + 1 + Math.sin(t * 1.6 + seed) * 0.7});
+    else if (free && actor.hold === 'potli') set(fi, {x: fd0 * (B.sw + 8), y: ny0 + 6});
   }
   const wph = (t * 1.5 + hash(seed)) % 1;
   const hit = isWork && wph > 0.62 && wph < 0.75;
@@ -185,7 +309,7 @@ export const CharacterKahani: React.FC<{
   const hat = look.hat ?? 'none';
 
   const hairCap = () => {
-    if (look.hairStyle === 'bald' || hat === 'crown' || hat === 'turban' || hat === 'gamchha') return null;
+    if (look.hairStyle === 'bald' || hat === 'crown' || hat === 'turban' || hat === 'gamchha' || hat === 'topi') return null;
     const capTop = head.y - R * 1.04;
     const side = look.hairStyle === 'receding' ? 0.55 : 1;
     if (look.hairStyle === 'receding')
@@ -239,6 +363,30 @@ export const CharacterKahani: React.FC<{
           <path d={`M${head.x - R * 0.9},${y0 - R * 0.3} Q${head.x},${y0 - R * 0.75} ${head.x + R * 0.95},${y0 - R * 0.55}`} fill="none" stroke={shade(col, -0.3)} strokeWidth={1.2} />
           <path d={`M${head.x - R * 0.95},${y0 - R * 0.6} Q${head.x},${y0 - R * 1.0} ${head.x + R * 0.8},${y0 - R * 0.85}`} fill="none" stroke={shade(col, -0.3)} strokeWidth={1.2} />
           <circle cx={head.x + f * R * 0.15} cy={y0 - R * 0.42} r={R * 0.13} fill="#e9c46a" strokeWidth={0.6} />
+          {look.plume && (
+            // Birbal's kalgi: a white plume rising from a jewel, curling back (only he wears it, so he is known at a glance)
+            <g transform={`rotate(${Math.sin(t * 1.7 + seed) * 4} ${head.x + f * R * 0.15} ${y0 - R * 0.5})`}>
+              <path d={`M${head.x + f * R * 0.15},${y0 - R * 0.5} Q${head.x + f * R * 0.1},${y0 - R * 1.5} ${head.x - f * R * 0.45},${y0 - R * 1.75} Q${head.x - f * R * 0.05},${y0 - R * 1.25} ${head.x + f * R * 0.32},${y0 - R * 0.55} Z`} fill="#fdfcf7" />
+              <path d={`M${head.x + f * R * 0.17},${y0 - R * 0.6} Q${head.x + f * R * 0.05},${y0 - R * 1.3} ${head.x - f * R * 0.35},${y0 - R * 1.6}`} fill="none" stroke="#c9c2ae" strokeWidth={0.7} />
+              <circle cx={head.x + f * R * 0.17} cy={y0 - R * 0.5} r={R * 0.11} fill="#d62828" strokeWidth={0.6} />
+            </g>
+          )}
+        </g>
+      );
+    }
+    if (hat === 'topi') {
+      // a tall Mughal-court topi: a high rounded crown over a jewelled band (courtiers; never Birbal's turban)
+      const y0 = head.y - R * 0.55;
+      const col = look.accent;
+      return (
+        <g stroke={KINK} strokeWidth={LW * 0.8} strokeLinejoin="round">
+          <path d={`M${head.x - R * 0.92},${y0 + R * 0.05} Q${head.x - R * 0.95},${y0 - R * 1.45} ${head.x + f * R * 0.15},${y0 - R * 1.55} Q${head.x + R * 0.95},${y0 - R * 1.4} ${head.x + R * 0.92},${y0 + R * 0.05} Z`} fill={col} />
+          <path d={`M${head.x - R * 0.5},${y0 - R * 1.1} Q${head.x},${y0 - R * 1.35} ${head.x + R * 0.55},${y0 - R * 1.05}`} fill="none" stroke={shade(col, -0.28)} strokeWidth={1.1} />
+          <rect x={head.x - R * 0.98} y={y0 - R * 0.2} width={R * 1.96} height={R * 0.32} rx={R * 0.08} fill={shade(col, -0.3)} />
+          {[-0.55, 0, 0.55].map((q) => (
+            <circle key={q} cx={head.x + q * R} cy={y0 - R * 0.04} r={R * 0.07} fill="#f4f1ea" strokeWidth={0.4} />
+          ))}
+          <circle cx={head.x + f * R * 0.15} cy={y0 - R * 1.55} r={R * 0.1} fill="#e9c46a" strokeWidth={0.6} />
         </g>
       );
     }
@@ -560,6 +708,7 @@ export const CharacterKahani: React.FC<{
               <circle cx={hnd.x} cy={hnd.y - 3} r={2} fill="#fbfaf5" stroke={KINK} strokeWidth={LW * 0.4} />
             </g>
           );
+        if (SHOWN.has(hold) || hold === 'potli') return heldThing(hold, hnd, fd, t, seed);
         if (hold === 'book') return <rect x={hnd.x - 6} y={hnd.y - 4} width={12} height={9} rx={1} fill="#3f88c5" stroke={KINK} strokeWidth={LW * 0.7} />;
         // rope: from both hands down past the feet (pulling a bucket up a well)
         return <path d={`M${lo.x},${lo.y} L${hnd.x},${hnd.y} L${hnd.x + fd * 14},${hnd.y + 40}`} stroke="#c9a16a" strokeWidth={1.6} fill="none" />;

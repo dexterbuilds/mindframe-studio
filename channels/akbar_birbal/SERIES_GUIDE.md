@@ -61,7 +61,8 @@ shows its own words**:
     outside `village`, `forest`, `lake`, `mountain`, `park` (never `kitchen`/`office`: modern rooms)
   - poses: stand sit walk run crouch lie head_in_hands stroke_beard wave point talk cheer work
   - walking: actor `to` (end x; -0.35..1.35, past the edge = off screen) and `at` (start, 0..1 of the line)
-  - holds: lamp, kalash, kalash_tip, pinch, onion, knife, laddoo, coin, book, rope, pot (on the head!)
+  - holds: lamp, kalash, kalash_tip, pinch, onion, knife, laddoo, coin, book, rope, pot (on the head!), flower, rose, lotus,
+    cotton, potli, scroll
   - props: flour, onion, coins_spill, board, laddoos, hawan, lock, chest (label "gold" full of gold / "empty"; "open" = grey stones), diya,
     pot_fire, crowd, cart, bucket, books, plants, stars, camel, kite, bonfire, rocks, birds
   - sfx: anklet, growl, clink, coins, thud, creak, laugh, gasp, footsteps (no word), chop, knock, lock; `word=` to

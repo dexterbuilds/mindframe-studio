@@ -28,7 +28,8 @@ PROPS = ["coin", "stumps", "bat", "ball", "newspapers", "birds", "rocket", "airp
          "onion", "flour", "coins_spill", "board", "laddoos", "hawan", "lock"]
 STYLES = ["2d", "anime", "3d", "toon", "kahani"]
 HOLDS = ["bat", "hammer", "newspaper", "coin", "rope", "book", "pot", "javelin", "egg",
-         "lamp", "onion", "knife", "kalash", "kalash_tip", "pinch", "laddoo"]
+         "lamp", "onion", "knife", "kalash", "kalash_tip", "pinch", "laddoo",
+         "flower", "rose", "lotus", "cotton", "potli", "scroll"]
 SFX = ["anklet", "growl", "clink", "coins", "thud", "creak", "laugh", "gasp", "footsteps", "chop", "knock", "lock", "smash"]
 LIE_OK = ("bedroom", "park", "beach", "living_room", "mind_space", "village", "forest",
           "palace", "treasury", "royal_kitchen", "corridor", "royal_chamber", "storeroom")
@@ -69,7 +70,7 @@ def pick(v, allowed, default):
 
 
 LOOK_KEYS = {"skin", "hair", "hairStyle", "top", "bottom", "accent", "body", "height", "glasses", "beard", "head", "outfit", "mustache", "bindi", "earrings",
-             "hat", "kid", "pattern", "anklets", "ghost"}
+             "hat", "kid", "pattern", "anklets", "ghost", "plume"}
 
 
 def looks(script, seed, fixed=None):
@@ -107,6 +108,37 @@ def looks(script, seed, fixed=None):
         )
         if cast[-1]["look"].get("kid"):  # a child never gets a beard or moustache
             cast[-1]["look"].update(beard=False, mustache=False)
+    return distinct(cast, fixed)
+
+
+def _sig(look):
+    """what tells two cartoon people apart at a glance: headwear, facial hair, build"""
+    return (look.get("hat") or "none", bool(look.get("mustache")), bool(look.get("beard")), look.get("body"))
+
+
+def distinct(cast, fixed=None):
+    """nobody may look like someone else in the same video (owner 2026-12-13: the darbari looked like Birbal).
+    Recurring characters (cast.json) keep their look; a scripted extra who matches anyone already on screen at a glance
+    gets other headwear (a court topi, then bare head, then a gamchha) and loses the moustache if that still matches.
+    Only Birbal (the recurring character with plume) wears the kalgi."""
+    fixed = fixed or {}
+    order = sorted(range(len(cast)), key=lambda i: cast[i]["id"] not in fixed)  # recurring characters claim their look first
+    taken = []
+    for i in order:
+        c, look = cast[i], cast[i]["look"]
+        if look.get("plume") and not (fixed.get(c["id"]) or {}).get("look", {}).get("plume"):
+            look.pop("plume")
+        if c["id"] not in fixed and not look.get("kid"):
+            turban_men = [s for s in taken if s[0] == "turban"]
+            for hat in ("topi", "none", "gamchha"):
+                if _sig(look) not in taken and not (look.get("hat") == "turban" and turban_men):
+                    break
+                look["hat"] = hat
+                if hat == "none" and look.get("hairStyle") == "bald":
+                    look["hairStyle"] = "receding"
+            if _sig(look) in taken:
+                look["mustache"] = not look.get("mustache")
+        taken.append(_sig(look))
     return cast
 
 

@@ -16,7 +16,9 @@ Vocabulary — use ONLY these ids:
   run, crouch (bending down, picking up, hiding), stroke_beard (thinking, or a guilty brush of the beard)
 - walking: an actor may have "to": end x (-0.35..1.35; past the edge = enters/leaves the frame) and "walkAt": 0..1, when
   in the line the walk starts. Use it whenever the line says someone goes, comes, walks or runs.
-- hold (optional, kahani): lamp, kalash, kalash_tip (poured out), pinch (of powder), onion, knife, laddoo, coin, book, rope, pot (on the head)
+- hold (optional, kahani): lamp, kalash, kalash_tip (poured out), pinch (of powder), onion, knife, laddoo, coin, book, rope, pot (on the head),
+  flower (marigold), rose, lotus, cotton (kapas boll), potli (cloth bag), scroll. Whenever a line NAMES a thing a character
+  has, gives or shows ("कपास का फूल!"), that character holds it in that line - the picture shows what the words say.
 - expression: neutral, happy, sad, anxious, calm, surprised, tired, angry, hopeful
 - shot: wide, medium, close        move: static, push_in, pull_out, pan_left, pan_right, drift
 - fx (0-2): rain, snow, sparkles, petals, dust, thought_cloud, heart_glow, storm_cloud, speed_lines, light_rays

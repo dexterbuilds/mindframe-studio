@@ -138,7 +138,8 @@ export type Look = {
   bindi?: boolean;
   earrings?: boolean;
   // kahani style only
-  hat?: 'none' | 'crown' | 'turban' | 'cap' | 'gamchha';
+  hat?: 'none' | 'crown' | 'turban' | 'cap' | 'gamchha' | 'topi'; // topi = a tall Mughal-court cap (courtiers)
+  plume?: boolean; // a jewelled kalgi on the turban: Birbal's alone
   kid?: boolean; // a child: shorter, bigger head
   pattern?: 'plain' | 'checks' | 'stripes';
   anklets?: boolean; // silver ghungroo anklets that jingle when the feet move
@@ -180,7 +181,13 @@ export type Hold =
   | 'kalash' // a brass kalash hugged at the chest
   | 'kalash_tip' // a kalash tipped upside down, coins pouring out
   | 'pinch' // a pinch of white powder on the fingertips
-  | 'laddoo'; // a laddoo
+  | 'laddoo' // a laddoo
+  | 'flower' // a marigold held up to show
+  | 'rose' // a red rose held up to show
+  | 'lotus' // a pink lotus held up to show
+  | 'cotton' // a cotton boll (kapas) held up to show
+  | 'potli' // a little cloth bag hanging from the hand
+  | 'scroll'; // a half-unrolled royal scroll held out
 
 /** a sound effect at an absolute time; 2D styles also draw its sound-word (छन! खन! धड़ाम!) */
 export type SfxId = 'anklet' | 'growl' | 'clink' | 'coins' | 'thud' | 'creak' | 'laugh' | 'gasp' | 'footsteps' | 'chop' | 'knock' | 'lock' | 'smash';

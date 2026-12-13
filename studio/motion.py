@@ -42,8 +42,14 @@ WALK_EXACT = {"चल", "आगे", "निकल", "भाग", "दौड़"
 WALK_NEXT = ("पड़ा", "पड़ी", "पड़े", "दिया", "दिए", "दी", "बढ़ा", "बढ़ी", "बढ़े", "गया", "गई", "गए")
 
 HOLD_WORDS = [
+    (("कपास",), "cotton"),  # before फूल: "कपास का फूल" is a cotton boll
+    (("गुलाब",), "rose"),
+    (("कमल",), "lotus"),
+    (("फूल", "गेंदा", "गेंदे", "चमेली"), "flower"),
+    (("पोटली", "थैली", "थैला"), "potli"),
+    (("फ़रमान", "फरमान", "चिट्ठी", "पत्र"), "scroll"),  # not "ख़त": it is inside ख़तरा
     (("दीया", "दीये", "दीपक", "दिया जला", "लालटेन", "मशाल"), "lamp"),
-    (("किताब", "पोथी", "कॉपी", "बही"), "book"),
+    (("किताब", "पोथी", "कॉपी", "बही", "ग्रंथ"), "book"),
     (("हथौड़",), "hammer"),
     (("रस्सी", "डोर"), "rope"),
     (("प्याज़", "प्याज"), "onion"),
@@ -56,7 +62,11 @@ HOLD_WORDS = [
     (("अख़बार", "अखबार"), "newspaper"),
     (("बल्ला",), "bat"),
 ]
-HOLD_VERB = ("लेकर", "लिए", "लिया", "पकड़", "उठा", "थाम", "हाथ", "पढ़", "लाया", "लाई", "लाए", "दिखा", "खाया", "खाई", "खाने", "खाते", "बजा", "ठोक")  # word starts
+HOLD_VERB = ("लेकर", "लिए", "लिया", "पकड़", "उठा", "थाम", "हाथ", "पढ़", "लाया", "लाई", "लाए", "दिखा", "खाया", "खाई", "खाने", "खाते", "बजा", "ठोक",
+             "खोल", "तोड़", "सूँघ", "सूंघ")  # word starts
+# things a character only has to NAME in their own line to be shown holding them ("हुज़ूर... कपास का फूल!"): the owner
+# wants the picture to show what the words say, in detail (2026-12-13). A question ("कौन सा फूल?") does not count.
+SHOW_NAMED = {"cotton", "rose", "lotus", "flower", "potli", "scroll", "book"}
 HOLD_EXACT = {"ली", "ले"}
 FREE_POSE = ("stand", "walk", "talk", "sit", "point", "run")
 
@@ -126,11 +136,14 @@ def _walk_kind(ln):
 def _hold_for(ln):
     text = ln["text"]
     ws = _words(text)
-    if not any(_starts(w, HOLD_VERB) or w in HOLD_EXACT for w in ws):
+    thing = next((hold for keys, hold in HOLD_WORDS if any(k in text for k in keys)), None)
+    if thing is None:
         return None
-    for keys, hold in HOLD_WORDS:
-        if any(k in text for k in keys):
-            return hold
+    if any(_starts(w, HOLD_VERB) or w in HOLD_EXACT for w in ws):
+        return thing
+    spoken = ln.get("speaker") not in (None, "", "narrator")
+    if spoken and thing in SHOW_NAMED and "?" not in text:
+        return thing
     return None
 
 
@@ -172,6 +185,7 @@ class Pass:
         self.room, self.left = None, 0
         self.heard = {}  # sfx id -> line indexes it was added on (each sound at most twice a video, 2+ lines apart)
         self.n = -1
+        self.had = {}  # actor id -> (thing, line) last shown in their hand
 
     def shot(self, s, ln):
         self.n += 1
@@ -235,12 +249,26 @@ class Pass:
             a["walkAt"] = 0.1
 
     def _hold(self, s, ln, cast):
-        hold = _hold_for(ln)
-        if not hold or any(a.get("hold") for a in cast):
+        for a in cast:
+            if a.get("hold"):
+                self.had[a.get("id")] = (a["hold"], self.n)
+        if any(a.get("hold") for a in cast):
             return
-        a = _subject(cast, ln.get("speaker"), s.get("focus"))
+        hold = _hold_for(ln)
+        a = _subject(cast, ln.get("speaker"), s.get("focus")) if hold else None
         if a is not None and a.get("pose", "stand") in FREE_POSE:
             a["hold"] = hold
+            self.had[a.get("id")] = (hold, self.n)
+            return
+        # still holding it: a thing shown in the last two lines stays in that hand while the words keep naming it
+        text = ln["text"]
+        for a in cast:
+            thing, n = self.had.get(a.get("id"), (None, -9))
+            keys = next((k for k, h in HOLD_WORDS if h == thing), ())
+            if thing and self.n - n <= 2 and any(k in text for k in keys) and a.get("pose", "stand") in FREE_POSE:
+                a["hold"] = thing
+                self.had[a.get("id")] = (thing, self.n)
+                return
 
     def _sfx(self, s, ln, cast):
         if s.get("sfx"):

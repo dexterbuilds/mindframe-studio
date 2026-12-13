@@ -1,11 +1,3 @@
 {"patch": [
- {},
- {"cast": [["tenali", 0.3, "walk", "angry", "r", {"to": 1.15}]]},
- {"cast": [["raja", 0.5, "stroke_beard", "sad", "f"]]},
- {"cast": [["sandeshvahak", -0.05, "walk", "calm", "r", {"to": 0.4}]], "props": [["crowd", 0.6]]},
- {},
- {"cast": [["tenali", 0.45, "stand", "calm", "f"]]},
- {},
- {"cast": [["raja", 0.5, "stand", "surprised", "f", {"hold": "newspaper"}]]},
- {}, {}, {}
+ {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}
 ]}
