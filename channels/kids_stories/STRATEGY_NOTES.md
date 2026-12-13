@@ -22,40 +22,49 @@ content. Facts marked (verify) still need a primary source.
    says about this Page's eligibility (children-focused rule, see Money map) and record it here. If ineligible,
    Facebook stays a reach channel. Creator Fast Track is closed to us (needs 20K followers elsewhere and no FB reel
    in the past 6 months; [Meta](https://creators.facebook.com/creator-fast-track)).
-2. **Label every Instagram post as AI: `is_ai_generated=true` (owner OK 2026-12-12; live from the next reel).** Since 2 Dec 2026
-   Meta drops unlabelled realistic AI content, "realistic-sounding audio" included, from recommendations, and repeat
-   cases can lose the whole account's recommendations (press, citing Meta). Cartoons are exempt but our narrator
-   sounds human, and Instagram brings 97% of our views. Meta says the label itself is not penalized. The API field
-   exists ([Meta changelog, 22 Jun 2026](https://developers.facebook.com/documentation/instagram-platform/changelog));
-   the pipeline sends it and logs a warning if a post reads back unlabelled. YouTube stays `synthetic_media: false`: YouTube exempts fully animated video and
-   says disclosure never cuts reach or money ([YouTube](https://support.google.com/youtube/answer/14328491)). (research/2026-12-12.md)
-3. **Long-form compilations on YouTube (build now; needs the owner's OK).** Every week, join the week's Shorts by
+2. **Rewatch hooks (writer, live from 2026-12-13).** Instagram tests each reel on ~110-160 accounts, then stops; the
+   one reel that grew on day 2 (मूँछ, 155 -> 274) was rewatched (81.4 s average on 58.7 s). Watch time and sends are
+   what Instagram ranks on; our sends are 0. See Writer rules. (research/2026-12-13.md)
+3. **Measure what Instagram ranks on (pipeline; needs the owner's OK).** Add `reels_skip_rate`, replays and total
+   watch time to performance.json; learnings.md sorts by watch % and day-2 growth, not views a day
+   ([Meta](https://developers.facebook.com/documentation/instagram-platform/reference/instagram-media/insights)).
+4. **Long-form compilations on YouTube (build now; needs the owner's OK).** Every week, join the week's Shorts by
    series into a 10-15 min video ("अकबर बीरबल की 10 मज़ेदार कहानियाँ | Akbar Birbal Ki Kahaniyan"), one series per
    video with a title card between stories, plus a fresh narrated intro and a one-line link between stories, so it
    adds something new rather than only joining Shorts. Why now: the biggest Hindi story channel (Hindi Fairy Tales, 12.3M subs)
    posts only 10-17 min videos, 0.4M-3.5M views each; YouTube says channels with both formats grow faster; Shorts
    money will need a rolling 10M views. Even the reported 8,000-hour gate is about 120,000 views at 4 minutes
    watched (assumption). No new rendering: concat final.mp4 files, 16:9 frame, chapters. (research/2026-12-11.md)
-4. **Twist-tease titles on every Short (writer, live now).** In our genre the Shorts with 0.5M-1.4M views ask a
+5. **Twist-tease titles on every Short (writer, live now).** In our genre the Shorts with 0.5M-1.4M views ask a
    question or state the surprise; a 67-subscriber channel got 58K in 5 days on the Khichdi story that way. See
    Writer rules.
-5. **Find out why our YouTube Shorts sit at 0-5 views (owner: Studio > Content > Visibility/Restrictions, and
+6. **Find out why our YouTube Shorts sit at 0-5 views (owner: Studio > Content > Visibility/Restrictions, and
    Analytics > Reach > "Shown in feed").** Instagram gave the same videos 100-160 views each.
-6. **Series playlists** (बीरबल फ़ाइल्स, सच्चे हीरो, तेनाली राम, दादी की कहानियाँ): binge sessions raise watch time and
+7. **Series playlists** (बीरबल फ़ाइल्स, सच्चे हीरो, तेनाली राम, दादी की कहानियाँ): binge sessions raise watch time and
    subscribers. YouTube Studio, one-time setup, then the bot adds each new video (needs the youtube scope; verify).
-7. **Shorts gate (10M views in 90 days, possibly 20M from Feb 2027):** 4 a day x 90 days = 360 Shorts, so 28K-56K
+8. **Shorts gate (10M views in 90 days, possibly 20M from Feb 2027):** 4 a day x 90 days = 360 Shorts, so 28K-56K
    views per Short on average. Sequel winners within 7 days (playbook rule 5), re-hook flops after 30 days.
-8. **Brand-safe sponsorships after about 50K subs:** children's books, learning apps. Made-for-kids paid promotions
+9. **Brand-safe sponsorships after about 50K subs:** children's books, learning apps. Made-for-kids paid promotions
    have extra rules (verify before any deal).
 
 ## Writer rules from the study (applied automatically)
+- Instagram AI label `is_ai_generated=true` on every post (live since 2026-12-12; Meta drops unlabelled realistic AI,
+  "realistic-sounding audio" included, from recommendations). YouTube stays `synthetic_media: false` (animation is
+  exempt, [YouTube](https://support.google.com/youtube/answer/14328491)). (research/2026-12-12.md)
+- **Hook = a puzzle the child judges** (an accusation or "क्या सज़ा मिले?"), one fair clue shown early that the ending
+  pays off, end on the reveal with no lingering (the last line may lead back into the first): rewatches count in
+  watch time, our only reel that grew had them.
+- **End on something a parent wants to forward** (a riddle to ask Dadi, a one-line bedtime moral, a real hero's fact).
+  Never ask for shares ("share karo", "भेजिए"): Meta demotes share bait
+  ([Meta](https://transparency.meta.com/en-gb/features/approach-to-ranking/content-distribution-guidelines/engagement-bait)).
 - No "end tak dekho" / "watch till the end" in narration or captions: Meta counts it as engagement bait. Comment
   questions through the parent ("बच्चे से पूछिए...") stay.
 - Every video stays over 10 s with the hook in the first 2 s (Facebook only pays for views of 5 s+).
 - **Title = the twist, as a question or a surprising fact the story truly answers**, not the story's traditional
   name: "खिचड़ी छह फ़ुट ऊपर क्यों टाँगी? 🍲", not "बीरबल की खिचड़ी 🍲". One emoji. Never promise what the story does not
   deliver (YouTube's kids rules list "sensational or misleading" as low quality).
-- Every part of a series stands alone: open with one line of context so a first-time viewer follows it
+- Every part of a series stands alone and opens with its own new question, not a recap (शाही हार part 3: 95 views,
+  6.6 s average watch; part 2 drew the most comments, 14). Context in one line so a first-time viewer follows it
   ([YouTube's made-for-kids Shorts guide](https://services.google.com/fh/files/helpcenter/best_practices_for_made_for_kids_youtube_shorts.pdf)).
 - Two contrast-pair stories a week ("मेहनती बहन, आलसी बहन", "ईमानदार लकड़हारा, लालची पड़ोसी"), kind ending, our own
   folk characters.
@@ -75,4 +84,7 @@ content. Facts marked (verify) still need a primary source.
 - Instagram earnings available to Indian creators in 2026.
 - Does Meta's realistic-audio rule cover an AI narrator over cartoon visuals? No Meta page says; watch for a Meta notice on any reel. Is there an AI-label field for Facebook Page reels in the API?
 - When will YouTube Kids' promised AI labels arrive, and does YouTube act on Fairplay's ask to bar AI "made for kids" content? (Sat, quarterly)
+- Does short-form v2 (30-40 s, since 2026-12-12) lift Instagram watch % above week 1's 14-29% and day-2 growth? (Sun 2026-12-20)
+- Instagram follower count: trial reels (API `trial_params`, auto-graduation) need 200 followers on a professional
+  account ([Instagram](https://help.instagram.com/1013292530224018)); useful only if follower-first posting looks weaker.
 - Posting times and thumbnails of top Hindi kids' channels (lengths, titles and formats done: research/2026-12-11.md).
