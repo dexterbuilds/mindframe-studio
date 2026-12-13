@@ -88,5 +88,6 @@ shows its own words**:
 4. Check: duration <= 88 s, `qc: OK` in the log, and **look at one frame from the middle of every line** next to its
    text: is it the right room, is the action in the words happening, is the sound-word there? Fix the shot and
    re-render with `--reuse-voice out/<that vid>` (no new voice).
-5. Write `series/s<N>/POSTING.md` (copy-paste captions, pinned comment, dates Tue-Sun 20:00), add the case to
+5. Write `series/s<N>/POSTING.md` (copy-paste captions and pinned comment in Hinglish, i.e. Roman-letter Hindi,
+   never Devanagari (owner 2026-12-13); dates Tue-Sun 20:00), add the case to
    `seasons.md`, commit the scripts (videos are gitignored) and push.

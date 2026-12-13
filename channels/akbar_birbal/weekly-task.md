@@ -25,9 +25,9 @@ kids page's settings.
    Check every part: duration <= 88 s, `qc: OK`, and look at a frame from the middle of every line against its text.
    Fix wrong shots and re-render with `--reuse-voice out/<that vid>`: ElevenLabs credits cost the owner money, so a
    part is voiced ONCE; visual fixes never re-voice. Nothing is done until you have looked at the frames.
-6. Write series/s<N>/POSTING.md: per part the date (Tue-Sun of this week) at 20:00, a copy-paste caption (title line,
-   2-line hook, the question, hashtags #akbarbirbal #birbal #mysterystory #hindistory + 1 case tag) and the pinned
-   comment. Add the case to seasons.md. Delete next-case.txt if it existed.
+6. Write series/s<N>/POSTING.md: per part the date (Tue-Sun of this week) at 20:00, a copy-paste caption in Hinglish
+   (Roman-letter Hindi, never Devanagari; owner 2026-12-13): title line, 2-line hook, the question, hashtags #akbarbirbal #birbal #mysterystory #hindistory + 1 case tag) and the pinned
+   comment (also Hinglish). Add the case to seasons.md. Delete next-case.txt if it existed.
 7. Commit the scripts, POSTING.md, seasons.md (never the videos; test-videos/ is gitignored) on a branch, merge into
    main, `git pull --ff-only` again if needed, and push. End commit messages with
    `Co-Authored-By: Claude <noreply@anthropic.com>`.

@@ -35,9 +35,12 @@ Tue-Sun weekly rhythm in `../../SERIES_GUIDE.md`.
 Two a day keeps the cliffhangers fresh and finishes the case in 3 days. 13:00 = lunch scroll, 20:00 = prime time IST.
 Each time: post the Reel, pin a comment with the part's question, reply to the first 10-20 comments in the first hour.
 After Part 1 is up: pin it to the profile grid (new visitors start at Part 1). From Part 2 on, add the previous part as
-a "Linked reel"/mention "भाग 1 पहले देखो" (already in captions).
+a "Linked reel"/mention "Part 1 pehle dekho" (already in captions).
 
 ## Captions (copy-paste)
+
+Owner 2026-12-13: captions and pinned comments in **Hinglish** (Roman letters), not Devanagari. Part 1 went out in
+Devanagari before this rule; Parts 2-6 below are Hinglish.
 
 ### Part 1 (Sat 12 Dec, ~23:00, tonight): `1-aadhi-raat-ka-bhoot.mp4`
 
@@ -56,72 +59,72 @@ Pinned comment: `ये सफ़ेद चीज़ क्या है? कम
 ### Part 2 (Sun 13 Dec, 20:00): `2-aate-ka-suraag.mp4`
 
 ```
-भूत का सुराग़: आटा! 👻 भाग 2/6
+Bhoot ka suraag: AATA! 👻 Part 2/6
 
-बीरबल फ़ाइल्स, भाग 2/6 🔍 सुराग़ निकला आटा... और आटा मिलता है शाही रसोई में! पर भोला को बंद करने के बाद भी भूत फिर आया। अब बताओ, असली भूत कौन? (भाग 1 पहले देखो)
+Birbal Files, Part 2/6 🔍 Suraag nikla aata... aur aata milta hai shahi rasoi mein! Par Bhola ko band karne ke baad bhi bhoot phir aaya. Ab batao, asli bhoot kaun? (Part 1 pehle dekho)
 
-💬 अगर भोला भूत नहीं, तो भूत कौन है? कमेंट में लिखो!
+💬 Agar Bhola bhoot nahi, toh bhoot kaun hai? Comment mein likho!
 
 #akbarbirbal #birbal #mysterystory #hindistory #bhoot
 ```
 
-Pinned comment: `अगर भोला भूत नहीं, तो भूत कौन है? कमेंट में लिखो!`
+Pinned comment: `Agar Bhola bhoot nahi, toh bhoot kaun hai? Comment mein likho!`
 
 ### Part 3 (Mon 14 Dec, 20:00): `3-pyaaz-wala-bhoot.mp4`
 
 ```
-भूत प्याज़ खाता है?! 🧅 भाग 3/6
+Bhoot pyaaz khaata hai?! 🧅 Part 3/6
 
-बीरबल फ़ाइल्स, भाग 3/6 🧅 बीरबल और बादशाह, आधी रात, भूत के सामने! और भूत छोड़ गया एक अजीब सुराग़... आधा खाया प्याज़! शक किस पर है?
+Birbal Files, Part 3/6 🧅 Birbal aur Badshah, aadhi raat, bhoot ke saamne! Aur bhoot chhod gaya ek ajeeb suraag... aadha khaaya pyaaz! Shak kis par hai?
 
-💬 दरबार में प्याज़ का सबसे बड़ा शौक़ीन कौन? कमेंट में नाम लिखो!
+💬 Darbar mein pyaaz ka sabse bada shauqeen kaun? Comment mein naam likho!
 
 #akbarbirbal #birbal #mysterystory #hindistory #bhoot
 ```
 
-Pinned comment: `दरबार में प्याज़ का सबसे बड़ा शौक़ीन कौन? कमेंट में नाम लिखो!`
+Pinned comment: `Darbar mein pyaaz ka sabse bada shauqeen kaun? Comment mein naam likho!`
 
 ### Part 4 (Tue 15 Dec, 20:00): `4-birbal-mahal-se-bahar.mp4`
 
 ```
-बीरबल महल से बाहर?! 😱 भाग 4/6
+Birbal mahal se bahar?! 😱 Part 4/6
 
-बीरबल फ़ाइल्स, भाग 4/6 😱 भूत का 'संदेश': बीरबल को महल से निकालो! तीन दिन पूरे, भूत अब भी आज़ाद... और मुल्ला के कलश से आई एक अजीब आवाज़। क्या आपने सुराग़ पकड़ा?
+Birbal Files, Part 4/6 😱 Bhoot ka 'sandesh': Birbal ko mahal se nikaalo! Teen din poore, bhoot ab bhi azaad... aur Mulla ke kalash se aayi ek ajeeb awaaz. Kya aapne suraag pakda?
 
-💬 क्या बीरबल की नौकरी बचेगी? कमेंट में बताओ!
+💬 Kya Birbal ki naukri bachegi? Comment mein batao!
 
 #akbarbirbal #birbal #mysterystory #hindistory #bhoot
 ```
 
-Pinned comment: `क्या बीरबल की नौकरी बचेगी? कमेंट में बताओ!`
+Pinned comment: `Kya Birbal ki naukri bachegi? Comment mein batao!`
 
 ### Part 5 (Wed 16 Dec, 20:00): `5-daadhi-mein-aata.mp4`
 
 ```
-चोर की दाढ़ी में आटा! 🧔 भाग 5/6
+Chor ki daadhi mein aata! 🧔 Part 5/6
 
-बीरबल फ़ाइल्स, भाग 5/6 🧔 बीरबल की सबसे पुरानी चाल... और भूत ख़ुद पकड़ा गया! पर मोहरें अब भी गायब। भाग 4 में एक सुराग़ छुपा था। पकड़ा आपने?
+Birbal Files, Part 5/6 🧔 Birbal ki sabse purani chaal... aur bhoot khud pakda gaya! Par mohrein ab bhi gaayab. Part 4 mein ek suraag chhupa tha. Pakda aapne?
 
-💬 सौ मोहरें कहाँ छुपी हैं? याद करो भाग 4... और कमेंट करो!
+💬 Sau mohrein kahaan chhupi hain? Yaad karo Part 4... aur comment karo!
 
 #akbarbirbal #birbal #mysterystory #hindistory #bhoot
 ```
 
-Pinned comment: `सौ मोहरें कहाँ छुपी हैं? याद करो भाग 4... और कमेंट करो!`
+Pinned comment: `Sau mohrein kahaan chhupi hain? Yaad karo Part 4... aur comment karo!`
 
 ### Part 6 (Thu 17 Dec, 20:00): `6-kalash-ka-raaz.mp4`
 
 ```
-कलश का राज़! केस बंद 🔍 भाग 6/6
+Kalash ka raaz! Case band 🔍 Part 6/6
 
-बीरबल फ़ाइल्स, भाग 6/6 🔍 केस बंद! सौ मोहरें मिलीं... और साथ में दो प्याज़ 😂 अगला केस आप चुनो: कमेंट में बताओ सीज़न 2 में क्या चाहिए!
+Birbal Files, Part 6/6 🔍 Case band! Sau mohrein mili... aur saath mein do pyaaz 😂 Agla case aap chuno: comment mein batao Season 2 mein kya chahiye!
 
-💬 बीरबल फ़ाइल्स सीज़न 2 में कौन सा केस चाहिए? कमेंट करो!
+💬 Birbal Files Season 2 mein kaun sa case chahiye? Comment karo!
 
 #akbarbirbal #birbal #mysterystory #hindistory #bhoot
 ```
 
-Pinned comment: `बीरबल फ़ाइल्स सीज़न 2 में कौन सा केस चाहिए? कमेंट करो!`
+Pinned comment: `Birbal Files Season 2 mein kaun sa case chahiye? Comment karo!`
 
 ## Page setup (owner)
 
