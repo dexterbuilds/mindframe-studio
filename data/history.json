@@ -2439,7 +2439,9 @@
         "#wintervacation",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1544-kahani",
@@ -2470,7 +2472,9 @@
         "#funnystory",
         "#kidsstories"
       ],
-      "dropped": "duplicate of 20261210-1313-kahani (same story tenali-kuon-ki-shaadi); owner asked to drop one copy"
+      "dropped": "duplicate of 20261210-1313-kahani (same story tenali-kuon-ki-shaadi); owner asked to drop one copy",
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1557-kahani",
@@ -2499,7 +2503,9 @@
         "#birbal",
         "#detective",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1606-kahani",
@@ -2528,7 +2534,9 @@
         "#moralstory",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1615-kahani",
@@ -2557,7 +2565,9 @@
         "#moralstory",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1623-kahani",
@@ -2587,7 +2597,9 @@
         "#cricket",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1633-kahani",
@@ -2617,7 +2629,9 @@
         "#secretsanta",
         "#merrychristmas",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1717-kahani",
@@ -2646,7 +2660,9 @@
         "#birbal",
         "#funnystory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1727-kahani",
@@ -2674,7 +2690,9 @@
         "#hockey",
         "#truestory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1736-kahani",
@@ -2703,7 +2721,9 @@
         "#science",
         "#truestory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1745-kahani",
@@ -2733,7 +2753,9 @@
         "#videocall",
         "#familystory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1753-kahani",
@@ -2762,7 +2784,9 @@
         "#tenaliram",
         "#funnystory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1804-kahani",
@@ -2791,7 +2815,9 @@
         "#honesty",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1813-kahani",
@@ -2821,7 +2847,9 @@
         "#birbal",
         "#funnystory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1823-kahani",
@@ -2850,7 +2878,9 @@
         "#whyquestions",
         "#science",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1833-kahani",
@@ -2879,7 +2909,9 @@
         "#birbal",
         "#funnystory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1840-kahani",
@@ -2908,7 +2940,9 @@
         "#chess",
         "#truestory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1853-kahani",
@@ -2938,7 +2972,9 @@
         "#truestory",
         "#kidsstories"
       ],
-      "dropped": "duplicate of 20261210-1302-kahani (same story, J. C. Bose plants); owner asked to drop one copy"
+      "dropped": "duplicate of 20261210-1302-kahani (same story, J. C. Bose plants); owner asked to drop one copy",
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1902-kahani",
@@ -2968,7 +3004,9 @@
         "#mysterystory",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1910-kahani",
@@ -2997,7 +3035,9 @@
         "#birbal",
         "#justice",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1920-kahani",
@@ -3026,7 +3066,9 @@
         "#sharing",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1928-kahani",
@@ -3056,7 +3098,9 @@
         "#morningroutine",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1938-kahani",
@@ -3085,7 +3129,9 @@
         "#birbal",
         "#riddle",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-2006-kahani",
@@ -3113,7 +3159,9 @@
         "#selflove",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-2014-kahani",
@@ -3142,7 +3190,9 @@
         "#mysterystory",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-2023-kahani",
@@ -3171,7 +3221,9 @@
         "#neverquit",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-2034-kahani",
@@ -3199,7 +3251,9 @@
         "#funnystory",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-2050-kahani",
@@ -3229,7 +3283,9 @@
         "#moralstory",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-2100-kahani",
@@ -3257,7 +3313,9 @@
         "#mahabharat",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-2108-kahani",
@@ -3286,7 +3344,9 @@
         "#thumba",
         "#truestory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-2116-kahani",
@@ -3315,7 +3375,9 @@
         "#birbal",
         "#funnystory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-2128-kahani",
@@ -3345,7 +3407,9 @@
         "#tamil",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-2137-kahani",
@@ -3373,7 +3437,9 @@
         "#flyingsikh",
         "#truestory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-2145-kahani",
@@ -3402,7 +3468,9 @@
         "#whyquestions",
         "#science",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-2153-kahani",
@@ -3432,7 +3500,9 @@
         "#happynewyear",
         "#newyearresolution",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-2201-kahani",
@@ -3461,7 +3531,9 @@
         "#tenaliram",
         "#funnystory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-2210-kahani",
@@ -3490,7 +3562,9 @@
         "#kindness",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-2218-kahani",
@@ -3520,7 +3594,9 @@
         "#birbal",
         "#riddle",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-2228-kahani",
@@ -3550,7 +3626,9 @@
         "#piggybank",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-2246-kahani",
@@ -3579,7 +3657,9 @@
         "#birbal",
         "#moralstory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-2254-kahani",
@@ -3607,7 +3687,9 @@
         "#folktale",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-2302-kahani",
@@ -3636,7 +3718,9 @@
         "#everest",
         "#truestory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-2310-kahani",
@@ -3666,7 +3750,9 @@
         "#kindness",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-2319-kahani",
@@ -3695,7 +3781,9 @@
         "#birbal",
         "#mother",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261211-0500-kahani",
@@ -3724,7 +3812,9 @@
         "#firstteacher",
         "#truestory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261211-0508-kahani",
@@ -3754,7 +3844,9 @@
         "#birbal",
         "#riddle",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261211-0517-kahani",
@@ -3784,7 +3876,9 @@
         "#chessstory",
         "#moralstory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261211-0524-kahani",
@@ -3813,7 +3907,9 @@
         "#tenaliram",
         "#funnystory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261211-0532-kahani",
@@ -3841,7 +3937,9 @@
         "#schoolstory",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261211-0540-kahani",
@@ -3871,7 +3969,9 @@
         "#womenscricket",
         "#truestory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261211-0548-kahani",
@@ -3901,7 +4001,9 @@
         "#happylohri",
         "#festival",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261211-0558-kahani",
@@ -3931,7 +4033,9 @@
         "#pongal",
         "#kitefestival",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "comp-20261213",
@@ -4042,6 +4146,38 @@
         "#akbarbirbal",
         "#birbal",
         "#funnystory",
+        "#kidsstories"
+      ],
+      "slot": null,
+      "posted": {}
+    },
+    {
+      "id": "20261213-0505-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261213-0505-kahani",
+      "status": "queued",
+      "created": "2026-12-13T05:09:57+00:00",
+      "title": "भाई से नहीं उठा गट्ठर, बारह साल की बहन ने कैसे उठाया? 🏋️‍♀️",
+      "topic": "True story: Saikhom Mirabai Chanu grew up in Nongpok Kakching, Manipur; at about twelve she carried home a bundle of firewood her elder brother could not lift (Olympics.com and Indian press); she took up weightlifting; at her first Olympics (Rio 2016) she won no medal; at the Tokyo Olympics (held 2021) she lifted 202 kg in total (87 + 115) and won silver in the women's 49 kg, India's first medal of those Games. Short-form v2 test slot (09:00): head-to-head hook on the firewood moment, ~35 s, narrator only (no invented quotes).",
+      "hook": "एक तरफ़ बड़ा भाई, दूसरी तरफ़ बारह साल की बहन... गट्ठर कौन उठाएगा?",
+      "cast": [
+        "mirabai_kid",
+        "bhai",
+        "mirabai"
+      ],
+      "style": "kahani",
+      "seconds": 44.0,
+      "voice": "gemini",
+      "judge_score": 5.0,
+      "writer": "inbox",
+      "script_file": "20261217-0900-mirabai-lakdi-ka-gattha.json",
+      "director": "script",
+      "calendar": "2026-12-17 09:00",
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#mirabaichanu",
+        "#olympics",
+        "#truestory",
         "#kidsstories"
       ]
     }
