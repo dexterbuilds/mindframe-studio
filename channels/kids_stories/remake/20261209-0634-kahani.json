@@ -1,12 +1,12 @@
 {"patch": [
- {"cast": [["kisan", -0.05, "walk", "sad", "r", {"to": 0.38}]]},
- {"cast": [["kisan", 0.3, "talk", "sad", "r", {"hold": "coin"}], ["birbal", 0.7, "stroke_beard", "calm", "l"]], "sfx": [["coins", "सिक्के"]]},
- {"cast": [["seth", 0.62, "point", "angry", "l"], ["kisan", 0.26, "stand", "sad", "r"]]},
+ {"cast": [["kisan", -0.05, "walk", "sad", "r", {"to": 0.32}], ["akbar", 0.72, "stand", "neutral", "l"]]},
+ {"cast": [["kisan", 0.3, "talk", "sad", "r", {"hold": "coin"}], ["akbar", 0.72, "stroke_beard", "calm", "l"]], "sfx": [["coins", "सिक्के"]]},
+ {"cast": [["kisan", 0.18, "stand", "sad", "r"], ["seth", 0.5, "point", "angry", "r"], ["akbar", 0.82, "stand", "neutral", "l"]]},
  {"place": "village", "cast": [["kisan", 0.3, "stand", "calm", "r", {"hold": "coin"}], ["seth", 0.66, "stand", "happy", "l"]], "props": [["plants", 0.88]]},
  {"cast": [["birbal", 0.3, "point", "happy", "r"], ["kisan", 0.7, "stand", "surprised", "l"]]},
- {"cast": [["kisan", 0.5, "walk", "surprised", "r", {"to": 1.2}], ["seth", 0.78, "stand", "happy", "l"], ["birbal", 0.18, "stand", "calm", "r"]], "fx": []},
+ {"cast": [["kisan", 0.36, "walk", "surprised", "l", {"to": -0.25}], ["birbal", 0.16, "stand", "calm", "r"], ["akbar", 0.52, "stroke_beard", "calm", "f"], ["seth", 0.84, "stand", "happy", "l"]], "fx": []},
  {"cast": [["birbal", 0.3, "talk", "calm", "r"], ["seth", 0.68, "stand", "happy", "l"]]},
  {"cast": [["seth", 0.66, "talk", "happy", "l"], ["birbal", 0.3, "stand", "happy", "r"]]},
- {},
+ {"cast": [["birbal", 0.18, "point", "happy", "r"], ["seth", 0.5, "head_in_hands", "surprised", "l"], ["akbar", 0.82, "point", "angry", "l"]]},
  {"sfx": [["coins", "झूठ"]]}
 ]}
