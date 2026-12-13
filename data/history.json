@@ -1138,7 +1138,7 @@
       "id": "20261210-0625-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-0625-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-10T06:30:41+00:00",
       "title": "अक्ल से भरा घड़ा 🎃",
       "topic": "Akbar-Birbal: a neighbouring king demands a pot full of wisdom; Birbal grows a small pumpkin inside a pot and sends it: take the wisdom out without breaking the pot",
@@ -1180,6 +1180,12 @@
           "at": "2026-12-13T03:30:00+00:00",
           "uploaded": "2026-12-10T11:06:27+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18087460583716035",
+          "url": "https://www.instagram.com/reel/Dg4FvrHtNCY/",
+          "at": "2026-12-13T05:07:47+00:00"
         }
       }
     },
@@ -3972,7 +3978,7 @@
       "id": "20261212-0956-kahani",
       "channel": "kids_stories",
       "tag": "video-20261212-0956-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-12T10:00:28+00:00",
       "title": "मैडम ने जानबूझकर ग़लती क्यों की? ✏️",
       "topic": "Original school story (a well-known classroom parable, told without naming any real person): the teacher writes the table of nine on the board and ends with 9 x 10 = 91; the class laughs and Golu corrects her; she smiles: nine right answers got no clap, one wrong one got everyone laughing; see people's nine good deeds before their one mistake. Short-form v2 test slot (09:00): cold open on the wrong answer, a 'your turn' pause, about 40 s.",
@@ -3995,7 +4001,19 @@
         "#teacher",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": "2026-12-15 09:00",
+      "posted": {
+        "youtube": {},
+        "facebook": {
+          "tries": 1,
+          "id": "1677924367361138",
+          "url": "https://www.facebook.com/reel/1677924367361138",
+          "at": "2026-12-15T03:30:00+00:00",
+          "uploaded": "2026-12-13T05:07:56+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261212-1003-kahani",
