@@ -1,0 +1,446 @@
+{
+ "slug": "tenali-ramaiya-ka-chehra",
+ "tag": "मज़ेदार कहानी",
+ "title": "राजा भूखे रहे, तो रमैया को सज़ा क्यों? 🍽️",
+ "topic": "Classic Tenali Raman tale (the 'unlucky' face), told gently: in Vijayanagara people said whoever saw Ramaiya's face first in the morning got no food all day; King Krishnadevaraya tested it, saw Ramaiya first, was so busy he could not eat, and ordered a harsh punishment; Tenali whispered to Ramaiya, who told the king: my face cost you a meal, your face cost me a punishment; the king saw his mistake and let him go. Short-form v2 test slot (09:00): cold-open hook, 'your turn' pause before the answer, ~35 s.",
+ "question": "बच्चे से पूछिए: रमैया ने राजा से ऐसा क्या कहा कि सज़ा माफ़ हो गई? कमेंट में बताओ!",
+ "caption": "जिस घर में कोई बड़ा कहता है \"आज सुबह किसका मुँह देखा था!\", उन्हें ये कहानी ज़रूर भेजिए 😄 राजा भूखे रहे, और सज़ा मिली रमैया को! फिर तेनाली ने एक बात कान में कही...",
+ "hashtags": [
+  "#tenaliraman",
+  "#tenaliram",
+  "#funnystory",
+  "#kidsstories",
+  "#hindikahani"
+ ],
+ "hook_formula": "cold-open",
+ "calendar": "2026-12-21 09:00",
+ "cast": [
+  {
+   "id": "raja",
+   "name": "Raja",
+   "gender": "male",
+   "role": "King Krishnadevaraya",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "beard": false,
+    "mustache": true,
+    "glasses": false,
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#a66e4a",
+    "top": "#f77f00",
+    "outfit": "shirt",
+    "bottom": "#f4f1ea",
+    "accent": "#e9c46a",
+    "hat": "crown",
+    "body": "round",
+    "height": 1.04
+   }
+  },
+  {
+   "id": "tenali",
+   "name": "Tenali",
+   "gender": "male",
+   "role": "Tenali Raman",
+   "voice": {
+    "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "beard": false,
+    "mustache": true,
+    "glasses": false,
+    "hairStyle": "bald",
+    "hair": "#1f1a24",
+    "skin": "#a66e4a",
+    "top": "#f4d35e",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#d62828",
+    "body": "average",
+    "height": 1.0
+   }
+  },
+  {
+   "id": "ramaiya",
+   "name": "Ramaiya",
+   "gender": "male",
+   "role": "a simple townsman people wrongly call unlucky",
+   "voice": {
+    "parler": "Nikhil, a young man, in his twenties, speaks in a natural Indian accent with a moderate pitch, a steady pace and a warm, humble tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "beard": false,
+    "mustache": false,
+    "glasses": false,
+    "hairStyle": "curly",
+    "hair": "#2b2b2b",
+    "skin": "#9c6644",
+    "top": "#6a994e",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#bc6c25",
+    "hat": "gamchha",
+    "body": "slim",
+    "height": 0.97
+   }
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "एक चेहरा देखकर राजा भूखे रहे... और सज़ा मिली चेहरे वाले को!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "विजयनगर में लोग कहते थे, रमैया मनहूस है।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "सुबह उसका चेहरा देखो, तो दिन भर खाना नहीं!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "राजा ने परखा, सुबह सबसे पहले रमैया को देखा।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "उस दिन इतना काम, राजा खा ही नहीं पाए!"
+  },
+  {
+   "speaker": "raja",
+   "text": "ये सच में मनहूस है! सज़ा दो!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "तेनाली ने रमैया के कान में कुछ कहा। रुको, तुम क्या कहते?"
+  },
+  {
+   "speaker": "ramaiya",
+   "text": "महाराज, मेरा चेहरा देखकर आप भूखे रहे। आपका चेहरा देखकर मुझे सज़ा मिली!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "राजा को ग़लती समझ आई, सज़ा माफ़! याद रखना: कोई चेहरा मनहूस नहीं होता।"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "raja",
+     "x": 0.2,
+     "pose": "point",
+     "expression": "angry",
+     "facing": "right"
+    },
+    {
+     "id": "ramaiya",
+     "x": 0.8,
+     "pose": "hug_self",
+     "expression": "sad",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "चेहरा देखा, सज़ा मिली!"
+   },
+   "props": [],
+   "fx": [
+    "storm_cloud"
+   ],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "raja"
+  },
+  {
+   "line": 1,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "ramaiya",
+     "x": 0.15,
+     "pose": "walk",
+     "expression": "sad",
+     "facing": "right",
+     "to": 0.7,
+     "walkAt": 0.1
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "calm",
+   "cut": "wipe",
+   "focus": "ramaiya"
+  },
+  {
+   "line": 2,
+   "place": "village",
+   "time": "dawn",
+   "cast": [
+    {
+     "id": "ramaiya",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "sad",
+     "facing": "front"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "चेहरा देखा, खाना नहीं!"
+   },
+   "props": [
+    {
+     "id": "laddoos",
+     "x": 0.82
+    }
+   ],
+   "fx": [
+    "thought_cloud"
+   ],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "ramaiya"
+  },
+  {
+   "line": 3,
+   "place": "royal_chamber",
+   "time": "dawn",
+   "cast": [
+    {
+     "id": "raja",
+     "x": 0.28,
+     "pose": "stand",
+     "expression": "calm",
+     "facing": "right"
+    },
+    {
+     "id": "ramaiya",
+     "x": 1.2,
+     "pose": "walk",
+     "expression": "anxious",
+     "facing": "left",
+     "to": 0.7,
+     "walkAt": 0.25
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "fade",
+   "sfx": [
+    {
+     "id": "knock",
+     "at": 0.15
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "raja",
+     "x": 0.4,
+     "pose": "sit",
+     "expression": "tired",
+     "facing": "right"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "books",
+     "x": 0.72
+    },
+    {
+     "id": "laddoos",
+     "x": 0.15
+    }
+   ],
+   "fx": [
+    "speed_lines"
+   ],
+   "mood": "tense",
+   "cut": "fade",
+   "focus": "raja"
+  },
+  {
+   "line": 5,
+   "place": "palace",
+   "time": "evening",
+   "cast": [
+    {
+     "id": "raja",
+     "x": 0.2,
+     "pose": "point",
+     "expression": "angry",
+     "facing": "right",
+     "talking": true
+    },
+    {
+     "id": "ramaiya",
+     "x": 0.8,
+     "pose": "hug_self",
+     "expression": "sad",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "storm_cloud"
+   ],
+   "mood": "tense",
+   "cut": "cut",
+   "focus": "raja",
+   "bubble": "सज़ा दो!"
+  },
+  {
+   "line": 6,
+   "place": "corridor",
+   "time": "evening",
+   "cast": [
+    {
+     "id": "tenali",
+     "x": 0.2,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "ramaiya",
+     "x": 0.8,
+     "pose": "stand",
+     "expression": "hopeful",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "तुम क्या कहते?"
+   },
+   "props": [],
+   "fx": [
+    "thought_cloud"
+   ],
+   "mood": "mystery",
+   "cut": "fade",
+   "focus": "tenali"
+  },
+  {
+   "line": 7,
+   "place": "palace",
+   "time": "evening",
+   "cast": [
+    {
+     "id": "ramaiya",
+     "x": 0.8,
+     "pose": "talk",
+     "expression": "calm",
+     "facing": "left",
+     "talking": true
+    },
+    {
+     "id": "raja",
+     "x": 0.2,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "hopeful",
+   "cut": "fade",
+   "focus": "ramaiya",
+   "bubble": "मुझे सज़ा मिली!"
+  },
+  {
+   "line": 8,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "raja",
+     "x": 0.5,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "front"
+    },
+    {
+     "id": "ramaiya",
+     "x": 0.16,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "tenali",
+     "x": 0.84,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "कोई चेहरा मनहूस नहीं"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut"
+  }
+ ],
+ "style": "kahani",
+ "language": "hi",
+ "format": "story"
+}
