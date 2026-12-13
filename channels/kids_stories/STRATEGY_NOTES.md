@@ -25,9 +25,12 @@ content. Facts marked (verify) still need a primary source.
 2. **Rewatch hooks (writer, live from 2026-12-13).** Instagram tests each reel on ~110-160 accounts, then stops; the
    one reel that grew on day 2 (मूँछ, 155 -> 274) was rewatched (81.4 s average on 58.7 s). Watch time and sends are
    what Instagram ranks on; our sends are 0. See Writer rules. (research/2026-12-13.md)
-3. **Measure what Instagram ranks on (pipeline; needs the owner's OK).** Add `reels_skip_rate`, replays and total
-   watch time to performance.json; learnings.md sorts by watch % and day-2 growth, not views a day
+3. **Instagram pass, built 2026-12-13 (owner: "do your best to increase views on Instagram").** Caption "send to a
+   parent" line removed (share bait), queued captions refreshed; end card 4 s -> 2.5 s for new renders; script prompt
+   asks for a puzzle hook, an early fair clue and a loop ending; analytics pulls `reels_skip_rate` and learnings.md
+   lists the reels people stayed with longest
    ([Meta](https://developers.facebook.com/documentation/instagram-platform/reference/instagram-media/insights)).
+   Judge on 2026-12-20: Instagram watch %, skip rate and day-2 growth against week 1.
 4. **Long-form compilations on YouTube (build now; needs the owner's OK).** Every week, join the week's Shorts by
    series into a 10-15 min video ("अकबर बीरबल की 10 मज़ेदार कहानियाँ | Akbar Birbal Ki Kahaniyan"), one series per
    video with a title card between stories, plus a fresh narrated intro and a one-line link between stories, so it

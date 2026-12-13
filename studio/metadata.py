@@ -2,8 +2,8 @@
 
 A channel may add a `captions:` block (channels/kids_stories/channel.yaml does) to shape them like its playbook:
 a lead line for parents, a prefix on the comment question, a Roman-script search keyword in the YouTube title, its own
-YouTube end line (made-for-kids channels have comments off) and a tag cap. Instagram/Facebook can also get a "send this
-to ..." line (sends per reach is Instagram's strongest signal for reaching non-followers), a line of Roman-script search
+YouTube end line (made-for-kids channels have comments off) and a tag cap. Instagram/Facebook can also get a `send_line`
+(kids_stories dropped it 2026-12-13: Meta demotes asks to share as share bait), a line of Roman-script search
 phrases (Instagram search reads captions; hashtags no longer add reach) and their own, smaller tag cap
 (social_max_tags). Without the block nothing changes.
 

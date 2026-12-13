@@ -19,7 +19,8 @@ from . import common, platforms
 from .common import log
 
 YT_SCOPES = ["https://www.googleapis.com/auth/youtube.readonly", "https://www.googleapis.com/auth/yt-analytics.readonly"]
-IG_METRICS = ["views", "reach", "shares", "saved", "likes", "comments", "ig_reels_avg_watch_time"]
+# reels_skip_rate: % of views that left in the first 3 s (Instagram Media Insights); a rejected metric is just skipped
+IG_METRICS = ["views", "reach", "shares", "saved", "likes", "comments", "ig_reels_avg_watch_time", "reels_skip_rate"]
 FB_METRICS = ["fb_reels_total_plays", "post_video_avg_time_watched", "total_video_views", "total_video_avg_time_watched"]
 HEALTHY = {"yt_avg_pct": 90.0, "ig_shares_per_1k": 10.0}
 
@@ -92,7 +93,9 @@ def instagram(media_id, token, notes):
     g = _insights(f"{platforms.GRAPH}/{media_id}/insights", IG_METRICS, token, notes, "Instagram")
     out = {k: g[k] for k in ("views", "reach", "shares", "saved", "likes", "comments") if k in g}
     if "ig_reels_avg_watch_time" in g:
-        out["avg_seconds"] = round(g["ig_reels_avg_watch_time"] / 1000, 1)  # returned in ms
+        out["avg_seconds"] = round(g["ig_reels_avg_watch_time"] / 1000, 1)  # returned in ms; replays count, so it can pass the length
+    if "reels_skip_rate" in g:
+        out["skip_pct"] = round(float(g["reels_skip_rate"]), 1)
     return out
 
 
@@ -198,6 +201,7 @@ def learnings(perf, now):
     if wp:
         lines.append(f"Instagram average % of the reel watched (median): {statistics.median(wp.values()):.0f}%. "
                      "Watch time is Instagram's top ranking signal.")
+    lines += held_best(vids)
     lines += length_test(vids)
     return "\n".join(lines) + "\n"
 
@@ -207,6 +211,35 @@ def ig_watch_pct(v):
     if ig.get("avg_seconds") is None or not v.get("seconds"):
         return None
     return min(100.0, ig["avg_seconds"] / v["seconds"] * 100)
+
+
+def held_best(vids):
+    """Instagram ranks on watch time, replays included: the reels people stayed with (or watched twice), with their hooks"""
+    ranked = [(ig_watch_ratio(v), v) for v in vids]
+    ranked = sorted([(r, v) for r, v in ranked if r is not None], key=lambda rv: -rv[0])
+    if len(ranked) < 3:
+        return []
+    out = ["Instagram: reels people stayed with longest (copy these hooks; over 100% = watched again):"]
+    for r, v in ranked[:3]:
+        skip = v["platforms"]["instagram"].get("skip_pct")
+        out.append(f"- {v['title']}: {r:.0f}% of the reel on average" + (f", {skip:.0f}% left in the first 3 s" if skip is not None else "")
+                   + f". Hook: \"{v.get('hook', '')}\"")
+    again = sum(1 for r, _ in ranked if r > 100)
+    if again:
+        out.append(f"Rewatched reels (average watch longer than the reel): {again} of {len(ranked)}. Puzzle hooks + a fair clue earn the second watch.")
+    skips = [v["platforms"]["instagram"].get("skip_pct") for _, v in ranked]
+    skips = [s for s in skips if s is not None]
+    if skips:
+        out.append(f"Instagram skip rate in the first 3 s (median): {statistics.median(skips):.0f}% (lower is better: line 1 must hook).")
+    return out
+
+
+def ig_watch_ratio(v):
+    """average watch as % of the reel, not capped: replays push it past 100"""
+    ig = v["platforms"].get("instagram", {})
+    if ig.get("avg_seconds") is None or not v.get("seconds"):
+        return None
+    return ig["avg_seconds"] / v["seconds"] * 100
 
 
 SHORT_MAX = 35  # seconds: the "15-30 s reels" claim, tested on our own numbers instead of taken on faith

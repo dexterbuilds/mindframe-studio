@@ -279,7 +279,9 @@ def compile_plan(cfg, script, words, shots, style, vid):
         shots = motion.apply(shots, lines)
     cast = looks(script, vid, channel_cast(cfg))
     cast_ids = [c["id"] for c in cast]
-    endcard_s = 4.0
+    # the end card's length: a channel may shorten it (kids_stories 2.5 s: on Instagram a long card ends the watch and
+    # stops the loop); never under 2 s so the question and follow line still show; the help-line channel keeps 4 s
+    endcard_s = 4.0 if cfg["channel"].get("help_line") else max(2.0, float(cfg.get("endcard_seconds", 4.0)))
     voice_end = words["duration"]
     duration = round(voice_end + endcard_s, 3)  # the end card plays after the last line
     # beat boundaries: middle of the gap between lines

@@ -128,15 +128,14 @@ YouTube's "When your viewers are on YouTube" (Studio > Audience) replace them.
 
 **Caption shape (Instagram, Facebook; the pipeline builds it, `captions:` in channel.yaml):** all in Hinglish (owner,
 2026-12-12; studio/hinglish.py converts the script's Hindi). Line 1 = for whom ("Ye kahani bachchon ko aaj raat
-sunaiye"), plus the story's tease. Then the comment question through the parent, a "send it to a parent" line (sends
-per reach is Instagram's strongest signal for reaching non-followers), the whole story as said in the video ("📖
+sunaiye"), plus the story's tease. Then the comment question through the parent, the whole story as said in the video ("📖
 Poori kahani:", cut at a line break if Instagram's 2,200 characters run out), a line of search phrases, and 3
-hashtags. YouTube's description carries the same story. Titles stay as the writer wrote them.
+hashtags. No "send this to a parent" line (removed 2026-12-13): Meta demotes asks to share as share bait, so sends
+have to come from the story itself. YouTube's description carries the same story. Titles stay as the writer wrote them.
 
 ```
 Ye kahani bachchon ko aaj raat sunaiye ✨ Door ke diye se garmi milti hai? To door ki aag se khichdi bhi pakegi!
 Bachche se poochhiye: Tumhe Birbal ki kaun si kahani sabse achchhi lagti hai?
-Kisi parent ko bhejiye jinke bachche ko kahaniyan pasand hain 💌
 📖 Poori kahani:
 Sardi ki raat, thande talab mein khada ek gareeb aadmi... (every line of the story)
 Akbar Birbal Ki Kahani | Hindi Moral Story for Kids | Bacchon Ki Kahani

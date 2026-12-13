@@ -20,6 +20,11 @@ Rules:
 - One line = one shot on screen = 1-2 short sentences. {min_lines}-{max_lines} lines.
 - Speakers: "narrator" plus 1-3 characters (cast ids). Characters speak short, lively lines; at least 2 character lines.
 - Line 1 is the hook (<= 14 words). Simple spoken Hindi a 7-year-old understands, in Devanagari; "तुम" to the child.
+- Make line 1 a puzzle the child wants to judge or solve: a surprising act plus a question ("किसी ने बादशाह की मूँछ
+  खींच दी! अब उसे क्या सज़ा मिले?"). Our only reel that kept growing was watched twice because of this.
+- Show one fair clue early (by line 3) that the ending pays off, so a second watch rewards the child for spotting it.
+- End on the reveal and the one-line idea; no extra goodbye lines. The last line may echo line 1, so the reel loops.
+- Never ask anyone to share, send, like or "watch till the end", in lines, caption or question (Meta demotes it).
 - True stories: only widely documented facts; if unsure of a number or detail, leave it out. Never invent a quote.
 - Never: violence, fear, ghosts, death on screen, insults, body shaming, brands, adult themes.
 - No stage directions, no emojis, no hashtags in lines. Write spoken numbers as words.

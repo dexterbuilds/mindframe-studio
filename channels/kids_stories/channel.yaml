@@ -18,7 +18,8 @@ captions:
   hinglish: true               # owner, 2026-12-12: descriptions/captions in Hinglish (Roman letters), titles unchanged
   transcript: true             # owner, 2026-12-12: the whole story in the description (studio/hinglish.py)
   transcript_label: "📖 Poori kahani:"
-  send_line: "Kisi parent ko bhejiye jinke bachche ko kahaniyan pasand hain 💌"
+  # no send_line: Meta demotes "share this with your friends" asks as share bait (research/2026-12-13.md); shares
+  # must come from the story itself (writer rules in STRATEGY_NOTES.md)
   search_line: "{keyword} | Hindi Moral Story for Kids | Bacchon Ki Kahani"   # Roman-script phrases parents search
   lead: "Ye kahani bachchon ko aaj raat sunaiye ✨"
   facebook_lead: "Bachpan wali kahani, aaj phir se ✨"
@@ -77,6 +78,9 @@ formats: ["story"]
 # Show what each line says: walking on movement words, a sound on its word, held objects, palace rooms
 # (studio/motion.py; owner 2026-12-12, after the Akbar-Birbal re-render).
 motion_pass: true
+# End card after the last line (studio/compiler.py; default 4 s). 2.5 s since 2026-12-13: Instagram ranks on watch
+# time and rewatches, and a 4 s card on a ~38 s reel is 10% of it (research/2026-12-13.md).
+endcard_seconds: 2.5
 
 writer:
   ideas: "You are the head writer of a Hindi children's story channel (folk tales and true stories of great Indians). JSON only."

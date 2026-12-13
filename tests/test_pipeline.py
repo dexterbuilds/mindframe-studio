@@ -83,6 +83,21 @@ def test_frame_and_ranges(cfg, scripts):
     assert compiler.frame_for(cfg, 60) == (1080, 1920) and compiler.frame_for(cfg, 240) == (1920, 1080)
 
 
+def test_endcard_length_per_channel(cfg, scripts):
+    import copy
+    s = scripts[0]
+    words = fake_words(s)
+    assert cfg["channel"]["help_line"]  # the help-line channel always keeps its 4 s card
+    assert compiler.compile_plan(cfg, s, words, director.auto_plan(s, 1), "2d", "e")["endcard"]["seconds"] == 4.0
+    kids = copy.deepcopy(cfg)
+    kids["channel"]["help_line"], kids["endcard_seconds"] = "", 2.5
+    plan = compiler.compile_plan(kids, s, words, director.auto_plan(s, 1), "2d", "e")
+    assert plan["endcard"]["seconds"] == 2.5 and plan["duration"] == round(words["duration"] + 2.5, 3)
+    kids["endcard_seconds"] = 0.5  # never so short the card cannot be read
+    assert compiler.compile_plan(kids, s, words, director.auto_plan(s, 1), "2d", "e")["endcard"]["seconds"] == 2.0
+    assert common.load_config("kids_stories")["endcard_seconds"] == 2.5
+
+
 def test_schedule_due_and_no_double(cfg):
     z = schedule.tz(cfg)
     t = cfg["schedule"]["times"][0]
@@ -417,7 +432,7 @@ def test_kids_captions_follow_the_playbook():
     script["question"] = "बच्चे से पूछिए: तुम क्या करते?"  # the writer often adds the prefix itself: never twice
     assert metadata.build(cfg, script, {"duration": 50, "width": 1080, "height": 1920})["instagram"]["caption"].count("poochhiye") == 1
     ig = m["instagram"]["caption"]
-    assert "Kisi parent ko bhejiye" in ig  # sends per reach
+    assert "bhejiye" not in ig and "share" not in ig.lower()  # no share ask: Meta demotes share bait
     assert "Akbar Birbal Ki Kahani | Hindi Moral Story for Kids" in ig  # Roman search phrases: Instagram search reads captions
     assert ig.rstrip().endswith("#akbarbirbal #birbal #hindikahani") and ig.count("#") == 3
 
@@ -789,6 +804,20 @@ def test_learnings_report_watch_and_length_test():
     text = analytics.learnings(perf, now)
     assert "accounts reached" in text and "% of the reel watched" in text
     assert "short (35 s or less)" in text and "Instagram watch 80%" in text and "Instagram watch 50%" in text
+    assert "stayed with longest" in text and "Rewatched" not in text and "skip rate" not in text
+    vids["9"] = rec(9, 50, 300, 75)  # watched again: 150%
+    vids["9"]["platforms"]["instagram"]["skip_pct"] = 40.0
+    vids["9"]["hook"] = "किसने मूँछ खींची?"
+    text = analytics.learnings(perf, now)
+    held = text[text.index("stayed with longest"):]
+    assert held.index("v9: 150% of the reel") < held.index("v0:") and "40% left in the first 3 s" in held
+    assert "Rewatched reels (average watch longer than the reel): 1 of 7" in text and "skip rate in the first 3 s (median): 40%" in text
+
+
+def test_instagram_insights_keep_skip_rate(monkeypatch):
+    from studio import analytics
+    monkeypatch.setattr(analytics, "_insights", lambda *a: {"views": 10, "ig_reels_avg_watch_time": 12500, "reels_skip_rate": 37.24})
+    assert analytics.instagram("m", "t", []) == {"views": 10, "avg_seconds": 12.5, "skip_pct": 37.2}
 
 
 def test_compilation_picks_unused_shorts_and_a_sunday_slot():
