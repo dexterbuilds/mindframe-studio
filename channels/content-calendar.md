@@ -68,7 +68,7 @@ Gap starting: Jan 13 2027
 | 2026-12-25 | Fri | queue | Kids | NEW तेनाली राम और रसगुल्ले की जड़ (was: बिल्ली; the engine draws no animals) | तेनाली | make by Dec 24 |
 | 2026-12-26 | Sat | 09:00 | Kids | NEW short-form v2 test: a fresh 30-40 s story (writer picks; NICHE.md story craft) | short-v2 | write by 2026-12-22 |
 | 2026-12-26 | Sat | queue | Kids | NEW ईमानदार व्यापारी (Jataka, human tale) | दादी की कहानियाँ | make by Dec 25 |
-| 2026-12-26 | Sat | queue | Kids | NEW ख़ुशबू की क़ीमत (was: रेत और चीनी; its ants can't be drawn) | बीरबल फ़ाइल्स | make by Dec 25 |
+| 2026-12-26 | Sat | queue | Kids | ~~ख़ुशबू की क़ीमत~~ dropped 2026-12-14 (owner): same story as Dec 16 09:00; the queue takes the next video | बीरबल फ़ाइल्स | dropped |
 | 2026-12-27 | Sun | 09:00 | Kids | NEW short-form v2 test: a fresh 30-40 s story (writer picks; NICHE.md story craft) | short-v2 | write by 2026-12-23 |
 | 2026-12-27 | Sun | queue | Kids | NEW विश्वनाथन आनंद: माँ से सीखा शतरंज | सच्चे हीरो | make by Dec 26 |
 | 2026-12-27 | Sun | queue | Kids | NEW कुएँ का पानी किसका? | बीरबल फ़ाइल्स | make by Dec 26 |
