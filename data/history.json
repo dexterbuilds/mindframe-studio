@@ -4226,6 +4226,36 @@
         "#truestory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261214-0457-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261214-0457-kahani",
+      "status": "queued",
+      "created": "2026-12-14T05:01:33+00:00",
+      "title": "पूरी क्लास कूद रही थी, मीनू क्यों बैठी रही? 📝",
+      "topic": "Original school story (a well-known classroom parable, told without naming any real person): Madam hands out a 'test' sheet of ten tasks and says the fastest wins; the class stands, claps and crows like a rooster; quiet Meenu read the whole sheet first, and its last line says: do nothing, just write your name. Short-form v2 test slot (09:00): only-one hook, a 'your turn' pause, ~35 s.",
+      "hook": "पूरी क्लास कूद रही थी, ताली बजा रही थी... सिर्फ़ मीनू चुपचाप बैठी थी!",
+      "cast": [
+        "meenu",
+        "madam",
+        "bunty"
+      ],
+      "style": "kahani",
+      "seconds": 50.5,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20261218-0900-meenu-pehle-poora-padho.json",
+      "director": "script",
+      "calendar": "2026-12-18 09:00",
+      "label": "स्कूल की कहानी",
+      "hashtags": [
+        "#schoolstory",
+        "#moralstory",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
