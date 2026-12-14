@@ -1,0 +1,422 @@
+{
+ "slug": "birbal-ye-waqt-bhi-guzar-jayega",
+ "tag": "अकबर-बीरबल",
+ "title": "रोते को हँसाए, हँसते को चुप करे: बीरबल ने क्या लिखा? 📜",
+ "topic": "Classic Akbar-Birbal tale (\"this too shall pass\"): Akbar asks his court for one sentence that makes a happy man calm and a sad man smile; the courtiers give up; Birbal writes something on a paper, folds it and says to open it only when very happy or very sad; at a celebration Akbar opens it and reads 'ये वक़्त भी गुज़र जाएगा', stops laughing and thinks; on a sad evening he reads it again and smiles. Short-form v2 test slot (09:00): impossible hook (the court's doubt, then Birbal's calm answer), the hook's puzzle paid off in the last line, ~35 s. Akbar-Birbal is the page's best story type (84 views a day, learnings.md 2026-12-13); a puzzle the child judges, as in the moonchh reel that was rewatched.",
+ "question": "बच्चे से पूछिए: बीरबल के कागज़ पर कौन-सा वाक्य लिखा था? कमेंट में बताओ!",
+ "caption": "जिस घर में बच्चा एक हार पर बहुत उदास हो जाता है, ये कहानी उसी घर के लिए है 📜 बादशाह ने माँगा एक ऐसा वाक्य, जो रोते को हँसाए और हँसते को चुप करे। बीरबल ने बस एक कागज़ मोड़कर दे दिया।",
+ "hashtags": [
+  "#akbarbirbal",
+  "#birbal",
+  "#moralstory",
+  "#kidsstories",
+  "#hindikahani"
+ ],
+ "hook_formula": "impossible",
+ "calendar": "2026-12-24 09:00",
+ "cast": [
+  {
+   "id": "akbar",
+   "name": "Akbar",
+   "gender": "male",
+   "role": "emperor",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#2b2b2b",
+    "skin": "#c68b62",
+    "top": "#7b2cbf",
+    "outfit": "shirt",
+    "bottom": "#f4f1ea",
+    "accent": "#e9c46a",
+    "hat": "crown",
+    "beard": true,
+    "mustache": true,
+    "body": "round",
+    "height": 1.04,
+    "glasses": false
+   }
+  },
+  {
+   "id": "birbal",
+   "name": "Birbal",
+   "gender": "male",
+   "role": "wise minister",
+   "voice": {
+    "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#b07850",
+    "top": "#2a9d8f",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f77f00",
+    "hat": "turban",
+    "mustache": true,
+    "body": "slim",
+    "height": 1.04,
+    "glasses": false,
+    "beard": false,
+    "plume": true
+   }
+  },
+  {
+   "id": "darbari",
+   "name": "Darbari",
+   "gender": "male",
+   "role": "courtier",
+   "voice": {
+    "parler": "Divjot, a man in his fifties, speaks in a natural Indian accent with a slightly low pitch, a lively pace and a loud, comic tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "receding",
+    "hair": "#2b2b2b",
+    "skin": "#c68b62",
+    "top": "#e76f51",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f4c430",
+    "hat": "topi",
+    "mustache": false,
+    "body": "round",
+    "height": 0.94,
+    "glasses": false,
+    "beard": false
+   }
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "“नामुमकिन!” सब बोले। एक वाक्य, जो रोते को हँसाए, हँसते को चुप करे?"
+  },
+  {
+   "speaker": "narrator",
+   "text": "बादशाह अकबर ने दरबार से यही पूछा।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "दरबारी सिर खुजाते रहे। बीरबल ने चुपचाप कागज़ पर कुछ लिखा, मोड़ दिया।"
+  },
+  {
+   "speaker": "birbal",
+   "text": "जहाँपनाह, इसे बहुत ख़ुशी या बहुत उदासी में ही खोलिए।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "महल में जश्न था। बादशाह ने हँसते-हँसते कागज़ खोला।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "लिखा था: ये वक़्त भी गुज़र जाएगा।"
+  },
+  {
+   "speaker": "akbar",
+   "text": "सच कहा! ये ख़ुशी भी हमेशा नहीं रहेगी।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "एक उदास शाम वही कागज़ पढ़ा... और बादशाह मुस्कुरा दिए।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "रोते को हँसाने वाला वाक्य यही था! याद रखना: अच्छा हो या बुरा, ये वक़्त भी गुज़र जाएगा।"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.66,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "left",
+     "hold": "scroll"
+    },
+    {
+     "id": "akbar",
+     "x": 0.28,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "right"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "रोते को हँसाए, हँसते को चुप?"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "birbal"
+  },
+  {
+   "line": 1,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.3,
+     "pose": "point",
+     "expression": "happy",
+     "facing": "right",
+     "talking": false
+    },
+    {
+     "id": "darbari",
+     "x": 0.72,
+     "pose": "stroke_beard",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "calm",
+   "cut": "cut",
+   "focus": "akbar"
+  },
+  {
+   "line": 2,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "darbari",
+     "x": 0.22,
+     "pose": "stroke_beard",
+     "expression": "anxious",
+     "facing": "right"
+    },
+    {
+     "id": "birbal",
+     "x": 0.7,
+     "pose": "crouch",
+     "expression": "calm",
+     "facing": "left",
+     "hold": "scroll"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "thought_cloud"
+   ],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "birbal"
+  },
+  {
+   "line": 3,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.68,
+     "pose": "talk",
+     "expression": "calm",
+     "facing": "left",
+     "hold": "scroll",
+     "talking": true
+    },
+    {
+     "id": "akbar",
+     "x": 0.3,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "right"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "calm",
+   "cut": "cut",
+   "focus": "birbal",
+   "bubble": "ख़ुशी या उदासी में खोलिए"
+  },
+  {
+   "line": 4,
+   "place": "palace",
+   "time": "evening",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.45,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "front",
+     "hold": "scroll"
+    }
+   ],
+   "shot": "wide",
+   "move": "pan_right",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "petals",
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "fade",
+   "focus": "akbar"
+  },
+  {
+   "line": 5,
+   "place": "palace",
+   "time": "evening",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "front",
+     "hold": "scroll"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "quote",
+    "text": "ये वक़्त भी गुज़र जाएगा"
+   },
+   "props": [],
+   "fx": [
+    "light_rays"
+   ],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "akbar"
+  },
+  {
+   "line": 6,
+   "place": "palace",
+   "time": "evening",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.32,
+     "pose": "talk",
+     "expression": "calm",
+     "facing": "right",
+     "talking": true,
+     "hold": "scroll"
+    },
+    {
+     "id": "birbal",
+     "x": 0.7,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "calm",
+   "cut": "cut",
+   "focus": "akbar",
+   "bubble": "ये ख़ुशी भी जाएगी"
+  },
+  {
+   "line": 7,
+   "place": "royal_chamber",
+   "time": "night",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.45,
+     "pose": "sit",
+     "expression": "hopeful",
+     "facing": "right",
+     "hold": "scroll"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "calm",
+   "cut": "fade",
+   "focus": "akbar"
+  },
+  {
+   "line": 8,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.3,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "birbal",
+     "x": 0.7,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "ये वक़्त भी गुज़र जाएगा"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "fade"
+  }
+ ],
+ "style": "kahani",
+ "language": "hi",
+ "format": "story"
+}
