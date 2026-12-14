@@ -354,7 +354,7 @@
       "id": "20261209-0614-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0614-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-09T06:42:36+00:00",
       "title": "टिकट कलेक्टर से कप्तान 🏏",
       "topic": "MS Dhoni: school football goalkeeper turned wicketkeeper, railway ticket collector at Kharagpur, India captain, 2011 World Cup winning six",
@@ -395,6 +395,12 @@
           "at": "2026-12-14T03:30:00+00:00",
           "uploaded": "2026-12-09T18:33:26+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18120835667110529",
+          "url": "https://www.instagram.com/reel/Dg6gVWPNnc1/",
+          "at": "2026-12-14T03:38:39+00:00"
         }
       }
     },
@@ -4146,7 +4152,7 @@
       "id": "20261212-1003-kahani",
       "channel": "kids_stories",
       "tag": "video-20261212-1003-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-12T10:09:07+00:00",
       "title": "ख़ुशबू के भी पैसे? बीरबल ने कैसे चुकाए! 🪙",
       "topic": "Classic Akbar-Birbal tale (the price of a smell): a greedy seth frying pakoras demands five coins from a poor traveller who only smelled them; Birbal jingles five coins near the seth's ear: the smell is paid with the sound of money. Short-form v2 test slot (09:00): cold open on the absurd demand, a 'your turn' pause, about 40 s.",
@@ -4171,8 +4177,25 @@
         "#funnystory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-16 09:00",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "Gy11MHtMCQI",
+          "url": "https://youtu.be/Gy11MHtMCQI",
+          "at": "2026-12-16T03:30:00+00:00",
+          "uploaded": "2026-12-14T03:38:42+00:00",
+          "scheduled": true
+        },
+        "facebook": {
+          "tries": 1,
+          "id": "1627676115339634",
+          "url": "https://www.facebook.com/reel/1627676115339634",
+          "at": "2026-12-16T03:30:00+00:00",
+          "uploaded": "2026-12-14T03:38:51+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261213-0505-kahani",
