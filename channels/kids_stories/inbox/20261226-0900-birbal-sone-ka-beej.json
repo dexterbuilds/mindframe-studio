@@ -1,0 +1,463 @@
+{
+ "slug": "birbal-sone-ka-beej",
+ "tag": "अकबर-बीरबल",
+ "title": "चोर को सज़ा की जगह सोने का बीज क्यों? 🌾",
+ "topic": "Classic Akbar-Birbal tale (the golden seed): a small thief is about to be punished harshly; Birbal brings a 'seed of gold' that will grow a golden crop, but only someone who has never taken anything can sow it; the courtier rushes forward and backs off, nobody can sow it, Akbar laughs that he cannot either, and forgives the man. Gentle kids' version: the theft is one laddoo from the royal kitchen. Shape of our best reel (मूँछ: an accusation + 'what punishment?' puzzle the child judges, 136% watched); cold-open on the strangest picture, a 'your turn' pause, last line returns to the seed. Short-form v2, 09:00 test slot.",
+ "question": "बच्चे से पूछिए: बादशाह ने रामू को माफ़ क्यों कर दिया? कमेंट में बताओ!",
+ "caption": "जिस घर में किसी छोटे ने कभी चुपके से मिठाई उठा ली हो, ये कहानी उसी घर के लिए है 😄 बादशाह कड़ी सज़ा देने वाले थे, पर बीरबल ले आए सोने का बीज, और एक अजीब शर्त।",
+ "hashtags": [
+  "#akbarbirbal",
+  "#birbal",
+  "#moralstory",
+  "#kidsstories",
+  "#hindikahani"
+ ],
+ "hook_formula": "cold-open",
+ "calendar": "2026-12-26 09:00",
+ "cast": [
+  {
+   "id": "akbar",
+   "name": "Akbar",
+   "gender": "male",
+   "role": "emperor",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#2b2b2b",
+    "skin": "#c68b62",
+    "top": "#7b2cbf",
+    "outfit": "shirt",
+    "bottom": "#f4f1ea",
+    "accent": "#e9c46a",
+    "hat": "crown",
+    "beard": true,
+    "mustache": true,
+    "body": "round",
+    "height": 1.04,
+    "glasses": false
+   }
+  },
+  {
+   "id": "birbal",
+   "name": "Birbal",
+   "gender": "male",
+   "role": "wise minister",
+   "voice": {
+    "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#b07850",
+    "top": "#2a9d8f",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f77f00",
+    "hat": "turban",
+    "mustache": true,
+    "body": "slim",
+    "height": 1.04,
+    "glasses": false,
+    "beard": false,
+    "plume": true
+   }
+  },
+  {
+   "id": "darbari",
+   "name": "Darbari",
+   "gender": "male",
+   "role": "courtier",
+   "voice": {
+    "parler": "Divjot, a man in his fifties, speaks in a natural Indian accent with a slightly low pitch, a lively pace and a loud, comic tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "receding",
+    "hair": "#2b2b2b",
+    "skin": "#c68b62",
+    "top": "#e76f51",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f4c430",
+    "hat": "topi",
+    "mustache": false,
+    "body": "round",
+    "height": 0.94,
+    "glasses": false,
+    "beard": false
+   }
+  },
+  {
+   "id": "ramu",
+   "name": "Ramu",
+   "gender": "male",
+   "role": "a young palace kitchen helper who took one laddoo",
+   "voice": {
+    "parler": "Nikhil, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a calm pace and a warm tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "beard": false,
+    "mustache": false,
+    "glasses": false,
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#a66e4a",
+    "top": "#f2d16b",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#e76f51",
+    "body": "slim",
+    "height": 0.98
+   }
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "चोर को सज़ा मिलनी थी... और बीरबल ले आए सोने का बीज!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "हुआ यूँ, शाही रसोई से रामू ने एक लड्डू चुराया।"
+  },
+  {
+   "speaker": "akbar",
+   "text": "चोरी तो चोरी है! इसे सबसे कड़ी सज़ा मिलेगी!"
+  },
+  {
+   "speaker": "birbal",
+   "text": "जहाँपनाह, पहले ये सोने का बीज बोइए! सोने की फ़सल उगेगी।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "पर शर्त ये, बोएगा वही, जिसने कभी कुछ नहीं चुराया।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "दरबारी दौड़कर आगे आया... फिर चुपचाप पीछे हट गया!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "रुको! अब बीज कौन बोएगा? तुम बो पाते?"
+  },
+  {
+   "speaker": "akbar",
+   "text": "बीज तो मैं भी नहीं बो सकता! रामू, माफ़ी माँगो।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "इसीलिए आया था सोने का बीज! दूसरों को सज़ा देने से पहले, ख़ुद को देखो।"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "ramu",
+     "x": 0.14,
+     "pose": "head_in_hands",
+     "expression": "sad",
+     "facing": "right"
+    },
+    {
+     "id": "birbal",
+     "x": 0.78,
+     "pose": "point",
+     "expression": "happy",
+     "facing": "left",
+     "hold": "potli"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "चोर को सोने का बीज?"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "birbal"
+  },
+  {
+   "line": 1,
+   "place": "royal_kitchen",
+   "time": "day",
+   "cast": [
+    {
+     "id": "ramu",
+     "x": 0.72,
+     "pose": "walk",
+     "expression": "anxious",
+     "facing": "left",
+     "hold": "laddoo",
+     "to": 0.2,
+     "walkAt": 0.35
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "laddoos",
+     "x": 0.88
+    }
+   ],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "wipe",
+   "focus": "ramu"
+  },
+  {
+   "line": 2,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.28,
+     "pose": "point",
+     "expression": "angry",
+     "facing": "right",
+     "talking": true
+    },
+    {
+     "id": "ramu",
+     "x": 0.72,
+     "pose": "head_in_hands",
+     "expression": "sad",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "tense",
+   "cut": "wipe",
+   "focus": "akbar",
+   "bubble": "सबसे कड़ी सज़ा!"
+  },
+  {
+   "line": 3,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.28,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "right"
+    },
+    {
+     "id": "birbal",
+     "x": 0.72,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "left",
+     "hold": "potli",
+     "talking": true
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "birbal",
+   "bubble": "सोने का बीज!"
+  },
+  {
+   "line": 4,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.5,
+     "pose": "stroke_beard",
+     "expression": "calm",
+     "facing": "front",
+     "hold": "potli"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "शर्त: कभी कुछ न चुराया हो"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "birbal"
+  },
+  {
+   "line": 5,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "darbari",
+     "x": 0.45,
+     "pose": "walk",
+     "expression": "anxious",
+     "facing": "left",
+     "to": -0.2,
+     "walkAt": 0.25
+    },
+    {
+     "id": "birbal",
+     "x": 0.82,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "left",
+     "hold": "potli"
+    }
+   ],
+   "shot": "wide",
+   "move": "pan_left",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "darbari",
+   "sfx": [
+    {
+     "id": "footsteps",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.5,
+     "pose": "stroke_beard",
+     "expression": "surprised",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "तुम बो पाते?"
+   },
+   "props": [],
+   "fx": [
+    "thought_cloud"
+   ],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "akbar"
+  },
+  {
+   "line": 7,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.28,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "right",
+     "talking": true
+    },
+    {
+     "id": "ramu",
+     "x": 0.72,
+     "pose": "stand",
+     "expression": "hopeful",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "static",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "akbar",
+   "bubble": "मैं भी नहीं बो सकता!"
+  },
+  {
+   "line": 8,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.3,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "right",
+     "hold": "potli"
+    },
+    {
+     "id": "ramu",
+     "x": 0.72,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "पहले ख़ुद को देखो"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "fade"
+  }
+ ],
+ "style": "kahani",
+ "language": "hi",
+ "format": "story",
+ "max_cast": 4
+}

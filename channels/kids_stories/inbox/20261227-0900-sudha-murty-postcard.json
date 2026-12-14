@@ -1,0 +1,389 @@
+{
+ "slug": "sudha-murty-postcard",
+ "tag": "सच्ची कहानी",
+ "title": "एक पोस्टकार्ड ने कैसे खोला बंद दरवाज़ा? ✉️",
+ "topic": "True story (सच्चे हीरो): as a student, Sudha Murty saw a job advertisement on her institute's notice board saying women need not apply; she wrote a postcard to the head of the company protesting it; she was called for an interview and became the company's first woman engineer (widely documented: her essay 'Appro JRD', Wikipedia, The Better India, Business Today). Company and chairman left unnamed (NICHE: no brands). Today she also writes stories for children. No age, no year (sources differ on 1974/1976). One-person hook, girls-can angle, no 'your turn' pause (the Dec 26 script has one). Short-form v2, 09:00 test slot.",
+ "question": "बच्चे से पूछिए: कोई नियम ग़लत लगे, तो तुम किसे बताओगे? कमेंट में लिखो!",
+ "caption": "जिस घर में एक बिटिया इंजीनियर बनने के सपने देखती है, ये कहानी उसी घर के लिए है ✉️ नौकरी के इश्तेहार में लिखा था: लड़कियाँ अर्ज़ी न भेजें। सुधा मूर्ति ने एक पोस्टकार्ड लिखा, और रास्ता खुल गया।",
+ "hashtags": [
+  "#sudhamurty",
+  "#sudhamurthy",
+  "#truestory",
+  "#kidsstories",
+  "#hindikahani"
+ ],
+ "hook_formula": "one-person",
+ "calendar": "2026-12-27 09:00",
+ "cast": [
+  {
+   "id": "sudha",
+   "name": "Sudha",
+   "gender": "female",
+   "role": "Sudha Murty as a young engineering student",
+   "voice": {
+    "parler": "Sunita, a young woman, speaks in a natural Indian accent with a moderate pitch, a calm pace and a warm, confident tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-SwaraNeural",
+    "kokoro": "hf_beta"
+   },
+   "look": {
+    "beard": false,
+    "mustache": false,
+    "glasses": false,
+    "hairStyle": "long",
+    "hair": "#1f1a24",
+    "skin": "#c68b62",
+    "top": "#8fc28a",
+    "outfit": "saree",
+    "bottom": "#8fc28a",
+    "accent": "#e9c46a",
+    "bindi": true,
+    "body": "slim",
+    "height": 0.96
+   }
+  },
+  {
+   "id": "sudha_today",
+   "name": "Sudha Murty",
+   "gender": "female",
+   "role": "Sudha Murty today, a writer of children's stories",
+   "voice": {
+    "parler": "Sunita, a woman in her seventies, speaks in a natural Indian accent with a moderate pitch, a calm pace and a warm, confident tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-SwaraNeural",
+    "kokoro": "hf_beta"
+   },
+   "look": {
+    "beard": false,
+    "mustache": false,
+    "glasses": true,
+    "hairStyle": "bun",
+    "hair": "#9a9a9a",
+    "skin": "#c68b62",
+    "top": "#6f86d6",
+    "outfit": "saree",
+    "bottom": "#6f86d6",
+    "accent": "#e9c46a",
+    "bindi": true,
+    "body": "average",
+    "height": 0.94
+   }
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "एक लड़की, एक पोस्टकार्ड... और कंपनी को मिली पहली महिला इंजीनियर!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "ये थीं सुधा मूर्ति, तब कॉलेज में पढ़ती थीं।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "नोटिस बोर्ड पर नौकरी का इश्तेहार था, नीचे लिखा: लड़कियाँ अर्ज़ी न भेजें!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "सुधा को बहुत बुरा लगा। पर वो चुप नहीं बैठीं।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "उन्होंने कंपनी के मुखिया को पोस्टकार्ड लिखा, कि ये ठीक नहीं।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "फिर उन्हें इंटरव्यू के लिए बुलाया गया!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "और सुधा बनीं वहाँ की पहली महिला इंजीनियर!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "आज वो बच्चों के लिए कहानियाँ भी लिखती हैं।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "एक छोटा पोस्टकार्ड, और खुल गया बड़ा दरवाज़ा! कुछ ग़लत दिखे, तो चुप मत रहना।"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "living_room",
+   "time": "night",
+   "cast": [
+    {
+     "id": "sudha",
+     "x": 0.42,
+     "pose": "sit",
+     "expression": "hopeful",
+     "facing": "right",
+     "hold": "scroll"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "एक पोस्टकार्ड का कमाल!"
+   },
+   "props": [
+    {
+     "id": "diya",
+     "x": 0.7
+    }
+   ],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "sudha"
+  },
+  {
+   "line": 1,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "sudha",
+     "x": 0.1,
+     "pose": "walk",
+     "expression": "happy",
+     "facing": "right",
+     "hold": "book",
+     "to": 0.58,
+     "walkAt": 0.1
+    }
+   ],
+   "shot": "wide",
+   "move": "pan_right",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "books",
+     "x": 0.85
+    }
+   ],
+   "fx": [],
+   "mood": "calm",
+   "cut": "wipe",
+   "focus": "sudha"
+  },
+  {
+   "line": 2,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "sudha",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "front",
+     "hold": "book"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "लड़कियाँ अर्ज़ी न भेजें!"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "tense",
+   "cut": "cut",
+   "focus": "sudha"
+  },
+  {
+   "line": 3,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "sudha",
+     "x": 0.5,
+     "pose": "stroke_beard",
+     "expression": "hopeful",
+     "facing": "front"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "thought_cloud"
+   ],
+   "mood": "hopeful",
+   "cut": "cut",
+   "focus": "sudha"
+  },
+  {
+   "line": 4,
+   "place": "living_room",
+   "time": "night",
+   "cast": [
+    {
+     "id": "sudha",
+     "x": 0.45,
+     "pose": "sit",
+     "expression": "calm",
+     "facing": "right",
+     "hold": "scroll"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "मुखिया को पोस्टकार्ड"
+   },
+   "props": [
+    {
+     "id": "diya",
+     "x": 0.72
+    }
+   ],
+   "fx": [
+    "light_rays"
+   ],
+   "mood": "hopeful",
+   "cut": "fade",
+   "focus": "sudha"
+  },
+  {
+   "line": 5,
+   "place": "office",
+   "time": "day",
+   "cast": [
+    {
+     "id": "sudha",
+     "x": -0.15,
+     "pose": "walk",
+     "expression": "hopeful",
+     "facing": "right",
+     "hold": "potli",
+     "to": 0.48,
+     "walkAt": 0.05
+    }
+   ],
+   "shot": "wide",
+   "move": "pan_right",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "hopeful",
+   "cut": "wipe",
+   "focus": "sudha",
+   "sfx": [
+    {
+     "id": "footsteps",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "place": "office",
+   "time": "day",
+   "cast": [
+    {
+     "id": "sudha",
+     "x": 0.5,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "stat",
+    "text": "कंपनी की पहली महिला इंजीनियर",
+    "items": [
+     "सुधा मूर्ति"
+    ]
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "sudha"
+  },
+  {
+   "line": 7,
+   "place": "living_room",
+   "time": "day",
+   "cast": [
+    {
+     "id": "sudha_today",
+     "x": 0.4,
+     "pose": "sit",
+     "expression": "happy",
+     "facing": "right",
+     "hold": "book"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "books",
+     "x": 0.75
+    }
+   ],
+   "fx": [],
+   "mood": "calm",
+   "cut": "fade",
+   "focus": "sudha_today"
+  },
+  {
+   "line": 8,
+   "place": "living_room",
+   "time": "day",
+   "cast": [
+    {
+     "id": "sudha_today",
+     "x": 0.5,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "front",
+     "hold": "scroll"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "ग़लत दिखे, तो चुप मत रहना"
+   },
+   "props": [
+    {
+     "id": "books",
+     "x": 0.82
+    }
+   ],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut"
+  }
+ ],
+ "style": "kahani",
+ "language": "hi",
+ "format": "story"
+}
