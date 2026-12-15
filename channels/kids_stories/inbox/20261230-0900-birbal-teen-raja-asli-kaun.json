@@ -1,0 +1,498 @@
+{
+ "slug": "birbal-teen-raja-asli-kaun",
+ "tag": "अकबर-बीरबल",
+ "title": "तीन राजा, तीन ताज: बीरबल ने असली को कैसे पहचाना? 👑",
+ "topic": "Classic Akbar-Birbal tale (Birbal picks out the real king): on his first visit to a neighbouring kingdom the king tests Birbal's wit by seating two courtiers beside him, all dressed as kings; Birbal bows to the right one, because the two fakes kept glancing at their king while the king looked straight at Birbal. Kingdom left unnamed (versions differ). Puzzle the child can judge: the clue (the two fakes look sideways at the middle king) is visible from frame 1, so a second watch pays. The three kings have different faces, builds and robes; only the crowns match. Short-form v2, 09:00 test slot: only-one hook, 'look at their eyes' pause.",
+ "question": "बच्चे से पूछिए: असली राजा को तुमने बीरबल से पहले पहचाना? कैसे? कमेंट में बताओ!",
+ "caption": "जिस घर में एक नन्हा जासूस हर बात पकड़ लेता है, ये पहेली उसी घर के लिए है 👑 सामने बैठे थे तीन राजा, तीनों के सिर पर ताज। असली सिर्फ़ एक था, और सुराग़ पहले ही पल से सबके सामने था।",
+ "hashtags": [
+  "#akbarbirbal",
+  "#birbal",
+  "#paheli",
+  "#kidsstories",
+  "#hindikahani"
+ ],
+ "hook_formula": "only-one",
+ "calendar": "2026-12-30 09:00",
+ "cast": [
+  {
+   "id": "raja",
+   "name": "Raja",
+   "gender": "male",
+   "role": "king of the neighbouring land, the real one",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm pace and a pleased, royal tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "beard": true,
+    "mustache": true,
+    "glasses": false,
+    "hairStyle": "short",
+    "hair": "#7a7a85",
+    "skin": "#a66e4a",
+    "top": "#d98e04",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#e9c46a",
+    "hat": "crown",
+    "body": "average",
+    "height": 1.0
+   }
+  },
+  {
+   "id": "naqli",
+   "name": "Nakli Raja",
+   "gender": "male",
+   "role": "a courtier dressed up as a king, plump and nervous",
+   "voice": {
+    "parler": "Divjot, a man in his forties, speaks in a natural Indian accent with a slightly low pitch, a lively pace and a loud, comic tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "beard": false,
+    "mustache": true,
+    "glasses": false,
+    "hairStyle": "short",
+    "hair": "#2b2b2b",
+    "skin": "#c68b62",
+    "top": "#d1495b",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f4c430",
+    "hat": "crown",
+    "body": "round",
+    "height": 0.96
+   }
+  },
+  {
+   "id": "doosra",
+   "name": "Doosra Nakli",
+   "gender": "male",
+   "role": "a young courtier dressed up as a king, thin and nervous",
+   "voice": {
+    "parler": "Nikhil, a young man, speaks in a natural Indian accent with a moderate pitch and a nervous tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "beard": false,
+    "mustache": false,
+    "glasses": false,
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#e0ac84",
+    "top": "#6a4c93",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f77f00",
+    "hat": "crown",
+    "body": "slim",
+    "height": 1.05
+   }
+  },
+  {
+   "id": "birbal",
+   "name": "Birbal",
+   "gender": "male",
+   "role": "wise minister",
+   "voice": {
+    "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#b07850",
+    "top": "#2a9d8f",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f77f00",
+    "hat": "turban",
+    "mustache": true,
+    "body": "slim",
+    "height": 1.04,
+    "glasses": false,
+    "beard": false,
+    "plume": true
+   },
+   "bio": "Birbal: calm, witty minister; answers with a clever trick, never with anger."
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "तीन राजा, तीन ताज... पर असली सिर्फ़ एक! तुम पहचानोगे?"
+  },
+  {
+   "speaker": "narrator",
+   "text": "बीरबल पहली बार पड़ोसी राज्य के महल पहुँचे थे।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "राजा ने अक़्ल परखने को दो दरबारी भी राजा बनाकर बैठा दिए।"
+  },
+  {
+   "speaker": "naqli",
+   "text": "बताओ बीरबल, हम तीनों में असली राजा कौन है?"
+  },
+  {
+   "speaker": "narrator",
+   "text": "ज़रा तीनों की आँखें ध्यान से देखो... सुराग़ वहीं छुपा है!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "बीरबल मुस्कुराए, और सीधे बीच वाले राजा के आगे झुक गए।"
+  },
+  {
+   "speaker": "raja",
+   "text": "वाह! पर पहचाना कैसे?"
+  },
+  {
+   "speaker": "birbal",
+   "text": "ये दोनों घबराकर आपको देख रहे थे, और आप सीधे मुझे!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "ताज तीन थे, पर आँखों ने असली राजा बता दिया! ध्यान से देखो, जवाब सामने ही होता है।"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "naqli",
+     "x": 0.17,
+     "pose": "stroke_beard",
+     "expression": "anxious",
+     "facing": "right"
+    },
+    {
+     "id": "raja",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "neutral",
+     "facing": "front"
+    },
+    {
+     "id": "doosra",
+     "x": 0.83,
+     "pose": "hug_self",
+     "expression": "anxious",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "असली राजा कौन?"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "raja"
+  },
+  {
+   "line": 1,
+   "place": "corridor",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": -0.15,
+     "pose": "walk",
+     "expression": "happy",
+     "facing": "right",
+     "to": 0.6,
+     "walkAt": 0.05
+    }
+   ],
+   "shot": "wide",
+   "move": "pan_right",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "wipe",
+   "focus": "birbal",
+   "sfx": [
+    {
+     "id": "footsteps",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "place": "royal_chamber",
+   "time": "day",
+   "cast": [
+    {
+     "id": "raja",
+     "x": 0.5,
+     "pose": "point",
+     "expression": "happy",
+     "facing": "left"
+    },
+    {
+     "id": "naqli",
+     "x": 0.17,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "right"
+    },
+    {
+     "id": "doosra",
+     "x": 0.83,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "एक असली, दो नक़ली"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "wipe",
+   "focus": "raja"
+  },
+  {
+   "line": 3,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "naqli",
+     "x": 0.17,
+     "pose": "talk",
+     "expression": "anxious",
+     "facing": "right",
+     "talking": true
+    },
+    {
+     "id": "raja",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "neutral",
+     "facing": "front"
+    },
+    {
+     "id": "doosra",
+     "x": 0.83,
+     "pose": "stand",
+     "expression": "anxious",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "static",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "wipe",
+   "focus": "raja",
+   "bubble": "असली राजा कौन है?"
+  },
+  {
+   "line": 4,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "naqli",
+     "x": 0.17,
+     "pose": "stand",
+     "expression": "anxious",
+     "facing": "right"
+    },
+    {
+     "id": "raja",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "neutral",
+     "facing": "front"
+    },
+    {
+     "id": "doosra",
+     "x": 0.83,
+     "pose": "stand",
+     "expression": "anxious",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "आँखें देखो!"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "raja"
+  },
+  {
+   "line": 5,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.26,
+     "pose": "crouch",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "raja",
+     "x": 0.72,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "birbal"
+  },
+  {
+   "line": 6,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.26,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "raja",
+     "x": 0.74,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "left",
+     "talking": true
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "raja",
+   "bubble": "पहचाना कैसे?"
+  },
+  {
+   "line": 7,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.24,
+     "pose": "point",
+     "expression": "happy",
+     "facing": "right",
+     "talking": true
+    },
+    {
+     "id": "raja",
+     "x": 0.78,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "birbal",
+   "bubble": "आप सीधे मुझे देख रहे थे!"
+  },
+  {
+   "line": 8,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "naqli",
+     "x": 0.17,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "right"
+    },
+    {
+     "id": "raja",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "neutral",
+     "facing": "front"
+    },
+    {
+     "id": "doosra",
+     "x": 0.83,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "static",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "ध्यान से देखो"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "raja"
+  }
+ ],
+ "style": "kahani",
+ "language": "hi",
+ "format": "story",
+ "max_cast": 4
+}
