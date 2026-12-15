@@ -4151,7 +4151,7 @@
       "id": "20261212-0956-kahani",
       "channel": "kids_stories",
       "tag": "video-20261212-0956-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-12T10:00:28+00:00",
       "title": "मैडम ने जानबूझकर ग़लती क्यों की? ✏️",
       "topic": "Original school story (a well-known classroom parable, told without naming any real person): the teacher writes the table of nine on the board and ends with 9 x 10 = 91; the class laughs and Golu corrects her; she smiles: nine right answers got no clap, one wrong one got everyone laughing; see people's nine good deeds before their one mistake. Short-form v2 test slot (09:00): cold open on the wrong answer, a 'your turn' pause, about 40 s.",
@@ -4192,6 +4192,12 @@
           "at": "2026-12-15T03:30:00+00:00",
           "uploaded": "2026-12-13T05:07:56+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18164319433510004",
+          "url": "https://www.instagram.com/reel/Dg9E3NNTyv1/",
+          "at": "2026-12-15T03:36:33+00:00"
         }
       }
     },
@@ -4248,7 +4254,7 @@
       "id": "20261213-0505-kahani",
       "channel": "kids_stories",
       "tag": "video-20261213-0505-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-13T05:09:57+00:00",
       "title": "भाई से नहीं उठा गट्ठर, बारह साल की बहन ने कैसे उठाया? 🏋️‍♀️",
       "topic": "True story: Saikhom Mirabai Chanu grew up in Nongpok Kakching, Manipur; at about twelve she carried home a bundle of firewood her elder brother could not lift (Olympics.com and Indian press); she took up weightlifting; at her first Olympics (Rio 2016) she won no medal; at the Tokyo Olympics (held 2021) she lifted 202 kg in total (87 + 115) and won silver in the women's 49 kg, India's first medal of those Games. Short-form v2 test slot (09:00): head-to-head hook on the firewood moment, ~35 s, narrator only (no invented quotes).",
@@ -4272,7 +4278,26 @@
         "#olympics",
         "#truestory",
         "#kidsstories"
-      ]
+      ],
+      "slot": "2026-12-17 09:00",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "7vPlIddjDJM",
+          "url": "https://youtu.be/7vPlIddjDJM",
+          "at": "2026-12-17T03:30:00+00:00",
+          "uploaded": "2026-12-15T03:36:37+00:00",
+          "scheduled": true
+        },
+        "facebook": {
+          "tries": 1,
+          "id": "2400579227437296",
+          "url": "https://www.facebook.com/reel/2400579227437296",
+          "at": "2026-12-17T03:30:00+00:00",
+          "uploaded": "2026-12-15T03:36:46+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261214-0457-kahani",
