@@ -4328,6 +4328,35 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261215-0457-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261215-0457-kahani",
+      "status": "queued",
+      "created": "2026-12-15T05:02:13+00:00",
+      "title": "चावल का एक दाना सोने का कैसे बन गया? ✨",
+      "topic": "Retelling of Rabindranath Tagore's poem 'Kripan' (Gitanjali 50, public domain): a poor man going door to door for rice sees the king's golden chariot and hopes for a big gift; instead the king stops and holds out his own hand; the man gives him just one small grain; at night he empties his bag and finds one grain of gold among the rice, and wishes he had given everything. Short-form v2 test slot (09:00): before-after hook, ~35 s, ends with a tell-a-friend line.",
+      "hook": "राजा को दिया एक दाना चावल... और रात को मिला एक दाना सोना!",
+      "cast": [
+        "garib",
+        "raja"
+      ],
+      "style": "kahani",
+      "seconds": 42.6,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20261219-0900-ek-dana-sone-ka.json",
+      "director": "script",
+      "calendar": "2026-12-19 09:00",
+      "label": "दादी की कहानियाँ",
+      "hashtags": [
+        "#hindimoralstory",
+        "#tagore",
+        "#moralstory",
+        "#kidsstories"
+      ]
     }
   ]
 }
