@@ -9,8 +9,8 @@ content. Facts marked (verify) still need a primary source.
 
 | Platform | How it pays | Gate | Status |
 |---|---|---|---|
-| YouTube Shorts | Shorts-feed ad revenue share (non-personalized on made-for-kids, so lower RPM) | YPP today: 1,000 subs + 10M Shorts views in 90 days ([YouTube](https://support.google.com/youtube/answer/72851)). From 1 Feb 2027 the monthly Shorts share also needs 10M qualified Shorts views in the last 90 days, re-checked every month ([YouTube](https://support.google.com/youtube/answer/12504220)). Press only: new applicants will need 20M ([Tubefilter, Aug 2026](https://www.tubefilter.com/2026/08/10/youtube-partner-program-ad-eligibility-requirements-shorts/)) | far: 6 views by Dec 10 |
-| YouTube long-form | Watch-page ads, mid-rolls on 8+ min videos (verify for made-for-kids) | YPP today: 1,000 subs + 4,000 public long-form watch hours in 12 months; Shorts-feed views never count ([YouTube](https://support.google.com/youtube/answer/72851)). Press only: 8,000 hours for applicants from 1 Feb 2027 (Tubefilter) | **no long-form yet: biggest gap, and the realistic first YouTube money** |
+| YouTube Shorts | Shorts Creator Pool ad share (non-personalized on made-for-kids; kids RPM is the lowest niche, ~$0.33 worldwide, vendor figure) | Applicants from 1 Feb 2027: 1,000 subs + 20M qualified Shorts-feed views in 90 days; members also need a rolling 10M in 90 days to keep the Shorts share ([YouTube](https://support.google.com/youtube/answer/12843009)) | far: feed share 0% |
+| YouTube long-form | Watch-page ads; mid-rolls on 8+ min videos (no made-for-kids exception stated, [YouTube](https://support.google.com/youtube/answer/6175006); confirm in the Monetization tab once in YPP) | Applicants from 1 Feb 2027: 1,000 subs + 8,000 public long-form watch hours in 365 days ([YouTube](https://support.google.com/youtube/answer/12843009)); Shorts-feed views never count. That is ~1,315 watch minutes a day for a year. The 500-sub fan-funding tier is useless to us: memberships, Super Thanks, Super Chat are off for made-for-kids | **first compilation 2026-12-13 (1 view): the only YouTube gate in reach** |
 | Facebook | Content Monetization: pays per qualified view on reels, stories, photos, text ([Meta](https://creators.facebook.com/tools/facebook-content-monetization?locale=en_US)) | Invite-only; ask via Professional dashboard > Monetization. No public follower threshold. Qualified view = content 10 s+, watched 5 s+ ([Meta, Mar 2026](https://creators.facebook.com/blog/new-tips-to-help-you-earn-on-facebook-content-monetization)). Risk: Meta bars accounts that "primarily post content of children" from gifts/subscriptions; scope for reel ads unclear (research/2026-12-10.md) | first reel live 2026-12-10; interest form not yet sent (owner) |
 | Instagram | No reels ad share in India (verify); gifts, subscriptions, brand deals | follower thresholds (verify) | later |
 | Off-platform | Kids-safe brand deals (books, learning toys, apps), storybook e-books, licensing to kids apps | audience size | later |
@@ -37,6 +37,9 @@ content. Facts marked (verify) still need a primary source.
    feed's originality change of ~1 Oct 2026 ([9to5Google](https://9to5google.com/2026/10/02/youtube-wont-recommend-unoriginal-shorts/)).
    Why: the biggest Hindi story channel (Hindi Fairy Tales, 12.3M subs) posts only 10-17 min videos; Shorts money
    needs a rolling 10M views. Judge on watch hours after 2 weeks, not views. (research/2026-12-11.md, 2026-12-14.md)
+   **Owner's OK needed (2026-12-15):** v2 Shorts are 30-40 s, so channel.yaml's 8-12 parts now make ~5-8 min, under
+   the 8-min mid-roll line. Build by length (`min_seconds: 540`, ~15-18 parts), and add a 2nd weekly compilation once
+   15+ parts are left over. 8,000 hours needs long-form volume. (research/2026-12-15.md)
 5. **Twist-tease titles on every Short (writer, live now).** In our genre the Shorts with 0.5M-1.4M views ask a
    question or state the surprise; a 67-subscriber channel got 58K in 5 days on the Khichdi story that way. See
    Writer rules.
@@ -47,8 +50,9 @@ content. Facts marked (verify) still need a primary source.
    instead of this repurposed one (never both channels: repetitive-content risk). Blog-level evidence only.
 7. **Series playlists** (बीरबल फ़ाइल्स, सच्चे हीरो, तेनाली राम, दादी की कहानियाँ): binge sessions raise watch time and
    subscribers. YouTube Studio, one-time setup, then the bot adds each new video (needs the youtube scope; verify).
-8. **Shorts gate (10M views in 90 days, possibly 20M from Feb 2027):** 2 a day x 90 days = 180 Shorts, so 56K-111K
-   views per Short on average. Sequel winners within 7 days (playbook rule 5), re-hook flops after 30 days.
+8. **Shorts gate (20M feed views in 90 days for us, since we apply after 1 Feb 2027):** 3-4 a day x 90 days =
+   270-360 Shorts, so 56K-74K feed views per Short. Not reachable while feed share is 0%. Sequel winners within 7 days (playbook
+   rule 5), re-hook flops after 30 days. The old 4,000 h / 10M bar would need ~83 h a day before 31 Jan: out of reach.
 9. **Brand-safe sponsorships after about 50K subs:** children's books, learning apps. Made-for-kids paid promotions
    have extra rules (verify before any deal).
 
@@ -81,12 +85,18 @@ content. Facts marked (verify) still need a primary source.
   move (question / sound / dialogue / place / number) or the ending move, no series twice in a row, and each script
   has one detail only our telling has (a named village, a fresh Birbal line, Dadi's own small moral).
 - Never the same story twice under a new title (Kahaniyaan: 2.1M, then 651K, 494K, 122K for one story).
+- **Fill one series a week for compilations:** lean the week's single stories toward अकबर-बीरबल (our best label, 58
+  views a day) so a series compilation ("अकबर बीरबल की 15 मज़ेदार कहानियाँ") fills every 1-2 weeks; series parts
+  (serials) don't count, and the day's no-two-alike rule still holds. (research/2026-12-15.md)
 
 ## Open questions for the study task
 - YouTube Shorts feed share still 0%? Needs the owner's Studio read (idea 6); decide the channel test on 2026-12-28. No primary source on
   dormant/repurposed channels or first feed tests for made-for-kids Shorts (research/2026-12-14.md).
-- YPP entry bar for channels applying after 1 Feb 2027: 8,000 hours / 20M Shorts views is press-only (Tubefilter, Cartoon Brew, Aug 2026); the official page still shows 4,000 / 10M. Re-check support.google.com/youtube/answer/72851.
-- Are mid-roll ads allowed on made-for-kids long-form, and what do kids' long-form videos earn per 1,000 views in India?
+- CLOSED 2026-12-15: YPP bar from 1 Feb 2027 is 8,000 h / 20M (YouTube answer/12843009). Mid-rolls: no made-for-kids
+  exception on YouTube's pages; India kids RPM: no figure anywhere (vendor $0.33 worldwide). Our own RPM once in YPP.
+- Does a made-for-kids Short's "related video" link (playbook section 4) work, to send Shorts viewers to the
+  compilation? No YouTube page found; the owner can see it in the Short's edit screen in Studio.
+- Compilation watch hours and average view duration, first 3 compilations (Sun 2026-12-27).
 - Does Meta's "content focused on children" rule cover Content Monetization (reel ads) or only Stars/gifts/subscriptions? Meta help pages 300444652164185 and 271606753455489 didn't load for the bot; the owner's Monetization tab answers it for our Page.
 - Facebook India earnings per 1,000 qualified views: only blog guesses (₹0.50-3); wait for our own earnings rate.
 - Instagram earnings available to Indian creators in 2026.
