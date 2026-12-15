@@ -1780,7 +1780,7 @@
       "id": "20261210-0824-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-0824-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-10T12:38:01+00:00",
       "title": "फ़ैसला: माफ़ी! 🤝 भाग 5",
       "topic": "Birbal Files S1 part 5/5, version B (post only if most comments on part 4 said MAAFI): Akbar asks why Bhima didn't ask for help, forgives him and sends ten carts of grain to his village; Bhima promises never to lie or steal again, apologises to Ramu and Seth and becomes the most honest guard. Lesson: if you need something, ask, don't steal.",
@@ -1851,6 +1851,12 @@
           "at": "2026-12-15T13:30:00+00:00",
           "uploaded": "2026-12-14T13:40:01+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "17925275949464703",
+          "url": "https://www.instagram.com/reel/Dg-JgozOpfe/",
+          "at": "2026-12-15T13:36:21+00:00"
         }
       }
     },
