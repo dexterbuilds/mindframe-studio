@@ -1,0 +1,478 @@
+{
+ "slug": "birbal-rasta-kahin-nahi-jaata",
+ "tag": "अकबर-बीरबल",
+ "title": "रास्ता कहीं नहीं जाता? लड़के ने बादशाह से ऐसा क्यों कहा! 🛤️",
+ "topic": "Classic Akbar-Birbal origin folk tale (how Akbar first met Mahesh Das): lost on an outing, Akbar asks a village boy whether this road goes to Agra; the boy says roads don't go anywhere, people do, and shows the way; Akbar laughs, asks his name: Mahesh Das, who grew up to be Birbal (Birbal's birth name Mahesh Das is widely recorded; the road meeting is folklore). Told without the ring (the engine cannot draw one) and without hunting. Short-form v2, 09:00 test slot: mid-sentence hook at the turn, the boy wears Birbal's teal so the reveal clicks, last line brings back the road.",
+ "question": "बच्चे से पूछिए: रास्ता चलता है या लोग? और वो लड़का बड़ा होकर कौन बना? कमेंट में बताओ!",
+ "caption": "जिस घर में कोई नन्हा हर सवाल का उल्टा पर मज़ेदार जवाब देता है, ये कहानी उसी घर के लिए है 😄 बादशाह अकबर रास्ता भटके, और गाँव के एक लड़के ने ऐसा जवाब दिया कि बादशाह हँस पड़े। वो लड़का कौन था?",
+ "hashtags": [
+  "#akbarbirbal",
+  "#birbal",
+  "#moralstory",
+  "#kidsstories",
+  "#hindikahani"
+ ],
+ "hook_formula": "mid-sentence",
+ "calendar": "2026-12-28 09:00",
+ "cast": [
+  {
+   "id": "akbar",
+   "name": "Akbar",
+   "gender": "male",
+   "role": "emperor",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#2b2b2b",
+    "skin": "#c68b62",
+    "top": "#7b2cbf",
+    "outfit": "shirt",
+    "bottom": "#f4f1ea",
+    "accent": "#e9c46a",
+    "hat": "crown",
+    "beard": true,
+    "mustache": true,
+    "body": "round",
+    "height": 1.04,
+    "glasses": false
+   },
+   "bio": "Emperor Akbar: curious, likes to test his court with odd puzzles, laughs loudly when Birbal wins."
+  },
+  {
+   "id": "birbal",
+   "name": "Birbal",
+   "gender": "male",
+   "role": "wise minister",
+   "voice": {
+    "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#b07850",
+    "top": "#2a9d8f",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f77f00",
+    "hat": "turban",
+    "mustache": true,
+    "body": "slim",
+    "height": 1.04,
+    "glasses": false,
+    "beard": false,
+    "plume": true
+   },
+   "bio": "Birbal: calm, witty minister; answers with a clever trick, never with anger."
+  },
+  {
+   "id": "darbari",
+   "name": "Darbari",
+   "gender": "male",
+   "role": "courtier",
+   "voice": {
+    "parler": "Divjot, a man in his fifties, speaks in a natural Indian accent with a slightly low pitch, a lively pace and a loud, comic tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "receding",
+    "hair": "#2b2b2b",
+    "skin": "#c68b62",
+    "top": "#e76f51",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f4c430",
+    "hat": "topi",
+    "mustache": false,
+    "body": "round",
+    "height": 0.94,
+    "glasses": false,
+    "beard": false
+   },
+   "bio": "A jealous, comic courtier who always tries to trap Birbal and always loses."
+  },
+  {
+   "id": "mahesh",
+   "name": "Mahesh",
+   "gender": "male",
+   "role": "a quick-witted village boy of about twelve (young Birbal, born Mahesh Das)",
+   "voice": {
+    "parler": "Nikhil, a young boy, speaks in a natural Indian accent with a high pitch, a lively pace and a cheeky, cheerful tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "beard": false,
+    "mustache": false,
+    "glasses": false,
+    "kid": true,
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#b07850",
+    "top": "#2a9d8f",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f77f00",
+    "hat": "gamchha",
+    "body": "slim",
+    "height": 0.9
+   }
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "...और लड़का बोला, बादशाह सलामत, ये रास्ता तो कहीं नहीं जाता!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "हुआ यूँ, सैर पर बादशाह अकबर रास्ता भटक गए।"
+  },
+  {
+   "speaker": "akbar",
+   "text": "ऐ लड़के! ये रास्ता आगरा जाता है?"
+  },
+  {
+   "speaker": "mahesh",
+   "text": "हुज़ूर, रास्ता तो यहीं पड़ा रहता है, कहीं नहीं जाता!"
+  },
+  {
+   "speaker": "darbari",
+   "text": "बादशाह से मज़ाक़ करता है?"
+  },
+  {
+   "speaker": "mahesh",
+   "text": "रास्ते नहीं चलते, हुज़ूर, लोग चलते हैं! आगरा उस तरफ़ है।"
+  },
+  {
+   "speaker": "akbar",
+   "text": "वाह! इतनी छोटी उम्र में इतनी बड़ी बात? नाम क्या है?"
+  },
+  {
+   "speaker": "narrator",
+   "text": "नाम था महेश दास। बड़ा होकर वही बना बादशाह का सबसे चतुर मंत्री, बीरबल!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "तो याद रखना, रास्ता कहीं नहीं जाता, चलना तुम्हें ही पड़ता है!"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.25,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "right"
+    },
+    {
+     "id": "mahesh",
+     "x": 0.72,
+     "pose": "point",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "रास्ता कहीं नहीं जाता?"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "mahesh"
+  },
+  {
+   "line": 1,
+   "place": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.85,
+     "pose": "walk",
+     "expression": "anxious",
+     "facing": "left",
+     "to": 0.35,
+     "walkAt": 0.15
+    },
+    {
+     "id": "darbari",
+     "x": 1.2,
+     "pose": "walk",
+     "expression": "tired",
+     "facing": "left",
+     "to": 0.7,
+     "walkAt": 0.2
+    }
+   ],
+   "shot": "wide",
+   "move": "pan_left",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "wipe",
+   "focus": "akbar",
+   "sfx": [
+    {
+     "id": "footsteps",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.28,
+     "pose": "talk",
+     "expression": "neutral",
+     "facing": "right",
+     "talking": true
+    },
+    {
+     "id": "mahesh",
+     "x": 0.72,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "wipe",
+   "focus": "akbar",
+   "bubble": "ये रास्ता आगरा जाता है?"
+  },
+  {
+   "line": 3,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.3,
+     "pose": "stroke_beard",
+     "expression": "surprised",
+     "facing": "right"
+    },
+    {
+     "id": "mahesh",
+     "x": 0.68,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "left",
+     "talking": true
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "mahesh",
+   "bubble": "कहीं नहीं जाता!"
+  },
+  {
+   "line": 4,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "darbari",
+     "x": 0.3,
+     "pose": "point",
+     "expression": "angry",
+     "facing": "right",
+     "talking": true
+    },
+    {
+     "id": "mahesh",
+     "x": 0.74,
+     "pose": "stand",
+     "expression": "calm",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "static",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "tense",
+   "cut": "cut",
+   "focus": "darbari",
+   "bubble": "बादशाह से मज़ाक़?"
+  },
+  {
+   "line": 5,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "mahesh",
+     "x": 0.4,
+     "pose": "point",
+     "expression": "happy",
+     "facing": "right",
+     "talking": true
+    },
+    {
+     "id": "akbar",
+     "x": 0.8,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "pan_right",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "रास्ते नहीं, लोग चलते हैं"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "mahesh"
+  },
+  {
+   "line": 6,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.3,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "right",
+     "talking": true
+    },
+    {
+     "id": "mahesh",
+     "x": 0.72,
+     "pose": "stand",
+     "expression": "hopeful",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "akbar",
+   "bubble": "नाम क्या है?"
+  },
+  {
+   "line": 7,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.25,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "birbal",
+     "x": 0.65,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "fade",
+   "focus": "birbal"
+  },
+  {
+   "line": 8,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "mahesh",
+     "x": 0.15,
+     "pose": "walk",
+     "expression": "happy",
+     "facing": "right",
+     "to": 0.8,
+     "walkAt": 0.1
+    }
+   ],
+   "shot": "wide",
+   "move": "pan_right",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "चलना तुम्हें ही पड़ता है"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "fade",
+   "focus": "mahesh",
+   "sfx": [
+    {
+     "id": "footsteps",
+     "at": 0.15
+    }
+   ]
+  }
+ ],
+ "style": "kahani",
+ "language": "hi",
+ "format": "story",
+ "max_cast": 4
+}
