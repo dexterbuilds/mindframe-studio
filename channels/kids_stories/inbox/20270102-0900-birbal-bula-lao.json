@@ -1,0 +1,469 @@
+{
+ "slug": "birbal-bula-lao",
+ "tag": "अकबर-बीरबल",
+ "title": "बादशाह ने नाम नहीं बताया, बीरबल ने कैसे जाना? 🧔",
+ "topic": "Classic Akbar-Birbal tale ('Call him soon'): Akbar orders a servant to fetch someone without saying whom; Birbal asks what the emperor was doing at that moment and sends the barber. In common retellings the clue is that he was getting ready to bathe; in ours it is his hand on his beard, so the child can see the clue from frame 1 and a second watch pays. Copies the shape of our most rewatched reel (the moustache puzzle): a puzzle the child judges. Short-form v2, 09:00 test slot: cold-open hook, 'be the detective' pause.",
+ "question": "बच्चे से पूछिए: बिना बोले, सिर्फ़ इशारे से एक चीज़ माँगो। घर में सबसे पहले कौन समझा? कमेंट में बताओ!",
+ "caption": "घर के उस नन्हे जासूस के नाम, जो मम्मी का चेहरा देखकर ही सब समझ जाता है 🧔 बादशाह अकबर ने कहा, उसे बुला लाओ! पर किसे, ये बताया ही नहीं। सुराग़ पहले ही पल से सामने था।",
+ "hashtags": [
+  "#akbarbirbal",
+  "#birbal",
+  "#paheli",
+  "#kidsstories",
+  "#hindikahani"
+ ],
+ "hook_formula": "cold-open",
+ "calendar": "2027-01-02 09:00",
+ "cast": [
+  {
+   "id": "akbar",
+   "name": "Akbar",
+   "gender": "male",
+   "role": "emperor",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#2b2b2b",
+    "skin": "#c68b62",
+    "top": "#7b2cbf",
+    "outfit": "shirt",
+    "bottom": "#f4f1ea",
+    "accent": "#e9c46a",
+    "hat": "crown",
+    "beard": true,
+    "mustache": true,
+    "body": "round",
+    "height": 1.04,
+    "glasses": false
+   },
+   "bio": "Emperor Akbar: curious, likes to test his court with odd puzzles, laughs loudly when Birbal wins."
+  },
+  {
+   "id": "sevak",
+   "name": "Sevak",
+   "gender": "male",
+   "role": "a nervous young palace servant",
+   "voice": {
+    "parler": "Nikhil, a young man, speaks in a natural Indian accent with a moderate pitch, a quick pace and a nervous, comic tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "beard": false,
+    "mustache": false,
+    "glasses": false,
+    "bottom": "#f4f1ea",
+    "body": "slim",
+    "height": 0.96,
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#e0ac84",
+    "top": "#e76f51",
+    "outfit": "kurti",
+    "accent": "#f4c430"
+   }
+  },
+  {
+   "id": "birbal",
+   "name": "Birbal",
+   "gender": "male",
+   "role": "wise minister",
+   "voice": {
+    "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#b07850",
+    "top": "#2a9d8f",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f77f00",
+    "hat": "turban",
+    "mustache": true,
+    "body": "slim",
+    "height": 1.04,
+    "glasses": false,
+    "beard": false,
+    "plume": true
+   },
+   "bio": "Birbal: calm, witty minister; answers with a clever trick, never with anger."
+  },
+  {
+   "id": "nai",
+   "name": "Nai",
+   "gender": "male",
+   "role": "the royal barber",
+   "voice": {
+    "parler": "Divjot, a man in his fifties, speaks in a natural Indian accent with a slightly low pitch and a cheerful tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "beard": false,
+    "mustache": true,
+    "glasses": false,
+    "bottom": "#f4f1ea",
+    "body": "round",
+    "height": 0.95,
+    "hairStyle": "receding",
+    "hair": "#7a7a85",
+    "skin": "#a66e4a",
+    "top": "#6f86d6",
+    "outfit": "kurti",
+    "accent": "#8ac926"
+   }
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "royal_chamber",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.3,
+     "pose": "stroke_beard",
+     "expression": "neutral",
+     "facing": "right"
+    },
+    {
+     "id": "sevak",
+     "x": 0.78,
+     "pose": "head_in_hands",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "बुलाऊँ किसे?"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "akbar"
+  },
+  {
+   "line": 1,
+   "place": "royal_chamber",
+   "time": "dawn",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.5,
+     "pose": "stroke_beard",
+     "expression": "tired",
+     "facing": "front"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "calm",
+   "cut": "cut",
+   "focus": "akbar"
+  },
+  {
+   "line": 2,
+   "place": "royal_chamber",
+   "time": "dawn",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.3,
+     "pose": "stroke_beard",
+     "expression": "neutral",
+     "facing": "right",
+     "talking": true
+    },
+    {
+     "id": "sevak",
+     "x": 0.8,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "static",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "akbar",
+   "bubble": "उसे बुला लाओ!"
+  },
+  {
+   "line": 3,
+   "place": "corridor",
+   "time": "day",
+   "cast": [
+    {
+     "id": "sevak",
+     "x": -0.1,
+     "pose": "run",
+     "expression": "anxious",
+     "facing": "right",
+     "to": 0.4,
+     "walkAt": 0.0,
+     "talking": true
+    },
+    {
+     "id": "birbal",
+     "x": 0.8,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "static",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "wipe",
+   "focus": "sevak",
+   "bubble": "बुलाना किसे है?",
+   "sfx": [
+    {
+     "id": "footsteps",
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "place": "corridor",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.75,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "left",
+     "talking": true
+    },
+    {
+     "id": "sevak",
+     "x": 0.3,
+     "pose": "stand",
+     "expression": "anxious",
+     "facing": "right"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "birbal",
+   "bubble": "हाथ कहाँ था?"
+  },
+  {
+   "line": 5,
+   "place": "corridor",
+   "time": "day",
+   "cast": [
+    {
+     "id": "sevak",
+     "x": 0.3,
+     "pose": "stroke_beard",
+     "expression": "surprised",
+     "facing": "right",
+     "talking": true
+    },
+    {
+     "id": "birbal",
+     "x": 0.75,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "static",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "sevak",
+   "bubble": "दाढ़ी पर!"
+  },
+  {
+   "line": 6,
+   "place": "royal_chamber",
+   "time": "dawn",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.5,
+     "pose": "stroke_beard",
+     "expression": "neutral",
+     "facing": "front"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "कौन चाहिए था?"
+   },
+   "props": [],
+   "fx": [
+    "thought_cloud"
+   ],
+   "mood": "mystery",
+   "cut": "wipe",
+   "focus": "akbar"
+  },
+  {
+   "line": 7,
+   "place": "corridor",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.2,
+     "pose": "point",
+     "expression": "happy",
+     "facing": "right",
+     "talking": true
+    },
+    {
+     "id": "nai",
+     "x": 1.15,
+     "pose": "walk",
+     "expression": "happy",
+     "facing": "left",
+     "to": 0.75,
+     "walkAt": 0.1,
+     "hold": "potli"
+    }
+   ],
+   "shot": "wide",
+   "move": "static",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "wipe",
+   "focus": "birbal",
+   "bubble": "नाई को ले जाओ!"
+  },
+  {
+   "line": 8,
+   "place": "royal_chamber",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.5,
+     "pose": "stroke_beard",
+     "expression": "happy",
+     "facing": "front"
+    },
+    {
+     "id": "nai",
+     "x": 0.14,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "right",
+     "hold": "potli"
+    },
+    {
+     "id": "sevak",
+     "x": 0.88,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "ध्यान से देखो"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "wipe",
+   "focus": "akbar"
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "बादशाह ने हुक्म दिया, जाओ, बुला लाओ! पर किसे? ये बताया ही नहीं!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "हुआ यूँ, अकबर सुबह-सुबह सोकर उठे ही थे।"
+  },
+  {
+   "speaker": "akbar",
+   "text": "अरे सुनो! जल्दी जाओ, उसे बुला लाओ!"
+  },
+  {
+   "speaker": "sevak",
+   "text": "बीरबल जी, बचाइए! मैं पूछ ही नहीं पाया, बुलाना किसे है?"
+  },
+  {
+   "speaker": "birbal",
+   "text": "बस इतना बताओ, उस वक़्त बादशाह का हाथ कहाँ था?"
+  },
+  {
+   "speaker": "sevak",
+   "text": "हाथ? वो तो अपनी दाढ़ी सहला रहे थे!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "अब तुम जासूस बनो! बादशाह को कौन चाहिए था?"
+  },
+  {
+   "speaker": "birbal",
+   "text": "नाई को ले जाओ! दाढ़ी बनवानी है।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "नाई को देखकर अकबर हँस पड़े! नाम मुँह ने नहीं, हाथ ने बताया था। ध्यान से देखो, सब समझ आएगा।"
+  }
+ ],
+ "style": "kahani",
+ "language": "hi",
+ "format": "story",
+ "max_cast": 4
+}

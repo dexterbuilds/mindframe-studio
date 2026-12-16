@@ -1,0 +1,470 @@
+{
+ "slug": "thele-wale-ki-umar",
+ "tag": "स्कूल की कहानी",
+ "title": "10 अमरूद, 5 संतरे: ठेले वाले की उम्र सबने ग़लत क्यों बताई? 🍊",
+ "topic": "Original village-school story built on the well-known 'age of the captain' puzzle (a sum that has no answer; many children add the numbers anyway), moved from a ship to a fruit cart because the engine can draw a cart. Sir asks it on purpose under a tree in Pipariya; everyone says fifteen, only Chanda says 'I don't know, sir', which is the right answer. Follow-up to the madam-ki-galti breakout (a wise person does something wrong on purpose) with a new setting, a new kind of mistake and a new lesson. Short-form v2, 09:00 test slot: question hook, 'is your answer fifteen too?' pause.",
+ "question": "बच्चे से पूछिए: एक बस में बीस बच्चे और चार टीचर हैं, तो ड्राइवर की उम्र कितनी? उसका जवाब कमेंट में लिखिए!",
+ "caption": "पहले ये सवाल घर में सबसे पूछकर देखिए, बड़ों से भी 🍊 ठेले पर दस अमरूद और पाँच संतरे हैं, ठेले वाले की उम्र कितनी? पिपरिया गाँव के स्कूल में सबने झट से जवाब दे दिया। सिर्फ़ चंदा रुकी।",
+ "hashtags": [
+  "#paheli",
+  "#schoolstory",
+  "#kidsstories",
+  "#hindikahani",
+  "#moralstory"
+ ],
+ "hook_formula": "question",
+ "calendar": "2027-01-03 09:00",
+ "cast": [
+  {
+   "id": "thelewala",
+   "name": "Thelewala",
+   "gender": "male",
+   "role": "the fruit-cart seller in the puzzle",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, warm voice. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "beard": false,
+    "mustache": true,
+    "glasses": false,
+    "bottom": "#f4f1ea",
+    "body": "slim",
+    "height": 1.0,
+    "hairStyle": "short",
+    "hair": "#7a7a85",
+    "skin": "#a66e4a",
+    "top": "#f4f1ea",
+    "outfit": "kurti",
+    "accent": "#d62828",
+    "hat": "turban"
+   }
+  },
+  {
+   "id": "sir",
+   "name": "Sir",
+   "gender": "male",
+   "role": "the village schoolteacher",
+   "voice": {
+    "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, warm tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "beard": false,
+    "mustache": true,
+    "glasses": true,
+    "bottom": "#4a4e69",
+    "body": "average",
+    "height": 1.04,
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#c68b62",
+    "top": "#5fb3b3",
+    "outfit": "shirt",
+    "accent": "#e9c46a"
+   }
+  },
+  {
+   "id": "bittu",
+   "name": "Bittu",
+   "gender": "male",
+   "role": "a quick, loud boy of about nine",
+   "voice": {
+    "parler": "Nikhil, a young boy, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "beard": false,
+    "mustache": false,
+    "glasses": false,
+    "bottom": "#3d405b",
+    "body": "round",
+    "height": 0.86,
+    "kid": true,
+    "hairStyle": "spiky",
+    "hair": "#1f1a24",
+    "skin": "#b07850",
+    "top": "#f2d16b",
+    "outfit": "tee",
+    "accent": "#d1495b"
+   }
+  },
+  {
+   "id": "chanda",
+   "name": "Chanda",
+   "gender": "female",
+   "role": "a thoughtful girl of about nine",
+   "voice": {
+    "parler": "Divya, a little girl, speaks in a natural Indian accent with a high pitch, a calm pace and a sweet, thoughtful tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-SwaraNeural",
+    "kokoro": "hf_alpha"
+   },
+   "look": {
+    "beard": false,
+    "mustache": false,
+    "glasses": false,
+    "bottom": "#344e41",
+    "body": "slim",
+    "height": 0.84,
+    "kid": true,
+    "hairStyle": "long",
+    "hair": "#1f1a24",
+    "skin": "#a66e4a",
+    "top": "#d1495b",
+    "outfit": "kurti",
+    "accent": "#f4c430"
+   }
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "city_street",
+   "time": "day",
+   "cast": [
+    {
+     "id": "thelewala",
+     "x": 0.28,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "10 + 5 = इनकी उम्र?"
+   },
+   "props": [
+    {
+     "id": "cart",
+     "x": 0.72
+    }
+   ],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "thelewala"
+  },
+  {
+   "line": 1,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "sir",
+     "x": 0.06,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "bittu",
+     "x": 0.6,
+     "pose": "sit",
+     "expression": "happy",
+     "facing": "left"
+    },
+    {
+     "id": "chanda",
+     "x": 0.92,
+     "pose": "sit",
+     "expression": "calm",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "calm",
+   "cut": "wipe",
+   "focus": "sir"
+  },
+  {
+   "line": 2,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "sir",
+     "x": 0.2,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "right",
+     "talking": true
+    },
+    {
+     "id": "bittu",
+     "x": 0.82,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "sir",
+   "bubble": "घंटी वही बजाएगा!"
+  },
+  {
+   "line": 3,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "bittu",
+     "x": 0.5,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "front",
+     "talking": true
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "stat",
+    "text": "10 + 5",
+    "items": [
+     "15 साल"
+    ]
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "bittu",
+   "bubble": "पंद्रह साल!"
+  },
+  {
+   "line": 4,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "chanda",
+     "x": 0.72,
+     "pose": "stand",
+     "expression": "neutral",
+     "facing": "left",
+     "hold": "book"
+    },
+    {
+     "id": "bittu",
+     "x": 0.25,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "static",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "chanda"
+  },
+  {
+   "line": 5,
+   "place": "city_street",
+   "time": "day",
+   "cast": [
+    {
+     "id": "thelewala",
+     "x": 0.28,
+     "pose": "stroke_beard",
+     "expression": "neutral",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "क्या सच में पंद्रह?"
+   },
+   "props": [
+    {
+     "id": "cart",
+     "x": 0.72
+    }
+   ],
+   "fx": [
+    "thought_cloud"
+   ],
+   "mood": "mystery",
+   "cut": "wipe",
+   "focus": "thelewala"
+  },
+  {
+   "line": 6,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "chanda",
+     "x": 0.5,
+     "pose": "talk",
+     "expression": "calm",
+     "facing": "left",
+     "talking": true
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "hopeful",
+   "cut": "wipe",
+   "focus": "chanda",
+   "bubble": "सर, मुझे नहीं पता!"
+  },
+  {
+   "line": 7,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "sir",
+     "x": 0.28,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "right",
+     "talking": true
+    },
+    {
+     "id": "chanda",
+     "x": 0.74,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "sir",
+   "bubble": "यही सही जवाब है!"
+  },
+  {
+   "line": 8,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "chanda",
+     "x": 0.5,
+     "pose": "work",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "sir",
+     "x": 0.14,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "bittu",
+     "x": 0.88,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "'नहीं पता' भी जवाब है"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "chanda",
+   "sfx": [
+    {
+     "id": "clink",
+     "at": 0.06,
+     "word": "टन-टन"
+    }
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "ठेले पर दस अमरूद, पाँच संतरे... बताओ, ठेले वाले की उम्र कितनी?"
+  },
+  {
+   "speaker": "narrator",
+   "text": "पिपरिया गाँव में, पेड़ के नीचे स्कूल लगा था।"
+  },
+  {
+   "speaker": "sir",
+   "text": "जो सही बताएगा, आज छुट्टी की घंटी वही बजाएगा!"
+  },
+  {
+   "speaker": "bittu",
+   "text": "पंद्रह साल! दस और पाँच, पंद्रह!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "सब बोले, पंद्रह! सिर्फ़ चंदा कॉपी देखती रही।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "ज़रा ठहरो! कहीं तुमने भी पंद्रह तो नहीं कहा?"
+  },
+  {
+   "speaker": "chanda",
+   "text": "सर, फल गिनने से उम्र कैसे पता चलेगी? मुझे नहीं पता!"
+  },
+  {
+   "speaker": "sir",
+   "text": "शाबाश! यही सही जवाब है। सवाल ही ग़लत था, जानबूझकर!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "और घंटी बजाई चंदा ने! ठेले पर फल कितने भी हों, जो नहीं पता, उसे नहीं पता कहना भी समझदारी है।"
+  }
+ ],
+ "style": "kahani",
+ "language": "hi",
+ "format": "story",
+ "max_cast": 4
+}
