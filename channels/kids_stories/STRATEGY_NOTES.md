@@ -11,27 +11,31 @@ content. Facts marked (verify) still need a primary source.
 |---|---|---|---|
 | YouTube Shorts | Shorts Creator Pool ad share (non-personalized on made-for-kids; kids RPM is the lowest niche, ~$0.33 worldwide, vendor figure) | Applicants from 1 Feb 2027: 1,000 subs + 20M qualified Shorts-feed views in 90 days; members also need a rolling 10M in 90 days to keep the Shorts share ([YouTube](https://support.google.com/youtube/answer/12843009)) | far: feed share 0% |
 | YouTube long-form | Watch-page ads; mid-rolls on 8+ min videos (no made-for-kids exception stated, [YouTube](https://support.google.com/youtube/answer/6175006); confirm in the Monetization tab once in YPP) | Applicants from 1 Feb 2027: 1,000 subs + 8,000 public long-form watch hours in 365 days ([YouTube](https://support.google.com/youtube/answer/12843009)); Shorts-feed views never count. That is ~1,315 watch minutes a day for a year. The 500-sub fan-funding tier is useless to us: memberships, Super Thanks, Super Chat are off for made-for-kids | **first compilation 2026-12-13 (1 view): the only YouTube gate in reach** |
-| Facebook | Content Monetization: pays per qualified view on reels, stories, photos, text ([Meta](https://creators.facebook.com/tools/facebook-content-monetization?locale=en_US)) | Invite-only; ask via Professional dashboard > Monetization. No public follower threshold. Qualified view = content 10 s+, watched 5 s+ ([Meta, Mar 2026](https://creators.facebook.com/blog/new-tips-to-help-you-earn-on-facebook-content-monetization)). Risk: Meta bars accounts that "primarily post content of children" from gifts/subscriptions; scope for reel ads unclear (research/2026-12-10.md) | first reel live 2026-12-10; interest form not yet sent (owner) |
-| Instagram | No reels ad share in India (verify); gifts, subscriptions, brand deals | follower thresholds (verify) | later |
+| Facebook | Content Monetization: pays per qualified view on reels, stories, photos, text ([Meta](https://creators.facebook.com/tools/facebook-content-monetization?locale=en_US)) | Invite-only; ask via Professional dashboard > Monetization. No public follower threshold. Qualified view = content 10 s+, watched 5 s+ ([Meta, Mar 2026](https://creators.facebook.com/blog/new-tips-to-help-you-earn-on-facebook-content-monetization)). Stars are closed to child-focused accounts ([Meta](https://www.facebook.com/business/help/300444652164185)); the Content Monetization page states no such rule (research/2026-12-16.md) | first reel live 2026-12-10; interest form not yet sent (owner) |
+| Instagram | Brand deals via Creator Marketplace. Gifts and subscriptions are open in India but **closed to accounts that primarily post content focused on children** ([gifts](https://help.instagram.com/738469380549477), [subscriptions](https://help.instagram.com/478012211024479)). Bonuses invite-only; no official page offers India a reel-ads share | Marketplace: 1,000 followers, 18+, public professional account ([Instagram](https://help.instagram.com/1389278101788752)) | join at 1,000 followers (owner) |
 | Off-platform | Kids-safe brand deals (books, learning toys, apps), storybook e-books, licensing to kids apps | audience size | later |
 
 ## Ideas ranked by speed to money
 
-1. **Facebook: send the Content Monetization interest form now (owner, account action).** It is the only money gate
-   with no published threshold, so it can pay before YouTube does. In the same visit, read what the Monetization tab
-   says about this Page's eligibility (children-focused rule, see Money map) and record it here. If ineligible,
-   Facebook stays a reach channel. Creator Fast Track is closed to us (needs 20K followers elsewhere and no FB reel
-   in the past 6 months; [Meta](https://creators.facebook.com/creator-fast-track)).
-2. **Rewatch hooks (writer, live from 2026-12-13).** Instagram tests each reel on ~110-160 accounts, then stops; the
+1. **Facebook: send the Content Monetization interest form now (owner, account action, ~5 min).** The only money gate
+   with no published threshold, so it can pay before YouTube does. In the same visit open Meta Business Suite >
+   Monetisation > View Page eligibility: it lists every programme this Page can and cannot join
+   ([Meta](https://www.facebook.com/business/help/321041698514182)). Record it here. If ineligible, Facebook stays a
+   reach channel. Creator Fast Track is closed to us (20K followers elsewhere, [Meta](https://creators.facebook.com/creator-fast-track)).
+2. **Follow up the first breakout (owner's OK: queue order).** "मैडम ने जानबूझकर ग़लती क्यों की?" (Dec 15): 1,170 Instagram
+   views in 18 h against a median of 145, lowest skip rate (26%). Five undated school stories are already made but
+   buried in an 88-video queue: give three of them 19:00 slots by Dec 22. Hook shape: see Writer rules. One reel is
+   a lead, not proof; re-check Sun 2026-12-20. (research/2026-12-16.md)
+3. **Rewatch hooks (writer, live from 2026-12-13).** Instagram tests each reel on ~110-160 accounts, then stops; the
    one reel that grew on day 2 (मूँछ, 155 -> 274) was rewatched (81.4 s average on 58.7 s). Watch time and sends are
    what Instagram ranks on; our sends are 0. See Writer rules. (research/2026-12-13.md)
-3. **Instagram pass, built 2026-12-13 (owner: "do your best to increase views on Instagram").** Caption "send to a
+4. **Instagram pass, built 2026-12-13 (owner: "do your best to increase views on Instagram").** Caption "send to a
    parent" line removed (share bait), queued captions refreshed; end card 4 s -> 2.5 s for new renders; script prompt
    asks for a puzzle hook, an early fair clue and a loop ending; analytics pulls `reels_skip_rate` and learnings.md
    lists the reels people stayed with longest
    ([Meta](https://developers.facebook.com/documentation/instagram-platform/reference/instagram-media/insights)).
    Judge on 2026-12-20: Instagram watch %, skip rate and day-2 growth against week 1.
-4. **Long-form compilations on YouTube (first one posted 2026-12-13: "9 नई हिंदी कहानियाँ", 1 view).** One series per
+5. **Long-form compilations on YouTube (first one posted 2026-12-13: "9 नई हिंदी कहानियाँ", 1 view).** One series per
    video, 10-15 min, title card between stories, a fresh narrated intro and a one-line link between stories, own
    chapter titles. The adding-something-new part is now required twice over: YPP's reused-content rule and the Shorts
    feed's originality change of ~1 Oct 2026 ([9to5Google](https://9to5google.com/2026/10/02/youtube-wont-recommend-unoriginal-shorts/)).
@@ -40,21 +44,21 @@ content. Facts marked (verify) still need a primary source.
    **Owner's OK needed (2026-12-15):** v2 Shorts are 30-40 s, so channel.yaml's 8-12 parts now make ~5-8 min, under
    the 8-min mid-roll line. Build by length (`min_seconds: 540`, ~15-18 parts), and add a 2nd weekly compilation once
    15+ parts are left over. 8,000 hours needs long-form volume. (research/2026-12-15.md)
-5. **Twist-tease titles on every Short (writer, live now).** In our genre the Shorts with 0.5M-1.4M views ask a
+6. **Twist-tease titles on every Short (writer, live now).** In our genre the Shorts with 0.5M-1.4M views ask a
    question or state the surprise; a 67-subscriber channel got 58K in 5 days on the Khichdi story that way. See
    Writer rules.
-6. **YouTube Shorts get no feed tests (Shorts feed 0%, Studio 2026-12-11).** Views count the moment a Short starts
+7. **YouTube Shorts get no feed tests (Shorts feed 0%, Studio 2026-12-11).** Views count the moment a Short starts
    ([YouTube](https://support.google.com/youtube/answer/12220281)), so 0-6 views = not shown, not swiped away; hooks
    cannot fix it yet. Owner, read-only, ~5 min: Studio > Analytics > Shorts for the 5 newest: feed share, "Stayed to
    watch". Still 0% on 2026-12-28 (~45 Shorts): owner decides on a 2-week clean-channel test that takes the new Shorts
    instead of this repurposed one (never both channels: repetitive-content risk). Blog-level evidence only.
-7. **Series playlists** (बीरबल फ़ाइल्स, सच्चे हीरो, तेनाली राम, दादी की कहानियाँ): binge sessions raise watch time and
+8. **Series playlists** (बीरबल फ़ाइल्स, सच्चे हीरो, तेनाली राम, दादी की कहानियाँ): binge sessions raise watch time and
    subscribers. YouTube Studio, one-time setup, then the bot adds each new video (needs the youtube scope; verify).
-8. **Shorts gate (20M feed views in 90 days for us, since we apply after 1 Feb 2027):** 3-4 a day x 90 days =
+9. **Shorts gate (20M feed views in 90 days for us, since we apply after 1 Feb 2027):** 3-4 a day x 90 days =
    270-360 Shorts, so 56K-74K feed views per Short. Not reachable while feed share is 0%. Sequel winners within 7 days (playbook
    rule 5), re-hook flops after 30 days. The old 4,000 h / 10M bar would need ~83 h a day before 31 Jan: out of reach.
-9. **Brand-safe sponsorships after about 50K subs:** children's books, learning apps. Made-for-kids paid promotions
-   have extra rules (verify before any deal).
+10. **Brand deals:** children's books, learning toys, school supplies. Start at 1,000 Instagram followers (Creator
+   Marketplace), not 50K subs. Made-for-kids paid promotions have extra rules (verify before any deal).
 
 ## Writer rules from the study (applied automatically)
 - Instagram AI label `is_ai_generated=true` on every post (live since 2026-12-12; Meta drops unlabelled realistic AI,
@@ -65,8 +69,12 @@ content. Facts marked (verify) still need a primary source.
   [YouTube](https://support.google.com/youtube/answer/16559650)), one fair clue shown early that the ending
   pays off, end on the reveal with no lingering (the last line may lead back into the first): rewatches count in
   watch time, our only reel that grew had them.
+- **Mistake on purpose (our best reel, 2026-12-15):** line 1 shows something wrong the viewer can catch ("नौ दस
+  इक्यानवे"), a wise person did it deliberately, a short pause asks why, the reveal is a lesson adults feel too. At most
+  two a week, new setting and new kind of mistake each time, never a copy of मैडम's table. (research/2026-12-16.md)
 - **End on something a parent wants to forward** (a riddle to ask Dadi, a one-line bedtime moral, a real hero's fact).
-  Never ask for shares ("share karo", "भेजिए"): Meta demotes share bait
+  Never ask for shares ("share karo", "भेजिए"), **captions included; this overrides NICHE.md
+  story craft 7** (10 inbox scripts still have it; cleaning them needs the owner's OK): Meta demotes share bait
   ([Meta](https://transparency.meta.com/en-gb/features/approach-to-ranking/content-distribution-guidelines/engagement-bait)).
 - No "end tak dekho" / "watch till the end" in narration or captions: Meta counts it as engagement bait. Comment
   questions through the parent ("बच्चे से पूछिए...") stay.
@@ -90,16 +98,18 @@ content. Facts marked (verify) still need a primary source.
   (serials) don't count, and the day's no-two-alike rule still holds. (research/2026-12-15.md)
 
 ## Open questions for the study task
-- YouTube Shorts feed share still 0%? Needs the owner's Studio read (idea 6); decide the channel test on 2026-12-28. No primary source on
+- YouTube Shorts feed share still 0%? Needs the owner's Studio read (idea 7); decide the channel test on 2026-12-28. No primary source on
   dormant/repurposed channels or first feed tests for made-for-kids Shorts (research/2026-12-14.md).
 - CLOSED 2026-12-15: YPP bar from 1 Feb 2027 is 8,000 h / 20M (YouTube answer/12843009). Mid-rolls: no made-for-kids
   exception on YouTube's pages; India kids RPM: no figure anywhere (vendor $0.33 worldwide). Our own RPM once in YPP.
 - Does a made-for-kids Short's "related video" link (playbook section 4) work, to send Shorts viewers to the
   compilation? No YouTube page found; the owner can see it in the Short's edit screen in Studio.
 - Compilation watch hours and average view duration, first 3 compilations (Sun 2026-12-27).
-- Does Meta's "content focused on children" rule cover Content Monetization (reel ads) or only Stars/gifts/subscriptions? Meta help pages 300444652164185 and 271606753455489 didn't load for the bot; the owner's Monetization tab answers it for our Page.
+- Does a children rule cover Facebook Content Monetization? None on its public page; the detailed policy lists did not
+  expand for us. The owner's View Page eligibility screen answers it (idea 1).
+- CLOSED 2026-12-16: Instagram earnings in India (see Money map).
+- Does मैडम keep growing after day 1, and do the next reels start higher? (Sun 2026-12-20)
 - Facebook India earnings per 1,000 qualified views: only blog guesses (₹0.50-3); wait for our own earnings rate.
-- Instagram earnings available to Indian creators in 2026.
 - Does Meta's realistic-audio rule cover an AI narrator over cartoon visuals? No Meta page says; watch for a Meta notice on any reel. Is there an AI-label field for Facebook Page reels in the API?
 - When will YouTube Kids' promised AI labels arrive, and does YouTube act on Fairplay's ask to bar AI "made for kids" content? (Sat, quarterly)
 - Does short-form v2 (30-40 s, since 2026-12-12) lift Instagram watch % above week 1's 14-29% and day-2 growth? (Sun 2026-12-20)
