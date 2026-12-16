@@ -4211,7 +4211,7 @@
       "id": "20261212-1003-kahani",
       "channel": "kids_stories",
       "tag": "video-20261212-1003-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-12T10:09:07+00:00",
       "title": "ख़ुशबू के भी पैसे? बीरबल ने कैसे चुकाए! 🪙",
       "topic": "Classic Akbar-Birbal tale (the price of a smell): a greedy seth frying pakoras demands five coins from a poor traveller who only smelled them; Birbal jingles five coins near the seth's ear: the smell is paid with the sound of money. Short-form v2 test slot (09:00): cold open on the absurd demand, a 'your turn' pause, about 40 s.",
@@ -4253,6 +4253,12 @@
           "at": "2026-12-16T03:30:00+00:00",
           "uploaded": "2026-12-14T03:38:51+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "17992791378096629",
+          "url": "https://www.instagram.com/reel/Dg_ppc-Qq4-/",
+          "at": "2026-12-16T03:36:36+00:00"
         }
       }
     },
@@ -4309,7 +4315,7 @@
       "id": "20261214-0457-kahani",
       "channel": "kids_stories",
       "tag": "video-20261214-0457-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-14T05:01:33+00:00",
       "title": "पूरी क्लास कूद रही थी, मीनू क्यों बैठी रही? 📝",
       "topic": "Original school story (a well-known classroom parable, told without naming any real person): Madam hands out a 'test' sheet of ten tasks and says the fastest wins; the class stands, claps and crows like a rooster; quiet Meenu read the whole sheet first, and its last line says: do nothing, just write your name. Short-form v2 test slot (09:00): only-one hook, a 'your turn' pause, ~35 s.",
@@ -4333,7 +4339,26 @@
         "#moralstory",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": "2026-12-18 09:00",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "xA3kd7u7tgo",
+          "url": "https://youtu.be/xA3kd7u7tgo",
+          "at": "2026-12-18T03:30:00+00:00",
+          "uploaded": "2026-12-16T03:36:40+00:00",
+          "scheduled": true
+        },
+        "facebook": {
+          "tries": 1,
+          "id": "2373598396761473",
+          "url": "https://www.facebook.com/reel/2373598396761473",
+          "at": "2026-12-18T03:30:00+00:00",
+          "uploaded": "2026-12-16T03:36:48+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261215-0457-kahani",
