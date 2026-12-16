@@ -4388,6 +4388,36 @@
         "#moralstory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261216-0458-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261216-0458-kahani",
+      "status": "queued",
+      "created": "2026-12-16T05:03:32+00:00",
+      "title": "एक पेड़, दो मालिक: बीरबल ने रात को ख़बर क्यों भिजवाई? 🥭",
+      "topic": "Classic Akbar-Birbal tale (who owns the mango tree): neighbours Kesav and Raghav both claim one mango tree; Birbal says the verdict will come tomorrow; that night he sends word to both houses that thieves are at the tree; Raghav says let them, dinner first; Kesav runs barefoot to save it; Birbal gives the tree to the one who cared. Short-form v2 test slot (09:00): question hook (a puzzle the child solves), a 'your turn' pause before the verdict, ~35 s.",
+      "hook": "एक आम का पेड़, दो मालिक... असली कौन है, कैसे पहचानोगे?",
+      "cast": [
+        "birbal",
+        "kesav",
+        "raghav"
+      ],
+      "style": "kahani",
+      "seconds": 43.7,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20261220-0900-birbal-aam-ka-asli-maalik.json",
+      "director": "script",
+      "calendar": "2026-12-20 09:00",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#funnystory",
+        "#kidsstories"
+      ]
     }
   ]
 }
