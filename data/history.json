@@ -4449,6 +4449,36 @@
         "#funnystory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261217-0459-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261217-0459-kahani",
+      "status": "queued",
+      "created": "2026-12-17T05:04:28+00:00",
+      "title": "राजा भूखे रहे, तो रमैया को सज़ा क्यों? 🍽️",
+      "topic": "Classic Tenali Raman tale (the 'unlucky' face), told gently: in Vijayanagara people said whoever saw Ramaiya's face first in the morning got no food all day; King Krishnadevaraya tested it, saw Ramaiya first, was so busy he could not eat, and ordered a harsh punishment; Tenali whispered to Ramaiya, who told the king: my face cost you a meal, your face cost me a punishment; the king saw his mistake and let him go. Short-form v2 test slot (09:00): cold-open hook, 'your turn' pause before the answer, ~35 s.",
+      "hook": "एक चेहरा देखकर राजा भूखे रहे... और सज़ा मिली चेहरे वाले को!",
+      "cast": [
+        "raja",
+        "tenali",
+        "ramaiya"
+      ],
+      "style": "kahani",
+      "seconds": 44.7,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20261221-0900-tenali-ramaiya-ka-chehra.json",
+      "director": "script",
+      "calendar": "2026-12-21 09:00",
+      "label": "मज़ेदार कहानी",
+      "hashtags": [
+        "#tenaliraman",
+        "#tenaliram",
+        "#funnystory",
+        "#kidsstories"
+      ]
     }
   ]
 }
