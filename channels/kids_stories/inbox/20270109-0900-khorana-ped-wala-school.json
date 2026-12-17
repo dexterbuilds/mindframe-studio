@@ -1,0 +1,431 @@
+{
+ "slug": "khorana-ped-wala-school",
+ "tag": "सच्ची कहानी",
+ "title": "न दीवार, न छत: इस स्कूल से नोबेल कैसे निकला? 🌳",
+ "topic": "True story for Har Gobind Khorana's birthday, 9 January (1922; he believed this was the date, so the caption says 'is taken to be'). Born in Raipur, a Punjab village of about 100 people (now in Pakistan); poor father set on educating his children; first four years of school under a tree; shared the 1968 Nobel Prize in Physiology or Medicine with Nirenberg and Holley for interpreting the genetic code (Wikipedia, ASBMB Today, nobelprize.org). The four letters of DNA are textbook biology. Left out: the 'no pencil until six' story (one source chain) and any quote. Short-form v2, 09:00 test slot: before-after hook, the secret language inside the viewer's own body at two-thirds, ends back under the tree.",
+ "question": "बच्चे से पूछिए: आपकी आँखें या बाल घर में किससे मिलते हैं? कमेंट में बताइए!",
+ "caption": "उस बच्चे के नाम, जो पूछता है कि मेरी आँखें मम्मी जैसी क्यों हैं 🌳 9 जनवरी को हरगोबिंद खुराना का जन्मदिन माना जाता है। पहली पढ़ाई पेड़ के नीचे, और फिर शरीर की गुप्त भाषा पढ़ने पर नोबेल पुरस्कार। स्रोत: nobelprize.org, ASBMB Today, Wikipedia.",
+ "hashtags": [
+  "#hargobindkhorana",
+  "#science",
+  "#truestory",
+  "#kidsstories",
+  "#hindikahani"
+ ],
+ "hook_formula": "before-after",
+ "calendar": "2027-01-09 09:00",
+ "cast": [
+  {
+   "id": "hargobind",
+   "name": "Hargobind",
+   "gender": "male",
+   "role": "Har Gobind Khorana as a small boy",
+   "voice": {
+    "parler": "Nikhil, a young boy, speaks in a natural Indian accent with a high pitch and a curious tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "beard": false,
+    "mustache": false,
+    "glasses": false,
+    "bottom": "#5c4b51",
+    "body": "slim",
+    "height": 0.82,
+    "kid": true,
+    "hairStyle": "short",
+    "top": "#f2d16b",
+    "outfit": "kurti",
+    "accent": "#d1495b",
+    "skin": "#b07850",
+    "hair": "#1f1a24"
+   }
+  },
+  {
+   "id": "pita",
+   "name": "Pita",
+   "gender": "male",
+   "role": "his father, a poor man who values schooling",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, warm voice. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "beard": true,
+    "mustache": false,
+    "glasses": false,
+    "bottom": "#f4f1ea",
+    "body": "average",
+    "height": 1.04,
+    "hairStyle": "short",
+    "hair": "#2b2b2b",
+    "skin": "#b07850",
+    "top": "#8fc28a",
+    "outfit": "kurti",
+    "accent": "#e76f51",
+    "hat": "turban"
+   }
+  },
+  {
+   "id": "khorana",
+   "name": "Khorana",
+   "gender": "male",
+   "role": "Har Gobind Khorana grown up, a scientist",
+   "voice": {
+    "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "beard": false,
+    "mustache": false,
+    "glasses": false,
+    "bottom": "#3d405b",
+    "body": "average",
+    "height": 1.02,
+    "hairStyle": "receding",
+    "top": "#f4f1ea",
+    "outfit": "shirt",
+    "accent": "#2a9d8f",
+    "skin": "#b07850",
+    "hair": "#1f1a24"
+   }
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "न दीवार, न छत, बस एक पेड़! यहीं पढ़े बच्चे ने जीता नोबेल!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "नाम हरगोबिंद खुराना, पंजाब का छोटा सा गाँव।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "पिता ग़रीब थे, पर बच्चों को पढ़ाना ठान लिया था।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "पहले चार साल, पढ़ाई पेड़ के नीचे।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "बड़े होकर वैज्ञानिक बने, और एक गुप्त भाषा के पीछे पड़ गए।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "वो भाषा तुम्हारे शरीर में लिखी है! बताओ, कितने अक्षर होंगे?"
+  },
+  {
+   "speaker": "narrator",
+   "text": "सिर्फ़ चार! उन्हीं में लिखा है, तुम्हारी आँखें कैसी होंगी।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "साथियों के साथ वो भाषा पढ़कर दिखाई, और मिला नोबेल!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "और शुरुआत? बस एक पेड़! स्कूल दीवारों से नहीं, सीखने वालों से बनता है।"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "id": "hargobind",
+     "x": 0.45,
+     "pose": "sit",
+     "expression": "happy",
+     "facing": "front",
+     "hold": "book"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "स्कूल? बस एक पेड़!"
+   },
+   "props": [
+    {
+     "id": "books",
+     "x": 0.75
+    }
+   ],
+   "fx": [
+    "light_rays"
+   ],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "hargobind"
+  },
+  {
+   "line": 1,
+   "place": "village",
+   "time": "dawn",
+   "cast": [
+    {
+     "id": "hargobind",
+     "x": 0.1,
+     "pose": "walk",
+     "expression": "happy",
+     "facing": "right",
+     "to": 0.6,
+     "walkAt": 0.05
+    }
+   ],
+   "shot": "wide",
+   "move": "static",
+   "overlay": {
+    "kind": "stat",
+    "text": "गाँव में लोग",
+    "items": [
+     "क़रीब 100"
+    ]
+   },
+   "props": [],
+   "fx": [],
+   "mood": "calm",
+   "cut": "cut",
+   "focus": "hargobind"
+  },
+  {
+   "line": 2,
+   "place": "village",
+   "time": "evening",
+   "cast": [
+    {
+     "id": "pita",
+     "x": 0.15,
+     "pose": "stand",
+     "expression": "hopeful",
+     "facing": "right"
+    },
+    {
+     "id": "hargobind",
+     "x": 0.72,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "left",
+     "hold": "book"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "heart_glow"
+   ],
+   "mood": "hopeful",
+   "cut": "cut",
+   "focus": "pita"
+  },
+  {
+   "line": 3,
+   "place": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "id": "hargobind",
+     "x": 0.5,
+     "pose": "sit",
+     "expression": "calm",
+     "facing": "front",
+     "hold": "book"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "stat",
+    "text": "पेड़ के नीचे",
+    "items": [
+     "4 साल"
+    ]
+   },
+   "props": [
+    {
+     "id": "birds",
+     "x": 0.5
+    }
+   ],
+   "fx": [],
+   "mood": "calm",
+   "cut": "cut",
+   "focus": "hargobind"
+  },
+  {
+   "line": 4,
+   "place": "office",
+   "time": "night",
+   "cast": [
+    {
+     "id": "khorana",
+     "x": 0.4,
+     "pose": "stroke_beard",
+     "expression": "hopeful",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "books",
+     "x": 0.85
+    }
+   ],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "wipe",
+   "focus": "khorana"
+  },
+  {
+   "line": 5,
+   "place": "office",
+   "time": "night",
+   "cast": [
+    {
+     "id": "khorana",
+     "x": 0.5,
+     "pose": "point",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "कितने अक्षर?"
+   },
+   "props": [],
+   "fx": [
+    "thought_cloud"
+   ],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "khorana"
+  },
+  {
+   "line": 6,
+   "place": "office",
+   "time": "day",
+   "cast": [
+    {
+     "id": "khorana",
+     "x": 0.12,
+     "pose": "point",
+     "expression": "happy",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "static",
+   "overlay": {
+    "kind": "stat",
+    "text": "गुप्त भाषा के अक्षर",
+    "items": [
+     "सिर्फ़ 4"
+    ]
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "wipe",
+   "focus": "khorana"
+  },
+  {
+   "line": 7,
+   "place": "palace",
+   "time": "evening",
+   "cast": [
+    {
+     "id": "khorana",
+     "x": 0.25,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "stat",
+    "text": "नोबेल पुरस्कार",
+    "items": [
+     "1968"
+    ]
+   },
+   "props": [
+    {
+     "id": "trophy",
+     "x": 0.78
+    },
+    {
+     "id": "crowd",
+     "x": 0.5
+    }
+   ],
+   "fx": [
+    "petals"
+   ],
+   "mood": "upbeat",
+   "cut": "wipe",
+   "focus": "khorana"
+  },
+  {
+   "line": 8,
+   "place": "forest",
+   "time": "day",
+   "cast": [
+    {
+     "id": "khorana",
+     "x": 0.85,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "left"
+    },
+    {
+     "id": "hargobind",
+     "x": 0.35,
+     "pose": "sit",
+     "expression": "happy",
+     "facing": "front",
+     "hold": "book"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "स्कूल सीखने वालों से बनता है"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "hopeful",
+   "cut": "wipe",
+   "focus": "hargobind"
+  }
+ ],
+ "style": "kahani",
+ "language": "hi",
+ "format": "story",
+ "max_cast": 4
+}

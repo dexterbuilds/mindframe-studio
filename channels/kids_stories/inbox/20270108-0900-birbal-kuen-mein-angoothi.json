@@ -1,0 +1,442 @@
+{
+ "slug": "birbal-kuen-mein-angoothi",
+ "tag": "अकबर-बीरबल",
+ "title": "बीरबल ने बादशाह की अँगूठी पर गोबर क्यों फेंका? 💍",
+ "topic": "Classic Akbar-Birbal tale (the ring in the dry well): get the emperor's ring out without climbing in. Birbal throws wet cow dung on it, lets it dry, then fills the well with water and the dry cake floats up with the ring in it. Fair clue: the dung is dry the next day. Short-form v2, 09:00 test slot: mid-sentence hook on the oddest moment, a 'how will it come up?' pause a child can solve, ends on the hook's picture.",
+ "question": "बच्चे से पूछिए: पानी पर और कौन-कौन सी चीज़ें तैरती हैं? तीन नाम कमेंट में लिखिए!",
+ "caption": "उस बच्चे के लिए, जो हर चीज़ पर पूछता है, ये डूबेगी या तैरेगी? 💍 बादशाह की अँगूठी सूखे कुएँ में, और अंदर उतरना मना! बीरबल ने उस पर गोबर फेंक दिया। दरबारी हँसे, पर अगले दिन सब देखते रह गए।",
+ "hashtags": [
+  "#akbarbirbal",
+  "#birbal",
+  "#paheli",
+  "#kidsstories",
+  "#hindikahani"
+ ],
+ "hook_formula": "mid-sentence",
+ "calendar": "2027-01-08 09:00",
+ "cast": [
+  {
+   "id": "akbar",
+   "name": "Akbar",
+   "gender": "male",
+   "role": "emperor",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#2b2b2b",
+    "skin": "#c68b62",
+    "top": "#7b2cbf",
+    "outfit": "shirt",
+    "bottom": "#f4f1ea",
+    "accent": "#e9c46a",
+    "hat": "crown",
+    "beard": true,
+    "mustache": true,
+    "body": "round",
+    "height": 1.04,
+    "glasses": false
+   },
+   "bio": "Emperor Akbar: curious, likes to test his court with odd puzzles, laughs loudly when Birbal wins."
+  },
+  {
+   "id": "birbal",
+   "name": "Birbal",
+   "gender": "male",
+   "role": "wise minister",
+   "voice": {
+    "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#b07850",
+    "top": "#2a9d8f",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f77f00",
+    "hat": "turban",
+    "mustache": true,
+    "body": "slim",
+    "height": 1.04,
+    "glasses": false,
+    "beard": false,
+    "plume": true
+   },
+   "bio": "Birbal: calm, witty minister; answers with a clever trick, never with anger."
+  },
+  {
+   "id": "darbari",
+   "name": "Darbari",
+   "gender": "male",
+   "role": "courtier",
+   "voice": {
+    "parler": "Divjot, a man in his fifties, speaks in a natural Indian accent with a slightly low pitch, a lively pace and a loud, comic tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "receding",
+    "hair": "#2b2b2b",
+    "skin": "#c68b62",
+    "top": "#e76f51",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f4c430",
+    "hat": "topi",
+    "mustache": false,
+    "body": "round",
+    "height": 0.94,
+    "glasses": false,
+    "beard": false
+   },
+   "bio": "A jealous, comic courtier who always tries to trap Birbal and always loses."
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "...और बीरबल ने बादशाह की अँगूठी पर फेंक दिया, गोबर!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "हुआ ये कि अँगूठी एक सूखे कुएँ में पड़ी थी।"
+  },
+  {
+   "speaker": "akbar",
+   "text": "कुएँ में उतरे बिना इसे निकालो! है कोई?"
+  },
+  {
+   "speaker": "darbari",
+   "text": "नामुमकिन, हुज़ूर! हाथ तो पहुँचेगा ही नहीं!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "बीरबल ने गीला गोबर फेंका। अगले दिन वो सूखकर सख़्त, और अँगूठी उसी में!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "अब दिमाग़ लगाओ! बिना छुए, वो ऊपर कैसे आएगा?"
+  },
+  {
+   "speaker": "birbal",
+   "text": "बस, कुएँ को पानी से भर दो!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "पानी चढ़ा, और सूखा गोबर तैरता हुआ ऊपर आ गया, अँगूठी समेत!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "इसीलिए फेंका था गोबर! जिस पर सब नाक सिकोड़ें, वही चीज़ कभी सबसे काम आती है।"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.62,
+     "pose": "point",
+     "expression": "happy",
+     "facing": "right",
+     "hold": "potli"
+    },
+    {
+     "id": "akbar",
+     "x": 0.1,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "अँगूठी पर गोबर?!"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "birbal",
+   "sfx": [
+    {
+     "id": "thud",
+     "at": 0.85
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.6,
+     "pose": "point",
+     "expression": "surprised",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "pan_right",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "calm",
+   "cut": "cut",
+   "focus": "akbar",
+   "sfx": [
+    {
+     "id": "clink",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.1,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "right",
+     "talking": true
+    },
+    {
+     "id": "darbari",
+     "x": 0.66,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "static",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "akbar",
+   "bubble": "उतरे बिना निकालो!"
+  },
+  {
+   "line": 3,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "darbari",
+     "x": 0.64,
+     "pose": "crouch",
+     "expression": "anxious",
+     "facing": "right",
+     "talking": true
+    },
+    {
+     "id": "birbal",
+     "x": 0.1,
+     "pose": "stroke_beard",
+     "expression": "happy",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "darbari",
+   "bubble": "नामुमकिन, हुज़ूर!"
+  },
+  {
+   "line": 4,
+   "place": "village",
+   "time": "dawn",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.6,
+     "pose": "crouch",
+     "expression": "happy",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "stat",
+    "text": "गोबर सूखा",
+    "items": [
+     "एक दिन में"
+    ]
+   },
+   "props": [],
+   "fx": [
+    "light_rays"
+   ],
+   "mood": "calm",
+   "cut": "cut",
+   "focus": "birbal"
+  },
+  {
+   "line": 5,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.5,
+     "pose": "stroke_beard",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "बिना छुए ऊपर कैसे?"
+   },
+   "props": [],
+   "fx": [
+    "thought_cloud"
+   ],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "birbal"
+  },
+  {
+   "line": 6,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.1,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "right",
+     "talking": true
+    },
+    {
+     "id": "darbari",
+     "x": 0.64,
+     "pose": "work",
+     "expression": "surprised",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "static",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "bucket",
+     "x": 0.42
+    }
+   ],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "birbal",
+   "bubble": "पानी से भर दो!"
+  },
+  {
+   "line": 7,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.62,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "birbal",
+     "x": 0.1,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "akbar"
+  },
+  {
+   "line": 8,
+   "place": "village",
+   "time": "evening",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.66,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "left"
+    },
+    {
+     "id": "akbar",
+     "x": 0.1,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "हर चीज़ काम की है"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "hopeful",
+   "cut": "cut",
+   "focus": "birbal"
+  }
+ ],
+ "style": "kahani",
+ "language": "hi",
+ "format": "story",
+ "max_cast": 4
+}
