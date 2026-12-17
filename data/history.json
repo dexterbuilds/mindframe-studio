@@ -4272,7 +4272,7 @@
       "id": "20261213-0505-kahani",
       "channel": "kids_stories",
       "tag": "video-20261213-0505-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-13T05:09:57+00:00",
       "title": "भाई से नहीं उठा गट्ठर, बारह साल की बहन ने कैसे उठाया? 🏋️‍♀️",
       "topic": "True story: Saikhom Mirabai Chanu grew up in Nongpok Kakching, Manipur; at about twelve she carried home a bundle of firewood her elder brother could not lift (Olympics.com and Indian press); she took up weightlifting; at her first Olympics (Rio 2016) she won no medal; at the Tokyo Olympics (held 2021) she lifted 202 kg in total (87 + 115) and won silver in the women's 49 kg, India's first medal of those Games. Short-form v2 test slot (09:00): head-to-head hook on the firewood moment, ~35 s, narrator only (no invented quotes).",
@@ -4314,6 +4314,12 @@
           "at": "2026-12-17T03:30:00+00:00",
           "uploaded": "2026-12-15T03:36:46+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18121925152811474",
+          "url": "https://www.instagram.com/reel/DhCOcgSKkB6/",
+          "at": "2026-12-17T03:35:54+00:00"
         }
       }
     },
@@ -4370,7 +4376,7 @@
       "id": "20261215-0457-kahani",
       "channel": "kids_stories",
       "tag": "video-20261215-0457-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-15T05:02:13+00:00",
       "title": "चावल का एक दाना सोने का कैसे बन गया? ✨",
       "topic": "Retelling of Rabindranath Tagore's poem 'Kripan' (Gitanjali 50, public domain): a poor man going door to door for rice sees the king's golden chariot and hopes for a big gift; instead the king stops and holds out his own hand; the man gives him just one small grain; at night he empties his bag and finds one grain of gold among the rice, and wishes he had given everything. Short-form v2 test slot (09:00): before-after hook, ~35 s, ends with a tell-a-friend line.",
@@ -4393,7 +4399,26 @@
         "#tagore",
         "#moralstory",
         "#kidsstories"
-      ]
+      ],
+      "slot": "2026-12-19 09:00",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "tGAxAz3md3Q",
+          "url": "https://youtu.be/tGAxAz3md3Q",
+          "at": "2026-12-19T03:30:00+00:00",
+          "uploaded": "2026-12-17T03:35:58+00:00",
+          "scheduled": true
+        },
+        "facebook": {
+          "tries": 1,
+          "id": "1496441882643939",
+          "url": "https://www.facebook.com/reel/1496441882643939",
+          "at": "2026-12-19T03:30:00+00:00",
+          "uploaded": "2026-12-17T03:36:11+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261216-0458-kahani",
