@@ -11,17 +11,19 @@ content. Facts marked (verify) still need a primary source.
 |---|---|---|---|
 | YouTube Shorts | Shorts Creator Pool ad share (non-personalized on made-for-kids; kids RPM is the lowest niche, ~$0.33 worldwide, vendor figure) | Applicants from 1 Feb 2027: 1,000 subs + 20M qualified Shorts-feed views in 90 days; members also need a rolling 10M in 90 days to keep the Shorts share ([YouTube](https://support.google.com/youtube/answer/12843009)) | far: feed share 0% |
 | YouTube long-form | Watch-page ads; mid-rolls on 8+ min videos (no made-for-kids exception stated, [YouTube](https://support.google.com/youtube/answer/6175006); confirm in the Monetization tab once in YPP) | Applicants from 1 Feb 2027: 1,000 subs + 8,000 public long-form watch hours in 365 days ([YouTube](https://support.google.com/youtube/answer/12843009)); Shorts-feed views never count. That is ~1,315 watch minutes a day for a year. The 500-sub fan-funding tier is useless to us: memberships, Super Thanks, Super Chat are off for made-for-kids | **first compilation 2026-12-13 (1 view): the only YouTube gate in reach** |
-| Facebook | Content Monetization: pays per qualified view on reels, stories, photos, text ([Meta](https://creators.facebook.com/tools/facebook-content-monetization?locale=en_US)) | Invite-only; ask via Professional dashboard > Monetization. No public follower threshold. Qualified view = content 10 s+, watched 5 s+ ([Meta, Mar 2026](https://creators.facebook.com/blog/new-tips-to-help-you-earn-on-facebook-content-monetization)). Stars are closed to child-focused accounts ([Meta](https://www.facebook.com/business/help/300444652164185)); the Content Monetization page states no such rule (research/2026-12-16.md) | first reel live 2026-12-10; interest form not yet sent (owner) |
+| Facebook | Content Monetization: pays per qualified view on reels, stories, photos, text ([Meta](https://creators.facebook.com/tools/facebook-content-monetization?locale=en_US)) | Invite-only; ask via Professional dashboard > Monetization. No public follower threshold. Qualified view = content 10 s+, watched 5 s+ ([Meta, Mar 2026](https://creators.facebook.com/blog/new-tips-to-help-you-earn-on-facebook-content-monetization)). Stars are closed to child-focused accounts ([Meta](https://www.facebook.com/business/help/300444652164185)); the Content Monetization page states no such rule (research/2026-12-16.md). Non-public videos do not earn; mixed-language reels may not | **blocked: our 23 videos do not show to the public (idea 1)**; interest form not yet sent (owner) |
 | Instagram | Brand deals via Creator Marketplace. Gifts and subscriptions are open in India but **closed to accounts that primarily post content focused on children** ([gifts](https://help.instagram.com/738469380549477), [subscriptions](https://help.instagram.com/478012211024479)). Bonuses invite-only; no official page offers India a reel-ads share | Marketplace: 1,000 followers, 18+, public professional account ([Instagram](https://help.instagram.com/1389278101788752)) | join at 1,000 followers (owner) |
 | Off-platform | Kids-safe brand deals (books, learning toys, apps), storybook e-books, licensing to kids apps | audience size | later |
 
 ## Ideas ranked by speed to money
 
-1. **Facebook: send the Content Monetization interest form now (owner, account action, ~5 min).** The only money gate
-   with no published threshold, so it can pay before YouTube does. In the same visit open Meta Business Suite >
-   Monetisation > View Page eligibility: it lists every programme this Page can and cannot join
-   ([Meta](https://www.facebook.com/business/help/321041698514182)). Record it here. If ineligible, Facebook stays a
-   reach channel. Creator Fast Track is closed to us (20K followers elsewhere, [Meta](https://creators.facebook.com/creator-fast-track)).
+1. **Facebook: make our videos public, then ask for monetization (owner, account setting, today).** Logged out, our
+   Page shows only the Dec 9 cover photo, none of the 23 bot-posted videos; views stuck at 16 since Dec 10. Likely cause,
+   not confirmed: the Meta app is in Development mode, where posts are visible only to people with a role on the app
+   ([Meta](https://developers.facebook.com/docs/development/build-and-test/app-modes)). Check the app's mode, switch it to
+   Live, look again logged out; do not re-upload. Then send the Content Monetization interest form and read Business
+   Suite > Monetisation > View Page eligibility. Steps and fallback: research/2026-12-17.md. Creator Fast Track is closed
+   to us (20K followers elsewhere, [Meta](https://creators.facebook.com/creator-fast-track)).
 2. **Follow up the first breakout (owner's OK: queue order).** "मैडम ने जानबूझकर ग़लती क्यों की?" (Dec 15): 1,170 Instagram
    views in 18 h against a median of 145, lowest skip rate (26%). Five undated school stories are already made but
    buried in an 88-video queue: give three of them 19:00 slots by Dec 22. Hook shape: see Writer rules. One reel is
@@ -78,7 +80,8 @@ content. Facts marked (verify) still need a primary source.
   ([Meta](https://transparency.meta.com/en-gb/features/approach-to-ranking/content-distribution-guidelines/engagement-bait)).
 - No "end tak dekho" / "watch till the end" in narration or captions: Meta counts it as engagement bait. Comment
   questions through the parent ("बच्चे से पूछिए...") stay.
-- Every video stays over 10 s with the hook in the first 2 s (Facebook only pays for views of 5 s+).
+- Every video stays over 10 s with the hook in the first 2 s (Facebook only pays for views of 5 s+). On-screen text stays
+  Hindi, no English sentences: mixed-language reels may not earn ([Meta](https://www.facebook.com/business/help/267128784014981)).
 - **Title = the twist, as a question or a surprising fact the story truly answers**, not the story's traditional
   name: "खिचड़ी छह फ़ुट ऊपर क्यों टाँगी? 🍲", not "बीरबल की खिचड़ी 🍲". One emoji. Never promise what the story does not
   deliver (YouTube's kids rules list "sensational or misleading" as low quality).
@@ -100,14 +103,13 @@ content. Facts marked (verify) still need a primary source.
 ## Open questions for the study task
 - YouTube Shorts feed share still 0%? Needs the owner's Studio read (idea 7); decide the channel test on 2026-12-28. No primary source on
   dormant/repurposed channels or first feed tests for made-for-kids Shorts (research/2026-12-14.md).
-- CLOSED 2026-12-15: YPP bar from 1 Feb 2027 is 8,000 h / 20M (YouTube answer/12843009). Mid-rolls: no made-for-kids
-  exception on YouTube's pages; India kids RPM: no figure anywhere (vendor $0.33 worldwide). Our own RPM once in YPP.
 - Does a made-for-kids Short's "related video" link (playbook section 4) work, to send Shorts viewers to the
   compilation? No YouTube page found; the owner can see it in the Short's edit screen in Studio.
 - Compilation watch hours and average view duration, first 3 compilations (Sun 2026-12-27).
+- Is the Meta app in Development mode, and are the reels public after the switch? (re-check logged out daily until fixed;
+  ignore all Facebook numbers until then)
 - Does a children rule cover Facebook Content Monetization? None on its public page; the detailed policy lists did not
   expand for us. The owner's View Page eligibility screen answers it (idea 1).
-- CLOSED 2026-12-16: Instagram earnings in India (see Money map).
 - Does मैडम keep growing after day 1, and do the next reels start higher? (Sun 2026-12-20)
 - Facebook India earnings per 1,000 qualified views: only blog guesses (₹0.50-3); wait for our own earnings rate.
 - Does Meta's realistic-audio rule cover an AI narrator over cartoon visuals? No Meta page says; watch for a Meta notice on any reel. Is there an AI-label field for Facebook Page reels in the API?
