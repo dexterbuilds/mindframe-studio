@@ -17,13 +17,14 @@ content. Facts marked (verify) still need a primary source.
 
 ## Ideas ranked by speed to money
 
-1. **Facebook: switch the Meta app "Kahani pitara bot" to Live, then ask for monetization (owner, today).** It is in
-   Development mode (owner, 2026-12-17), where posts are visible only to people with a role on the app
-   ([Meta](https://developers.facebook.com/docs/development/build-and-test/app-modes)): logged out, our reels open to "This
-   content isn't available", and views are stuck at 16 since Dec 10. After the switch: open a reel in a private window and
-   check the next Instagram and Facebook posts. Do not re-upload. Once visible: send the Content Monetization interest
-   form and read Business Suite > Monetisation > View Page eligibility. Steps: research/2026-12-17.md. Creator Fast Track
-   is closed to us (20K followers elsewhere, [Meta](https://creators.facebook.com/creator-fast-track)).
+1. **Facebook: post through Buffer's free plan, then ask for monetization (owner's OK: account + code).** Our Meta app is in
+   Development mode, so its posts are visible only to people with a role on it
+   ([Meta](https://developers.facebook.com/docs/development/build-and-test/app-modes)); views are stuck at 16 since Dec 10.
+   Going Live is blocked until Business Verification, which needs a registered business (owner, 2026-12-17). Buffer's
+   [free API](https://buffer.com/api) posts Facebook reels through its own app: test one reel by hand, open it in a private
+   window, then switch the bot over. Once visible: send the Content Monetization interest form and read Business Suite >
+   Monetisation > View Page eligibility. Steps: research/2026-12-17.md. Creator Fast Track is closed to us (20K followers
+   elsewhere, [Meta](https://creators.facebook.com/creator-fast-track)).
 2. **Follow up the first breakout (owner's OK: queue order).** "मैडम ने जानबूझकर ग़लती क्यों की?" (Dec 15): 1,170 Instagram
    views in 18 h against a median of 145, lowest skip rate (26%). Five undated school stories are already made but
    buried in an 88-video queue: give three of them 19:00 slots by Dec 22. Hook shape: see Writer rules. One reel is
@@ -106,7 +107,7 @@ content. Facts marked (verify) still need a primary source.
 - Does a made-for-kids Short's "related video" link (playbook section 4) work, to send Shorts viewers to the
   compilation? No YouTube page found; the owner can see it in the Short's edit screen in Studio.
 - Compilation watch hours and average view duration, first 3 compilations (Sun 2026-12-27).
-- Are our Facebook videos public once the app is Live? (re-check logged out daily until fixed; ignore all
+- Is a Facebook reel posted through Buffer public? (test one, open it logged out; until fixed ignore all
   Facebook numbers until then)
 - Does a children rule cover Facebook Content Monetization? None on its public page; the detailed policy lists did not
   expand for us. The owner's View Page eligibility screen answers it (idea 1).
