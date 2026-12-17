@@ -17,13 +17,13 @@ content. Facts marked (verify) still need a primary source.
 
 ## Ideas ranked by speed to money
 
-1. **Facebook: make our videos public, then ask for monetization (owner, account setting, today).** Logged out, our
-   Page shows only the Dec 9 cover photo, none of the 23 bot-posted videos; views stuck at 16 since Dec 10. Likely cause,
-   not confirmed: the Meta app is in Development mode, where posts are visible only to people with a role on the app
-   ([Meta](https://developers.facebook.com/docs/development/build-and-test/app-modes)). Check the app's mode, switch it to
-   Live, look again logged out; do not re-upload. Then send the Content Monetization interest form and read Business
-   Suite > Monetisation > View Page eligibility. Steps and fallback: research/2026-12-17.md. Creator Fast Track is closed
-   to us (20K followers elsewhere, [Meta](https://creators.facebook.com/creator-fast-track)).
+1. **Facebook: find what hides our videos, then ask for monetization (owner, ~5 min, today).** Logged out, our Page shows
+   only the Dec 9 cover photo, none of the 23 bot-posted videos; views stuck at 16 since Dec 10. Cause unknown: the Meta
+   app is already Live (owner, 2026-12-17), so not Development mode. Check, in order: the audience icon on one bot reel,
+   Professional dashboard > Page status, then one reel posted by hand and viewed in a private window. Do not re-upload.
+   Once visible: send the Content Monetization interest form and read Business Suite > Monetisation > View Page
+   eligibility. Details: research/2026-12-17.md. Creator Fast Track is closed to us (20K followers elsewhere,
+   [Meta](https://creators.facebook.com/creator-fast-track)).
 2. **Follow up the first breakout (owner's OK: queue order).** "मैडम ने जानबूझकर ग़लती क्यों की?" (Dec 15): 1,170 Instagram
    views in 18 h against a median of 145, lowest skip rate (26%). Five undated school stories are already made but
    buried in an 88-video queue: give three of them 19:00 slots by Dec 22. Hook shape: see Writer rules. One reel is
@@ -106,13 +106,14 @@ content. Facts marked (verify) still need a primary source.
 - Does a made-for-kids Short's "related video" link (playbook section 4) work, to send Shorts viewers to the
   compilation? No YouTube page found; the owner can see it in the Short's edit screen in Studio.
 - Compilation watch hours and average view duration, first 3 compilations (Sun 2026-12-27).
-- Is the Meta app in Development mode, and are the reels public after the switch? (re-check logged out daily until fixed;
-  ignore all Facebook numbers until then)
+- What hides our Facebook videos from the public? The app is Live. (re-check logged out daily until fixed; ignore all
+  Facebook numbers until then)
 - Does a children rule cover Facebook Content Monetization? None on its public page; the detailed policy lists did not
   expand for us. The owner's View Page eligibility screen answers it (idea 1).
 - Does मैडम keep growing after day 1, and do the next reels start higher? (Sun 2026-12-20)
 - Facebook India earnings per 1,000 qualified views: only blog guesses (₹0.50-3); wait for our own earnings rate.
-- Does Meta's realistic-audio rule cover an AI narrator over cartoon visuals? No Meta page says; watch for a Meta notice on any reel. Is there an AI-label field for Facebook Page reels in the API?
+- Does Meta's realistic-audio rule cover an AI narrator over cartoon visuals? No Meta page says; watch for a Meta notice on any reel. Facebook reels have the same
+  `is_ai_generated` field ([Meta](https://developers.facebook.com/docs/graph-api/reference/page/video_reels)); sending it needs the owner's OK.
 - When will YouTube Kids' promised AI labels arrive, and does YouTube act on Fairplay's ask to bar AI "made for kids" content? (Sat, quarterly)
 - Does short-form v2 (30-40 s, since 2026-12-12) lift Instagram watch % above week 1's 14-29% and day-2 growth? (Sun 2026-12-20)
 - Instagram follower count: trial reels (API `trial_params`, auto-graduation) need 200 followers on a professional
