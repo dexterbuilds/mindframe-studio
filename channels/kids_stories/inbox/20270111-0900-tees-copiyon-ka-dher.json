@@ -1,0 +1,472 @@
+{
+ "slug": "tees-copiyon-ka-dher",
+ "tag": "स्कूल की कहानी",
+ "title": "मैडम ने सबकी कॉपियाँ जानबूझकर क्यों मिला दीं? 📚",
+ "topic": "Original school story (the well-known 'find your own balloon' classroom game, retold with notebooks): Madam mixes thirty named notebooks in one heap. Everyone hunts for their own for five minutes and nobody finds it; then each child gives whatever notebook they pick up to the name on it, and in one minute everyone has theirs. Sequel in the shape of the best reel (मैडम ने जानबूझकर ग़लती क्यों की, 550 views a day): a teacher does something odd on purpose, a pause, a reveal adults feel too; different story and lesson (helping others). Fair clue: the names on the covers.",
+ "question": "बच्चे से पूछिए: आज तुमने किसकी मदद की? उसका नाम कमेंट में लिखिए!",
+ "caption": "उस क्लास के नाम, जहाँ सब एक साथ चिल्लाते हैं, मेरी कॉपी कहाँ है! 📚 तीस कॉपियाँ, एक ढेर, और पाँच मिनट में भी किसी को अपनी नहीं मिली। फिर मैडम ने बस एक बात बदली।",
+ "hashtags": [
+  "#schoolstory",
+  "#teacher",
+  "#kidsstories",
+  "#hindikahani",
+  "#moralstory"
+ ],
+ "hook_formula": "time-gap",
+ "calendar": "2027-01-11 09:00",
+ "cast": [
+  {
+   "id": "madam",
+   "name": "Madam",
+   "gender": "female",
+   "role": "class teacher",
+   "voice": {
+    "parler": "Sunita, a young woman, speaks in a natural Indian accent with a moderate pitch, a lively pace and a cheerful tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-SwaraNeural",
+    "kokoro": "hf_beta"
+   },
+   "look": {
+    "beard": false,
+    "mustache": false,
+    "glasses": false,
+    "hairStyle": "bun",
+    "hair": "#1f1a24",
+    "skin": "#d9a066",
+    "top": "#9b8ce0",
+    "outfit": "kurti",
+    "bottom": "#3d405b",
+    "accent": "#f4c430",
+    "earrings": true,
+    "body": "slim",
+    "height": 1.0
+   }
+  },
+  {
+   "id": "golu",
+   "name": "Golu",
+   "gender": "male",
+   "role": "schoolboy, about 9",
+   "voice": {
+    "parler": "Nikhil, a young boy, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "beard": false,
+    "mustache": false,
+    "glasses": false,
+    "kid": true,
+    "body": "round",
+    "height": 1.0,
+    "hairStyle": "curly",
+    "hair": "#1f1a24",
+    "skin": "#c68b62",
+    "top": "#7aa6e0",
+    "outfit": "shirt",
+    "bottom": "#3d405b",
+    "accent": "#f4c430"
+   }
+  },
+  {
+   "id": "riya",
+   "name": "Riya",
+   "gender": "female",
+   "role": "classmate",
+   "voice": {
+    "parler": "Sunita, a young girl, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-SwaraNeural",
+    "kokoro": "hf_beta"
+   },
+   "look": {
+    "beard": false,
+    "mustache": false,
+    "glasses": false,
+    "kid": true,
+    "body": "slim",
+    "height": 1.0,
+    "hairStyle": "long",
+    "hair": "#1f1a24",
+    "skin": "#e0ac84",
+    "top": "#5fb3b3",
+    "outfit": "kurti",
+    "bottom": "#4d5b8a",
+    "accent": "#ff8fab",
+    "earrings": false
+   }
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "पाँच मिनट में किसी को अपनी कॉपी नहीं मिली... फिर एक मिनट में सबको!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "मैडम ने तीस कॉपियाँ एक ढेर में मिला दीं। सब पर नाम था।"
+  },
+  {
+   "speaker": "madam",
+   "text": "पाँच मिनट! अपनी-अपनी कॉपी ढूँढो!"
+  },
+  {
+   "speaker": "golu",
+   "text": "हटो, हटो! मेरी वाली कहाँ है?"
+  },
+  {
+   "speaker": "narrator",
+   "text": "शोर, धक्का-मुक्की... और समय ख़त्म! सबके हाथ ख़ाली।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "अब मैडम ने बस एक बात बदली। बूझो, क्या?"
+  },
+  {
+   "speaker": "madam",
+   "text": "जो कॉपी हाथ आए, नाम पढ़ो, और उसी को दे दो!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "रिया ने गोलू को दी, गोलू ने सलीम को... एक मिनट में ढेर ख़त्म!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "ढेर वही, कॉपियाँ वही! एक-दूसरे की मदद करो, तो सबका काम झट से होता है।"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "golu",
+     "x": 0.04,
+     "pose": "crouch",
+     "expression": "anxious",
+     "facing": "right"
+    },
+    {
+     "id": "riya",
+     "x": 0.96,
+     "pose": "crouch",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "मेरी कॉपी कहाँ है?!"
+   },
+   "props": [
+    {
+     "id": "books",
+     "x": 0.5
+    }
+   ],
+   "fx": [
+    "speed_lines"
+   ],
+   "mood": "tense",
+   "cut": "cut",
+   "focus": "golu"
+  },
+  {
+   "line": 1,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "madam",
+     "x": 0.3,
+     "pose": "work",
+     "expression": "happy",
+     "facing": "right",
+     "hold": "book"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "stat",
+    "text": "एक ढेर में कॉपियाँ",
+    "items": [
+     "30"
+    ]
+   },
+   "props": [
+    {
+     "id": "books",
+     "x": 0.62
+    }
+   ],
+   "fx": [],
+   "mood": "calm",
+   "cut": "cut",
+   "focus": "madam",
+   "sfx": [
+    {
+     "id": "thud",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "madam",
+     "x": 0.3,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "right",
+     "talking": true
+    },
+    {
+     "id": "golu",
+     "x": 0.74,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "static",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "madam",
+   "bubble": "अपनी कॉपी ढूँढो!"
+  },
+  {
+   "line": 3,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "golu",
+     "x": 0.04,
+     "pose": "crouch",
+     "expression": "anxious",
+     "facing": "right",
+     "talking": true
+    },
+    {
+     "id": "riya",
+     "x": 0.96,
+     "pose": "crouch",
+     "expression": "anxious",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "books",
+     "x": 0.52
+    }
+   ],
+   "fx": [],
+   "mood": "tense",
+   "cut": "cut",
+   "focus": "golu",
+   "bubble": "मेरी वाली कहाँ है?"
+  },
+  {
+   "line": 4,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "golu",
+     "x": 0.3,
+     "pose": "head_in_hands",
+     "expression": "sad",
+     "facing": "front"
+    },
+    {
+     "id": "riya",
+     "x": 0.72,
+     "pose": "stand",
+     "expression": "sad",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "books",
+     "x": 0.52
+    }
+   ],
+   "fx": [],
+   "mood": "sad",
+   "cut": "cut",
+   "focus": "golu"
+  },
+  {
+   "line": 5,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "madam",
+     "x": 0.5,
+     "pose": "stroke_beard",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "क्या बदला?"
+   },
+   "props": [],
+   "fx": [
+    "thought_cloud"
+   ],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "madam"
+  },
+  {
+   "line": 6,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "madam",
+     "x": 0.3,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "right",
+     "talking": true,
+     "hold": "book"
+    },
+    {
+     "id": "riya",
+     "x": 0.74,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "static",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "hopeful",
+   "cut": "cut",
+   "focus": "madam",
+   "bubble": "नाम पढ़ो, दे दो!"
+  },
+  {
+   "line": 7,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "riya",
+     "x": 0.08,
+     "pose": "walk",
+     "expression": "happy",
+     "facing": "right",
+     "to": 0.35,
+     "walkAt": 0.05,
+     "hold": "book"
+    },
+    {
+     "id": "golu",
+     "x": 0.92,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "static",
+   "overlay": {
+    "kind": "stat",
+    "text": "सबको मिली",
+    "items": [
+     "1 मिनट"
+    ]
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "riya"
+  },
+  {
+   "line": 8,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "golu",
+     "x": 0.02,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "right",
+     "hold": "book"
+    },
+    {
+     "id": "madam",
+     "x": 0.5,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "front"
+    },
+    {
+     "id": "riya",
+     "x": 0.98,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "left",
+     "hold": "book"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "मदद से काम झटपट"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "golu"
+  }
+ ],
+ "style": "kahani",
+ "language": "hi",
+ "format": "story",
+ "max_cast": 4
+}

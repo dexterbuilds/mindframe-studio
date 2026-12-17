@@ -1,0 +1,426 @@
+{
+ "slug": "samvidhan-haath-se-likha",
+ "tag": "सच्ची कहानी",
+ "title": "संविधान हाथ से लिखा, और फ़ीस में माँगा क्या? 🇮🇳",
+ "topic": "Republic Day special, true story of Prem Behari Narain Raizada, who hand-wrote the original English Constitution of India. Raised by his grandfather, who taught him calligraphy; asked by Nehru; took not a single penny and asked only to write his name on every page and, on the last page, his grandfather's name with his own. Six months, 251 pages, hundreds of nibs (Wikipedia; The Better India, 22 Jan 2018; Oneindia, 26 Jan 2019). Left out because sources differ: the exact nib count (250 to 432) and the signing date. Nehru is named, not drawn. The narrator reports the documented answer. One-person hook.",
+ "question": "बच्चे से पूछिए: तुम्हें लिखना किसने सिखाया? उनका नाम कमेंट में लिखिए!",
+ "caption": "उन दादा-दादी के नाम, जिन्होंने हाथ पकड़कर लिखना सिखाया ✍️ भारत के संविधान की मूल अंग्रेज़ी प्रति प्रेम बिहारी नारायण रायज़ादा ने हाथ से लिखी, बिना एक पैसा लिए। गणतंत्र दिवस की शुभकामनाएँ! 🇮🇳 स्रोत: Wikipedia, The Better India, Oneindia.",
+ "hashtags": [
+  "#republicday",
+  "#constitutionofindia",
+  "#truestory",
+  "#kidsstories",
+  "#hindikahani"
+ ],
+ "hook_formula": "one-person",
+ "calendar": "2027-01-25 19:00",
+ "cast": [
+  {
+   "id": "prem",
+   "name": "Prem Behari",
+   "gender": "male",
+   "role": "Prem Behari Narain Raizada, calligrapher",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, amused voice. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "beard": false,
+    "mustache": false,
+    "glasses": true,
+    "bottom": "#3d405b",
+    "body": "slim",
+    "height": 1.02,
+    "hairStyle": "short",
+    "hair": "#2b2b2b",
+    "skin": "#c68b62",
+    "top": "#f4f1ea",
+    "outfit": "kurti",
+    "accent": "#2a9d8f"
+   }
+  },
+  {
+   "id": "nanha",
+   "name": "Nanha Prem",
+   "gender": "male",
+   "role": "Prem as a child",
+   "voice": {
+    "parler": "Nikhil, a young boy, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "beard": false,
+    "mustache": false,
+    "glasses": false,
+    "kid": true,
+    "body": "slim",
+    "height": 1.0,
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#c68b62",
+    "top": "#f2d16b",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#ffb347"
+   }
+  },
+  {
+   "id": "dadaji",
+   "name": "Dadaji",
+   "gender": "male",
+   "role": "Prem's grandfather, a calligrapher",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "beard": true,
+    "mustache": true,
+    "glasses": false,
+    "hairStyle": "receding",
+    "hair": "#d9d9d9",
+    "skin": "#c68b62",
+    "top": "#8e5bb5",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#8e5bb5",
+    "body": "average",
+    "height": 1.0
+   }
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "एक आदमी ने हाथ से लिखा पूरा संविधान... और पैसे लिए? ज़ीरो!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "संविधान, यानी हमारे देश के नियमों की किताब।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "नेहरू जी ने ये काम दिया प्रेम बिहारी रायज़ादा को।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "सुंदर लिखना उन्हें बचपन में दादाजी ने सिखाया था।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "पूछा गया, कितने पैसे लेंगे? जवाब मिला, एक भी नहीं!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "बस एक चीज़ माँगी। बता सकते हो, क्या?"
+  },
+  {
+   "speaker": "narrator",
+   "text": "हर पन्ने पर अपना नाम... और आख़िरी पन्ने पर, साथ में दादाजी का नाम!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "छह महीने, सैकड़ों निब, और दो सौ इक्यावन पन्ने!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "पैसे ज़ीरो, पर नाम आज भी वहीं है! जो तुम्हें सिखाए, उसे कभी मत भूलना।"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "office",
+   "time": "day",
+   "cast": [
+    {
+     "id": "prem",
+     "x": 0.5,
+     "pose": "work",
+     "expression": "happy",
+     "facing": "right",
+     "hold": "scroll"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "पूरा संविधान, हाथ से!"
+   },
+   "props": [
+    {
+     "id": "books",
+     "x": 0.85
+    }
+   ],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "prem"
+  },
+  {
+   "line": 1,
+   "place": "office",
+   "time": "day",
+   "cast": [
+    {
+     "id": "prem",
+     "x": 0.4,
+     "pose": "stand",
+     "expression": "calm",
+     "facing": "right",
+     "hold": "book"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "books",
+     "x": 0.8
+    }
+   ],
+   "fx": [
+    "light_rays"
+   ],
+   "mood": "calm",
+   "cut": "cut",
+   "focus": "prem"
+  },
+  {
+   "line": 2,
+   "place": "office",
+   "time": "day",
+   "cast": [
+    {
+     "id": "prem",
+     "x": 0.1,
+     "pose": "walk",
+     "expression": "hopeful",
+     "facing": "right",
+     "to": 0.5,
+     "walkAt": 0.1
+    }
+   ],
+   "shot": "wide",
+   "move": "pan_right",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "books",
+     "x": 0.85
+    }
+   ],
+   "fx": [],
+   "mood": "hopeful",
+   "cut": "cut",
+   "focus": "prem"
+  },
+  {
+   "line": 3,
+   "place": "living_room",
+   "time": "evening",
+   "cast": [
+    {
+     "id": "dadaji",
+     "x": 0.06,
+     "pose": "point",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "nanha",
+     "x": 0.94,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "left",
+     "hold": "book"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "heart_glow"
+   ],
+   "mood": "calm",
+   "cut": "wipe",
+   "focus": "nanha"
+  },
+  {
+   "line": 4,
+   "place": "office",
+   "time": "day",
+   "cast": [
+    {
+     "id": "prem",
+     "x": 0.5,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "medium",
+   "move": "static",
+   "overlay": {
+    "kind": "stat",
+    "text": "फ़ीस",
+    "items": [
+     "₹0"
+    ]
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "wipe",
+   "focus": "prem"
+  },
+  {
+   "line": 5,
+   "place": "office",
+   "time": "day",
+   "cast": [
+    {
+     "id": "prem",
+     "x": 0.5,
+     "pose": "stroke_beard",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "क्या माँगा होगा?"
+   },
+   "props": [],
+   "fx": [
+    "thought_cloud"
+   ],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "prem"
+  },
+  {
+   "line": 6,
+   "place": "office",
+   "time": "day",
+   "cast": [
+    {
+     "id": "prem",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "right",
+     "hold": "scroll"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "list",
+    "text": "",
+    "items": [
+     "हर पन्ना: मेरा नाम",
+     "आख़िरी: दादाजी भी"
+    ]
+   },
+   "props": [],
+   "fx": [
+    "heart_glow"
+   ],
+   "mood": "hopeful",
+   "cut": "cut",
+   "focus": "prem"
+  },
+  {
+   "line": 7,
+   "place": "office",
+   "time": "night",
+   "cast": [
+    {
+     "id": "prem",
+     "x": 0.45,
+     "pose": "sit",
+     "expression": "tired",
+     "facing": "right",
+     "hold": "scroll"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "stat",
+    "text": "हाथ से लिखे पन्ने",
+    "items": [
+     "251"
+    ]
+   },
+   "props": [
+    {
+     "id": "diya",
+     "x": 0.12
+    },
+    {
+     "id": "books",
+     "x": 0.8
+    }
+   ],
+   "fx": [],
+   "mood": "calm",
+   "cut": "cut",
+   "focus": "prem"
+  },
+  {
+   "line": 8,
+   "place": "office",
+   "time": "day",
+   "cast": [
+    {
+     "id": "prem",
+     "x": 0.5,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "front",
+     "hold": "scroll"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "सिखाने वाले को याद रखो"
+   },
+   "props": [
+    {
+     "id": "books",
+     "x": 0.85
+    }
+   ],
+   "fx": [
+    "petals",
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "prem"
+  }
+ ],
+ "style": "kahani",
+ "language": "hi",
+ "format": "story",
+ "max_cast": 4
+}
