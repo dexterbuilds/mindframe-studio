@@ -17,12 +17,12 @@ content. Facts marked (verify) still need a primary source.
 
 ## Ideas ranked by speed to money
 
-1. **Facebook: find what hides our videos, then ask for monetization (owner, ~5 min, today).** Logged out, our Page shows
-   only the Dec 9 cover photo, none of the 23 bot-posted videos; views stuck at 16 since Dec 10. Cause unknown: the Meta
-   app is already Live (owner, 2026-12-17), so not Development mode. Check, in order: the audience icon on one bot reel,
-   Professional dashboard > Page status, then one reel posted by hand and viewed in a private window. Do not re-upload.
-   Once visible: send the Content Monetization interest form and read Business Suite > Monetisation > View Page
-   eligibility. Details: research/2026-12-17.md. Creator Fast Track is closed to us (20K followers elsewhere,
+1. **Facebook: find what hides our videos, then ask for monetization (owner, ~5 min, today).** Logged out, our reels open
+   to "This content isn't available" while other Pages' reels play; views stuck at 16 since Dec 10. Ruled out by the
+   owner (2026-12-17): the Meta app is Live, the audience icon is Public. Check next: Professional dashboard > Page status,
+   then one reel posted by hand and its link opened in a private window. Do not re-upload. Once visible: send the Content
+   Monetization interest form and read Business Suite > Monetisation > View Page eligibility. Details:
+   research/2026-12-17.md. Creator Fast Track is closed to us (20K followers elsewhere,
    [Meta](https://creators.facebook.com/creator-fast-track)).
 2. **Follow up the first breakout (owner's OK: queue order).** "मैडम ने जानबूझकर ग़लती क्यों की?" (Dec 15): 1,170 Instagram
    views in 18 h against a median of 145, lowest skip rate (26%). Five undated school stories are already made but
@@ -106,7 +106,7 @@ content. Facts marked (verify) still need a primary source.
 - Does a made-for-kids Short's "related video" link (playbook section 4) work, to send Shorts viewers to the
   compilation? No YouTube page found; the owner can see it in the Short's edit screen in Studio.
 - Compilation watch hours and average view duration, first 3 compilations (Sun 2026-12-27).
-- What hides our Facebook videos from the public? The app is Live. (re-check logged out daily until fixed; ignore all
+- What hides our Facebook videos from the public? App Live, audience Public. (re-check logged out daily until fixed; ignore all
   Facebook numbers until then)
 - Does a children rule cover Facebook Content Monetization? None on its public page; the detailed policy lists did not
   expand for us. The owner's View Page eligibility screen answers it (idea 1).
