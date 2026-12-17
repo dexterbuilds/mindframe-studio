@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-16T13:18:58+00:00",
+  "updated": "2026-12-17T08:13:20+00:00",
   "totals": {
-    "youtube": 36,
-    "instagram": 4240,
+    "youtube": 80,
+    "instagram": 5625,
     "facebook": 16,
-    "all": 4292
+    "all": 5721
   },
   "notes": [
     "Instagram insights need a permission the token lacks: Unsupported get request. Object with ID '18425412199156626' does not exist, cannot be loaded due to missing permissions, or does not support. Re-run tools/meta_tokens.py."
@@ -54,7 +54,7 @@
           "avg_seconds": 3.8
         }
       },
-      "score": 27.7,
+      "score": 27.4,
       "views": 192,
       "daily": {
         "2026-12-10": 172,
@@ -63,7 +63,8 @@
         "2026-12-13": 188,
         "2026-12-14": 192,
         "2026-12-15": 192,
-        "2026-12-16": 192
+        "2026-12-16": 192,
+        "2026-12-17": 192
       }
     },
     "20261209-0555-kahani": {
@@ -87,7 +88,7 @@
       },
       "platforms": {
         "youtube": {
-          "views": 4,
+          "views": 5,
           "likes": 1,
           "privacy": "public",
           "avg_seconds": 9.0,
@@ -110,8 +111,8 @@
           "avg_seconds": 1.1
         }
       },
-      "score": 24.1,
-      "views": 151,
+      "score": 21.7,
+      "views": 152,
       "daily": {
         "2026-12-10": 133,
         "2026-12-11": 142,
@@ -119,7 +120,8 @@
         "2026-12-13": 150,
         "2026-12-14": 151,
         "2026-12-15": 151,
-        "2026-12-16": 151
+        "2026-12-16": 151,
+        "2026-12-17": 152
       }
     },
     "20261209-0546-kahani": {
@@ -166,7 +168,7 @@
           "avg_seconds": 2.0
         }
       },
-      "score": 20.9,
+      "score": 18.5,
       "views": 125,
       "daily": {
         "2026-12-10": 106,
@@ -175,7 +177,8 @@
         "2026-12-13": 123,
         "2026-12-14": 125,
         "2026-12-15": 125,
-        "2026-12-16": 125
+        "2026-12-16": 125,
+        "2026-12-17": 125
       }
     },
     "20261209-0543-kahani": {
@@ -222,7 +225,7 @@
           "avg_seconds": 0.0
         }
       },
-      "score": 27.0,
+      "score": 23.5,
       "views": 142,
       "daily": {
         "2026-12-11": 140,
@@ -230,7 +233,8 @@
         "2026-12-13": 142,
         "2026-12-14": 142,
         "2026-12-15": 142,
-        "2026-12-16": 142
+        "2026-12-16": 142,
+        "2026-12-17": 142
       }
     },
     "20261209-0549-kahani": {
@@ -277,7 +281,7 @@
           "avg_seconds": 0.0
         }
       },
-      "score": 28.4,
+      "score": 24.5,
       "views": 141,
       "daily": {
         "2026-12-11": 126,
@@ -285,7 +289,8 @@
         "2026-12-13": 139,
         "2026-12-14": 141,
         "2026-12-15": 141,
-        "2026-12-16": 141
+        "2026-12-16": 141,
+        "2026-12-17": 141
       }
     },
     "20261209-0603-kahani": {
@@ -332,14 +337,15 @@
           "avg_seconds": 0.0
         }
       },
-      "score": 49.9,
+      "score": 42.3,
       "views": 218,
       "daily": {
         "2026-12-12": 183,
         "2026-12-13": 217,
         "2026-12-14": 218,
         "2026-12-15": 218,
-        "2026-12-16": 218
+        "2026-12-16": 218,
+        "2026-12-17": 218
       }
     },
     "20261209-0614-kahani": {
@@ -363,8 +369,8 @@
       },
       "platforms": {
         "youtube": {
-          "views": 0,
-          "likes": 0,
+          "views": 30,
+          "likes": 1,
           "privacy": "public"
         },
         "instagram": {
@@ -382,12 +388,13 @@
           "avg_seconds": 0.0
         }
       },
-      "score": 66.0,
-      "views": 159,
+      "score": 59.1,
+      "views": 189,
       "daily": {
         "2026-12-14": 159,
         "2026-12-15": 159,
-        "2026-12-16": 159
+        "2026-12-16": 159,
+        "2026-12-17": 189
       }
     },
     "20261209-0558-kahani": {
@@ -411,31 +418,32 @@
       },
       "platforms": {
         "youtube": {
-          "views": 1,
+          "views": 2,
           "likes": 0,
           "privacy": "public"
         },
         "instagram": {
-          "views": 115,
-          "reach": 105,
+          "views": 116,
+          "reach": 106,
           "shares": 0,
           "saved": 0,
           "likes": 2,
           "comments": 4,
-          "avg_seconds": 12.4,
-          "skip_pct": 40.0
+          "avg_seconds": 12.3,
+          "skip_pct": 40.6
         },
         "facebook": {
           "views": 0,
           "avg_seconds": 0.0
         }
       },
-      "score": 58.2,
-      "views": 116,
+      "score": 42.4,
+      "views": 118,
       "daily": {
         "2026-12-14": 32,
         "2026-12-15": 116,
-        "2026-12-16": 116
+        "2026-12-16": 116,
+        "2026-12-17": 118
       }
     },
     "20261209-1900-kahani": {
@@ -482,7 +490,7 @@
           "avg_seconds": 0.8
         }
       },
-      "score": 26.1,
+      "score": 23.1,
       "views": 159,
       "daily": {
         "2026-12-10": 134,
@@ -491,7 +499,8 @@
         "2026-12-13": 157,
         "2026-12-14": 158,
         "2026-12-15": 159,
-        "2026-12-16": 159
+        "2026-12-16": 159,
+        "2026-12-17": 159
       }
     },
     "20261209-1909-kahani": {
@@ -529,7 +538,7 @@
           "avg_seconds": 10.5
         }
       },
-      "score": 0.7,
+      "score": 0.6,
       "views": 4,
       "daily": {
         "2026-12-10": 4,
@@ -538,7 +547,8 @@
         "2026-12-13": 4,
         "2026-12-14": 4,
         "2026-12-15": 4,
-        "2026-12-16": 4
+        "2026-12-16": 4,
+        "2026-12-17": 4
       }
     },
     "20261209-1922-kahani": {
@@ -565,8 +575,8 @@
           "views": 2,
           "likes": 1,
           "privacy": "public",
-          "avg_seconds": 58.0,
-          "avg_pct": 93.3,
+          "avg_seconds": 45.0,
+          "avg_pct": 72.3,
           "shares": 0,
           "subs": 0
         },
@@ -585,7 +595,7 @@
           "avg_seconds": 0.0
         }
       },
-      "score": 27.5,
+      "score": 23.8,
       "views": 140,
       "daily": {
         "2026-12-11": 135,
@@ -593,7 +603,8 @@
         "2026-12-13": 139,
         "2026-12-14": 140,
         "2026-12-15": 140,
-        "2026-12-16": 140
+        "2026-12-16": 140,
+        "2026-12-17": 140
       }
     },
     "20261209-1929-kahani": {
@@ -617,7 +628,7 @@
       },
       "platforms": {
         "youtube": {
-          "views": 1,
+          "views": 2,
           "likes": 1,
           "privacy": "public",
           "avg_seconds": 55.0,
@@ -640,15 +651,16 @@
           "avg_seconds": 0.0
         }
       },
-      "score": 56.6,
-      "views": 278,
+      "score": 49.0,
+      "views": 279,
       "daily": {
         "2026-12-11": 155,
         "2026-12-12": 274,
         "2026-12-13": 278,
         "2026-12-14": 278,
         "2026-12-15": 278,
-        "2026-12-16": 278
+        "2026-12-16": 278,
+        "2026-12-17": 279
       }
     },
     "20261210-0616-kahani": {
@@ -691,14 +703,15 @@
           "avg_seconds": 0.0
         }
       },
-      "score": 48.3,
+      "score": 40.7,
       "views": 204,
       "daily": {
         "2026-12-12": 181,
         "2026-12-13": 204,
         "2026-12-14": 204,
         "2026-12-15": 204,
-        "2026-12-16": 204
+        "2026-12-16": 204,
+        "2026-12-17": 204
       }
     },
     "20261210-0625-kahani": {
@@ -722,9 +735,13 @@
       },
       "platforms": {
         "youtube": {
-          "views": 3,
+          "views": 6,
           "likes": 1,
-          "privacy": "public"
+          "privacy": "public",
+          "avg_seconds": 10.0,
+          "avg_pct": 17.9,
+          "shares": 0,
+          "subs": 0
         },
         "instagram": {
           "views": 127,
@@ -741,13 +758,60 @@
           "avg_seconds": 0.0
         }
       },
-      "score": 38.1,
-      "views": 130,
+      "score": 31.7,
+      "views": 133,
       "daily": {
         "2026-12-13": 127,
         "2026-12-14": 128,
         "2026-12-15": 128,
-        "2026-12-16": 130
+        "2026-12-16": 130,
+        "2026-12-17": 133
+      }
+    },
+    "20261210-0633-kahani": {
+      "title": "बिना ढूँढे बीरबल ने चोर कैसे पकड़ा? 👑",
+      "topic": "Akbar-Birbal: Akbar's ring goes missing in court; Birbal announces the thief has a straw in his beard; one courtier's hand flies to his beard and gives him away",
+      "hook": "बादशाह की अंगूठी चोरी हो गई... और बीरबल ने बिना ढूँढे चोर पकड़ लिया!",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#funnystory",
+        "#kidsstories"
+      ],
+      "calendar": null,
+      "seconds": 55.1,
+      "posted_at": "2026-12-16T13:30:00+00:00",
+      "urls": {
+        "youtube": "https://youtu.be/gtEj1o7ArFM",
+        "facebook": "https://www.facebook.com/reel/2220275685572759",
+        "instagram": "https://www.instagram.com/reel/DhAuVfiAru_/"
+      },
+      "platforms": {
+        "youtube": {
+          "views": 1,
+          "likes": 0,
+          "privacy": "public"
+        },
+        "instagram": {
+          "views": 1116,
+          "reach": 1001,
+          "shares": 0,
+          "saved": 0,
+          "likes": 31,
+          "comments": 7,
+          "avg_seconds": 18.5,
+          "skip_pct": 31.6
+        },
+        "facebook": {
+          "views": 0,
+          "avg_seconds": 0.0
+        }
+      },
+      "score": 1117.0,
+      "views": 1117,
+      "daily": {
+        "2026-12-17": 1117
       }
     },
     "20261210-0806-kahani": {
@@ -771,7 +835,7 @@
       },
       "platforms": {
         "youtube": {
-          "views": 7,
+          "views": 11,
           "likes": 0,
           "privacy": "public",
           "avg_seconds": 22.0,
@@ -794,8 +858,8 @@
           "avg_seconds": 1.5
         }
       },
-      "score": 28.2,
-      "views": 168,
+      "score": 25.5,
+      "views": 172,
       "daily": {
         "2026-12-10": 118,
         "2026-12-11": 137,
@@ -803,7 +867,8 @@
         "2026-12-13": 163,
         "2026-12-14": 168,
         "2026-12-15": 168,
-        "2026-12-16": 168
+        "2026-12-16": 168,
+        "2026-12-17": 172
       }
     },
     "20261210-0830-kahani": {
@@ -827,7 +892,7 @@
       },
       "platforms": {
         "youtube": {
-          "views": 1,
+          "views": 2,
           "likes": 0,
           "privacy": "public",
           "avg_seconds": 45.0,
@@ -850,15 +915,16 @@
           "avg_seconds": 0.0
         }
       },
-      "score": 34.1,
-      "views": 169,
+      "score": 29.6,
+      "views": 170,
       "daily": {
         "2026-12-11": 133,
         "2026-12-12": 168,
         "2026-12-13": 169,
         "2026-12-14": 169,
         "2026-12-15": 169,
-        "2026-12-16": 169
+        "2026-12-16": 169,
+        "2026-12-17": 170
       }
     },
     "20261210-0834-kahani": {
@@ -882,7 +948,7 @@
       },
       "platforms": {
         "youtube": {
-          "views": 0,
+          "views": 1,
           "likes": 0,
           "privacy": "public"
         },
@@ -901,14 +967,15 @@
           "avg_seconds": 0.0
         }
       },
-      "score": 32.3,
-      "views": 129,
+      "score": 27.2,
+      "views": 130,
       "daily": {
         "2026-12-12": 95,
         "2026-12-13": 129,
         "2026-12-14": 129,
         "2026-12-15": 129,
-        "2026-12-16": 129
+        "2026-12-16": 129,
+        "2026-12-17": 130
       }
     },
     "20261210-0837-kahani": {
@@ -932,7 +999,7 @@
       },
       "platforms": {
         "youtube": {
-          "views": 0,
+          "views": 1,
           "likes": 0,
           "privacy": "public"
         },
@@ -951,13 +1018,14 @@
           "avg_seconds": 0.0
         }
       },
-      "score": 47.8,
-      "views": 143,
+      "score": 38.1,
+      "views": 144,
       "daily": {
         "2026-12-13": 102,
         "2026-12-14": 142,
         "2026-12-15": 143,
-        "2026-12-16": 143
+        "2026-12-16": 143,
+        "2026-12-17": 144
       }
     },
     "20261210-0824-kahani": {
@@ -986,25 +1054,26 @@
           "privacy": "public"
         },
         "instagram": {
-          "views": 144,
-          "reach": 121,
+          "views": 145,
+          "reach": 122,
           "shares": 0,
           "saved": 0,
           "likes": 4,
           "comments": 8,
-          "avg_seconds": 16.1,
-          "skip_pct": 34.4
+          "avg_seconds": 16.0,
+          "skip_pct": 34.1
         },
         "facebook": {
           "views": 0,
           "avg_seconds": 0.0
         }
       },
-      "score": 144.0,
-      "views": 144,
+      "score": 81.5,
+      "views": 145,
       "daily": {
         "2026-12-15": 141,
-        "2026-12-16": 144
+        "2026-12-16": 144,
+        "2026-12-17": 145
       }
     },
     "comp-20261213": {
@@ -1035,13 +1104,14 @@
           "avg_seconds": 0.0
         }
       },
-      "score": 0.3,
+      "score": 0.2,
       "views": 1,
       "daily": {
         "2026-12-13": 1,
         "2026-12-14": 1,
         "2026-12-15": 1,
-        "2026-12-16": 1
+        "2026-12-16": 1,
+        "2026-12-17": 1
       }
     },
     "20261212-0956-kahani": {
@@ -1070,13 +1140,13 @@
           "privacy": "public"
         },
         "instagram": {
-          "views": 1198,
-          "reach": 1062,
+          "views": 1208,
+          "reach": 1068,
           "shares": 0,
           "saved": 1,
           "likes": 17,
           "comments": 8,
-          "avg_seconds": 19.8,
+          "avg_seconds": 19.7,
           "skip_pct": 26.9
         },
         "facebook": {
@@ -1084,11 +1154,12 @@
           "avg_seconds": 0.0
         }
       },
-      "score": 851.0,
-      "views": 1199,
+      "score": 550.4,
+      "views": 1209,
       "daily": {
         "2026-12-15": 1170,
-        "2026-12-16": 1199
+        "2026-12-16": 1199,
+        "2026-12-17": 1209
       }
     },
     "20261212-1003-kahani": {
@@ -1117,24 +1188,71 @@
           "privacy": "public"
         },
         "instagram": {
-          "views": 180,
-          "reach": 164,
+          "views": 308,
+          "reach": 285,
           "shares": 0,
           "saved": 0,
           "likes": 5,
           "comments": 5,
-          "avg_seconds": 12.4,
-          "skip_pct": 30.2
+          "avg_seconds": 11.6,
+          "skip_pct": 33.2
         },
         "facebook": {
           "views": 0,
           "avg_seconds": 0.0
         }
       },
-      "score": 180.0,
-      "views": 180,
+      "score": 257.4,
+      "views": 308,
       "daily": {
-        "2026-12-16": 180
+        "2026-12-16": 180,
+        "2026-12-17": 308
+      }
+    },
+    "20261213-0505-kahani": {
+      "title": "भाई से नहीं उठा गट्ठर, बारह साल की बहन ने कैसे उठाया? 🏋️‍♀️",
+      "topic": "True story: Saikhom Mirabai Chanu grew up in Nongpok Kakching, Manipur; at about twelve she carried home a bundle of firewood her elder brother could not lift (Olympics.com and Indian press); she took up weightlifting; at her first Olympics (Rio 2016) she won no medal; at the Tokyo Olympics (held 2021) she lifted 202 kg in total (87 + 115) and won silver in the women's 49 kg, India's first medal of those Games. Short-form v2 test slot (09:00): head-to-head hook on the firewood moment, ~35 s, narrator only (no invented quotes).",
+      "hook": "एक तरफ़ बड़ा भाई, दूसरी तरफ़ बारह साल की बहन... गट्ठर कौन उठाएगा?",
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#mirabaichanu",
+        "#olympics",
+        "#truestory",
+        "#kidsstories"
+      ],
+      "calendar": "2026-12-17 09:00",
+      "seconds": 44.0,
+      "posted_at": "2026-12-17T03:30:00+00:00",
+      "urls": {
+        "youtube": "https://youtu.be/7vPlIddjDJM",
+        "facebook": "https://www.facebook.com/reel/2400579227437296",
+        "instagram": "https://www.instagram.com/reel/DhCOcgSKkB6/"
+      },
+      "platforms": {
+        "youtube": {
+          "views": 0,
+          "likes": 0,
+          "privacy": "public"
+        },
+        "instagram": {
+          "views": 129,
+          "reach": 116,
+          "shares": 0,
+          "saved": 0,
+          "likes": 5,
+          "comments": 13,
+          "avg_seconds": 11.0,
+          "skip_pct": 33.6
+        },
+        "facebook": {
+          "views": 0,
+          "avg_seconds": 0.0
+        }
+      },
+      "score": 129.0,
+      "views": 129,
+      "daily": {
+        "2026-12-17": 129
       }
     }
   }
