@@ -5695,7 +5695,7 @@
       "id": "20261218-2153-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-2153-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-18T21:58:28+00:00",
       "title": "बीरबल ने बादशाह की अँगूठी पर गोबर क्यों फेंका? 💍",
       "topic": "Classic Akbar-Birbal tale (the ring in the dry well): get the emperor's ring out without climbing in. Birbal throws wet cow dung on it, lets it dry, then fills the well with water and the dry cake floats up with the ring in it. Fair clue: the dung is dry the next day. Short-form v2, 09:00 test slot: mid-sentence hook on the oddest moment, a 'how will it come up?' pause a child can solve, ends on the hook's picture.",
@@ -5719,7 +5719,8 @@
         "#birbal",
         "#paheli",
         "#kidsstories"
-      ]
+      ],
+      "slot": "2027-01-08 09:00"
     }
   ]
 }
