@@ -1,0 +1,36 @@
+name: Set thumbnail
+
+# By hand only: puts a drawn thumbnail (channels/<page>/thumbs/, tools/make_thumbs.py) on one YouTube video that is
+# already uploaded, e.g. a compilation made before the drawn thumbnails existed. Long-form videos only.
+on:
+  workflow_dispatch:
+    inputs:
+      video_id:
+        description: "YouTube video id (the part after youtu.be/)"
+        required: true
+      image:
+        description: "Image path in the repo, e.g. channels/kids_stories/thumbs/mix-2.jpg"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  set:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q requests pyyaml google-api-python-client google-auth
+      - name: Set the thumbnail
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          VIDEO_ID: ${{ inputs.video_id }}
+          IMAGE: ${{ inputs.image }}
+        run: python tools/set_thumbnail.py "$VIDEO_ID" "$IMAGE"
