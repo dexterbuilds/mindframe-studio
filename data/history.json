@@ -5435,7 +5435,9 @@
         "#birbal",
         "#funnystory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261218-1931-kahani",
@@ -5466,7 +5468,38 @@
         "#paheli",
         "#kidsstories"
       ],
-      "slot": "2027-01-05 09:00"
+      "slot": "2027-01-05 09:00",
+      "posted": {}
+    },
+    {
+      "id": "20261218-1938-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261218-1938-kahani",
+      "status": "queued",
+      "created": "2026-12-18T19:42:56+00:00",
+      "title": "राजा ने पत्थर के नीचे सोना क्यों छुपाया? 🪨",
+      "topic": "Old folk parable (the obstacle in the road), retold in an Indian village: a king secretly puts a heavy stone in the middle of the road and watches; a rich seth and two soldiers grumble and go around it; at evening a poor farmer puts down his basket and pushes it aside, and finds under it a bag of gold coins the king left for whoever clears the road. Short-form v2: opens on what only the viewer knows (gold under the stone), ~40 s, ends with a tell-a-friend line.",
+      "hook": "राजा ने सड़क के बीच भारी पत्थर रखा... और उसके नीचे छुपा दिया सोना!",
+      "cast": [
+        "raja",
+        "seth",
+        "kisan"
+      ],
+      "style": "kahani",
+      "seconds": 47.6,
+      "voice": "gemini",
+      "judge_score": 5.0,
+      "writer": "inbox",
+      "script_file": "20270105-1230-raste-ka-patthar.json",
+      "director": "script",
+      "calendar": null,
+      "label": "दादी की कहानियाँ",
+      "hashtags": [
+        "#moralstory",
+        "#hindimoralstory",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
