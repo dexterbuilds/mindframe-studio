@@ -407,7 +407,7 @@ def test_hug_pair_stands_close_and_labels_follow_language(cfg, scripts):
 # ---------------- kids page automation: schedule, captions, calendar, poster, analytics ----------------
 def test_weekend_and_holiday_times():
     kids = common.load_config("kids_stories")
-    assert schedule.times_for(kids, dt.date(2026, 12, 26)) == ["09:00", "19:00"]  # owner 2026-12-12: 2 a day, every day
+    assert schedule.times_for(kids, dt.date(2026, 12, 26)) == ["09:00", "14:00", "20:30"]  # owner 2026-12-18: 3 a day, every day
     cfg = {"schedule": {"timezone": "Asia/Kolkata", "times": ["12:30", "16:30", "19:30", "21:00"],
                         "times_weekend": ["10:00", "13:30", "16:30", "19:30"], "holidays": ["2026-12-25"]}}
     assert schedule.times_for(cfg, dt.date(2026, 12, 23)) == ["12:30", "16:30", "19:30", "21:00"]  # Wednesday
@@ -981,3 +981,37 @@ def test_reschedule_moves_scheduled_videos_into_the_new_times():
                                                        {"id": "e", "status": "scheduled", "slot": "2026-12-13 16:30"}]},
                       set(), now, "09:00", "2026-12-15")
     assert dict((v["id"], k) for v, k in moves)["e"] == "2026-12-16 19:00"  # test mornings and the vote's evening stay free
+
+
+def test_three_a_day_skip_slot_inbox_plan_and_facebook_cap(monkeypatch, tmp_path):
+    import json
+
+    from studio import platforms, publish
+    monkeypatch.setattr(common, "DATA", tmp_path)  # not the bot's live YouTube pause (data/yt_state.json)
+    inbox = tmp_path / "inbox"
+    inbox.mkdir()
+    (inbox / "20261220-0900-short.json").write_text(json.dumps({"calendar": "2026-12-20 09:00"}))
+    monkeypatch.setattr(common, "niche_dir", lambda cfg: tmp_path)
+    cfg = {"channel": {"niche": "x"},
+           "schedule": {"timezone": "Asia/Kolkata", "times": ["09:00", "14:00", "20:30"], "ahead_days": 2,
+                        "skip_slots": ["2026-12-19 20:30"]},
+           "platforms": {"youtube": {"max_uploads_per_day": 0}, "facebook": {"max_scheduled_per_day": 2}}}
+    assert schedule.times_for(cfg, dt.date(2026, 12, 19)) == ["09:00", "14:00"]  # changeover day only
+    assert schedule.times_for(cfg, dt.date(2026, 12, 20)) == ["09:00", "14:00", "20:30"]
+    z = schedule.tz(cfg)
+    now = dt.datetime(2026, 12, 19, 10, 0, tzinfo=z)
+    hist = {"videos": [{"id": c, "status": "queued", "tag": "t", "title": c} for c in "abcd"]}
+    got = [(schedule.slot_key(s), v["id"]) for s, v in schedule.ahead_slots(cfg, hist, now)]
+    # 20 Dec 09:00 waits for the inbox script's video; 19 Dec 20:30 is skipped
+    assert got == [("2026-12-19 14:00", "a"), ("2026-12-20 14:00", "b"), ("2026-12-20 20:30", "c"), ("2026-12-21 09:00", "d")]
+    calls = []
+    for n in ("youtube", "facebook"):
+        monkeypatch.setitem(platforms.READY, n, lambda: True)
+        monkeypatch.setitem(platforms.UPLOAD, n, lambda video, meta, cfg, publish_at=None, n=n: calls.append(n) or {"id": n, "url": n})
+    monkeypatch.setitem(platforms.READY, "instagram", lambda: False)
+    downloads = []
+    monkeypatch.setattr(publish, "download", lambda tag, d: downloads.append(tag) or (None, {"seconds": 50, "metadata": {}}))
+    monkeypatch.setattr(common, "save_history", lambda h: None)
+    publish.schedule_ahead(cfg, hist, dt.datetime.now(dt.UTC).astimezone(z).replace(year=2026, month=12, day=19, hour=10))
+    assert calls == ["facebook", "facebook"] and len(downloads) == 2  # Facebook's daily cap; YouTube's cap: no download
+    assert [v["status"] for v in hist["videos"]] == ["scheduled"] * 4

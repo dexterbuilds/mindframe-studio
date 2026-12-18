@@ -28,14 +28,17 @@ def times_for(cfg, day):
     """the slot times for one date: schedule.times, or schedule.times_weekend on Sat/Sun and on schedule.holidays
     (ISO dates), plus that date's schedule.extra_slots ("2026-12-10 20:00": a one-off slot, e.g. a series posted
     alongside the daily videos). An extra slot is kept for the video planned for it (tools/queue_videos.py
-    --calendar): no other video takes it and Make never fills it. schedule.start (ISO date) skips every day before it."""
+    --calendar): no other video takes it and Make never fills it. schedule.skip_slots ("2026-12-19 20:30") drops one
+    slot on one date (a changeover day). schedule.start (ISO date) skips every day before it."""
     sc = cfg["schedule"]
     if sc.get("start") and day < dt.date.fromisoformat(str(sc["start"])):
         return []
     off = day.weekday() >= 5 or day.isoformat() in {str(h) for h in sc.get("holidays") or []}
     base = (sc.get("times_weekend") or sc["times"]) if off else sc["times"]
     extra = [str(k)[11:16] for k in sc.get("extra_slots") or [] if str(k)[:10] == day.isoformat()]
-    return sorted({*base, *extra}) if extra else base
+    skip = {str(k)[11:16] for k in sc.get("skip_slots") or [] if str(k)[:10] == day.isoformat()}
+    out = sorted({*base, *extra}) if extra else base
+    return [t for t in out if t not in skip] if skip else out
 
 
 def slots_between(cfg, a, b):
@@ -83,8 +86,27 @@ def pick(queued, slot, keep=()):
     return None
 
 
+def inbox_planned(cfg, hist):
+    """slot keys that an unused inbox script is planned for ("calendar"): kept free for the video Make will build"""
+    out = set()
+    try:
+        scripts = inbox_scripts(cfg, hist)
+    except (KeyError, TypeError):  # a config with no channel (tests): no inbox
+        return out
+    for p in scripts:
+        try:
+            cal = str(common.read_json(p, {}).get("calendar") or "")
+        except (OSError, ValueError, AttributeError):
+            continue
+        if len(cal) == 16:
+            out.add(cal)
+    return out
+
+
 def ahead_slots(cfg, hist, now=None):
-    """free slots from now + LEAD to now + schedule.ahead_days (0 = off), each with the queued video it would get"""
+    """free slots from now + LEAD to now + schedule.ahead_days (0 = off), each with the queued video it would get.
+    A slot an unused inbox script is planned for waits for that video (with a long ahead_days the queue would
+    otherwise take it before Make has built it)."""
     days = float(cfg["schedule"].get("ahead_days", 0) or 0)
     if days <= 0:
         return []
@@ -92,10 +114,11 @@ def ahead_slots(cfg, hist, now=None):
     taken = {v.get("slot") for v in hist["videos"]}
     queued = [v for v in hist["videos"] if v.get("status") == "queued"]
     keep = reserved(cfg)
+    waits = inbox_planned(cfg, hist) - {v.get("calendar") for v in queued}
     out = []
     for s in slots_between(cfg, now + LEAD, now + dt.timedelta(days=days)):
         k = slot_key(s)
-        if k in taken:
+        if k in taken or k in waits:
             continue
         v = pick(queued, k, keep)
         if v:

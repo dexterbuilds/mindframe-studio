@@ -64,6 +64,7 @@ platforms:
   facebook:
     enabled: true
     reels_max_seconds: 90     # <= this: posted as a Facebook Reel; longer: a normal Page video
+    max_scheduled_per_day: 25 # reels scheduled ahead per 24 h (Meta allows ~30 API-published reels a day)
 
 # ------------------------------------------------------------
 #  FREE MODELS (FreeLLMAPI container started inside each job from the FREELLMAPI_KEYS secret)

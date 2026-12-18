@@ -59,6 +59,17 @@ def pending(v, cfg):
     return out
 
 
+def fb_scheduled_last_day(hist, now):
+    """Facebook reels scheduled ahead in the last 24 h (Meta allows about 30 API-published reels per 24 h)"""
+    n = 0
+    for v in hist["videos"]:
+        r = (v.get("posted") or {}).get("facebook") or {}
+        up = r.get("uploaded")
+        if r.get("id") and r.get("scheduled") and up and now - dt.timedelta(days=1) <= dt.datetime.fromisoformat(up) <= now:
+            n += 1
+    return n
+
+
 def download(tag, d):
     common.run(["gh", "release", "download", tag, "-p", "final.mp4", "-p", "meta.json", "-p", "thumb.jpg", "-D", d, "--clobber"])
     return pathlib.Path(d) / "final.mp4", json.loads((pathlib.Path(d) / "meta.json").read_text())
@@ -71,6 +82,11 @@ def post_video(cfg, hist, v, publish_at=None):
     if publish_at:
         posted = v.get("posted") or {}
         todo = [n for n in todo if n in platforms.SCHEDULES and not (posted.get(n) or {}).get("schedule_failed")]
+        cap = int((cfg["platforms"].get("facebook") or {}).get("max_scheduled_per_day", 25))
+        if "facebook" in todo and fb_scheduled_last_day(hist, now) >= cap:
+            todo.remove("facebook")  # Meta's 24 h limit: the rest are scheduled on a later run
+        if "youtube" in todo and yt_uploads_today(hist, now) >= int((cfg["platforms"].get("youtube") or {}).get("max_uploads_per_day", 6)):
+            todo.remove("youtube")  # cap reached: no download for nothing
         if not todo:
             return
     elif not todo:
