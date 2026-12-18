@@ -5281,7 +5281,7 @@
       "id": "20261218-1855-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-1855-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-18T18:59:36+00:00",
       "title": "सौ में से एक सौ दस नंबर! टीचर ने ऐसा क्यों किया? 💯",
       "topic": "True story (सच्चे हीरो) for his birthday, 1 January (born 1894, Calcutta): at the Hindu School the mathematics teacher Upendranath Bakshi gave Satyendra Nath Bose 110 out of 100 in a test because he had answered everything, optional questions included (biography by Santimay and Enakshi Chatterjee; some retellings say 'several methods', so that is not claimed, nor the exam or year, which sources differ on). In 1924 the Philosophical Magazine did not publish his paper; he wrote to Einstein, who translated it into German himself and had it published in Zeitschrift fuer Physik (Einstein Papers, Physics Today). Dirac named bosons after him. No invented quotes: the narrator tells everything. Impossible hook; no 'your turn' pause (Dec 30 and 31 have one). Short-form v2, 09:00 test slot.",
@@ -5306,7 +5306,8 @@
         "#snbose",
         "#truestory",
         "#kidsstories"
-      ]
+      ],
+      "slot": "2027-01-01 09:00"
     }
   ]
 }
