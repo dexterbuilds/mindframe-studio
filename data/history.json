@@ -5908,6 +5908,36 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261218-2253-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261218-2253-kahani",
+      "status": "queued",
+      "created": "2026-12-18T22:57:33+00:00",
+      "title": "मैडम ने सबकी कॉपियाँ जानबूझकर क्यों मिला दीं? 📚",
+      "topic": "Original school story (the well-known 'find your own balloon' classroom game, retold with notebooks): Madam mixes thirty named notebooks in one heap. Everyone hunts for their own for five minutes and nobody finds it; then each child gives whatever notebook they pick up to the name on it, and in one minute everyone has theirs. Sequel in the shape of the best reel (मैडम ने जानबूझकर ग़लती क्यों की, 550 views a day): a teacher does something odd on purpose, a pause, a reveal adults feel too; different story and lesson (helping others). Fair clue: the names on the covers.",
+      "hook": "पाँच मिनट में किसी को अपनी कॉपी नहीं मिली... फिर एक मिनट में सबको!",
+      "cast": [
+        "madam",
+        "golu",
+        "riya"
+      ],
+      "style": "kahani",
+      "seconds": 45.5,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20270111-0900-tees-copiyon-ka-dher.json",
+      "director": "script",
+      "calendar": "2027-01-11 09:00",
+      "label": "स्कूल की कहानी",
+      "hashtags": [
+        "#schoolstory",
+        "#teacher",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
