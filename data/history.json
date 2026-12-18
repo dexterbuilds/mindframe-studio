@@ -5973,6 +5973,36 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261218-2308-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261218-2308-kahani",
+      "status": "queued",
+      "created": "2026-12-18T23:13:59+00:00",
+      "title": "बीरबल बीच बाज़ार में रस्सी क्यों बट रहे थे? 🪢",
+      "topic": "Classic Akbar-Birbal tale (the list of those who look but do not see), told kindly: no mention of blindness. Akbar asks how many people look without seeing. Birbal twists a rope in the open market with a list beside him; everyone asks 'what are you doing?', and each name goes on the list, the emperor's too. Fair clue: the rope is in his hands from the first frame. Our own details: the rope (usually a cot or shoes) and the moral 'look first, then ask'. Cold-open hook, a 'did you catch it?' pause.",
+      "hook": "सबके सामने रस्सी बट रहे बीरबल... फिर भी सब पूछते, क्या कर रहे हो?",
+      "cast": [
+        "akbar",
+        "birbal",
+        "darbari"
+      ],
+      "style": "kahani",
+      "seconds": 46.1,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20270112-0900-birbal-bazaar-mein-rassi.json",
+      "director": "script",
+      "calendar": "2027-01-12 09:00",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#paheli",
+        "#kidsstories"
+      ]
     }
   ]
 }
