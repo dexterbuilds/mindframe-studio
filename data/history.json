@@ -5595,6 +5595,36 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261218-2129-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261218-2129-kahani",
+      "status": "queued",
+      "created": "2026-12-18T21:34:19+00:00",
+      "title": "सबसे अच्छी और सबसे बुरी चीज़, एक ही कैसे? 👅",
+      "topic": "Classic Akbar-Birbal tale (the tongue): Akbar asks Birbal to bring the best thing in the world; Birbal comes empty-handed and shows his tongue, because sweet words turn enemies into friends; the next day Akbar asks for the worst thing and Birbal shows his tongue again, because bitter words turn friends into enemies.",
+      "hook": "दुनिया की सबसे अच्छी चीज़, और सबसे बुरी चीज़... एक ही है! बताओ, क्या?",
+      "cast": [
+        "akbar",
+        "birbal",
+        "darbari"
+      ],
+      "style": "kahani",
+      "seconds": 60.5,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20270106-1930-birbal-meethi-zubaan.json",
+      "director": "script",
+      "calendar": null,
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#funnystory",
+        "#kidsstories"
+      ]
     }
   ]
 }
