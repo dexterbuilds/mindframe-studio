@@ -462,7 +462,7 @@
       "id": "20261209-0626-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0626-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-09T06:42:53+00:00",
       "title": "गोल-मटोल लड़का, गोल्ड मेडल 🥇",
       "topic": "Neeraj Chopra: overweight boy from Khandra village (Panipat) started running to get fit, found the javelin at Panipat's stadium, won Olympic gold in Tokyo 2021 (87.58 m)",
@@ -503,6 +503,12 @@
           "at": "2026-12-18T13:30:00+00:00",
           "uploaded": "2026-12-11T14:06:51+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18112138910166172",
+          "url": "https://www.instagram.com/reel/DhGLHm4Baqy/",
+          "at": "2026-12-18T16:24:07+00:00"
         }
       }
     },
@@ -557,7 +563,7 @@
       "id": "20261209-0601-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0601-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-09T06:43:09+00:00",
       "title": "तारे गिनने वाली लड़की अंतरिक्ष कैसे पहुँची? 🚀",
       "topic": "Kalpana Chawla: the girl from Karnal who loved planes and stars became the first India-born woman in space (1997)",
@@ -580,14 +586,31 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-19 14:00",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "f-ix_dj_w_Y",
+          "url": "https://youtu.be/f-ix_dj_w_Y",
+          "at": "2026-12-19T08:30:00+00:00",
+          "uploaded": "2026-12-18T16:24:13+00:00",
+          "scheduled": true
+        },
+        "facebook": {
+          "tries": 1,
+          "id": "2154235941874127",
+          "url": "https://www.facebook.com/reel/2154235941874127",
+          "at": "2026-12-19T08:30:00+00:00",
+          "uploaded": "2026-12-18T16:24:22+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261209-0629-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0629-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-09T06:43:17+00:00",
       "title": "सबके पास अंडा, बीरबल ख़ाली हाथ क्यों? 🥚",
       "topic": "Akbar's egg prank at the pond: every courtier comes up with a hidden egg; Birbal crows that they are hens and he is the rooster",
@@ -610,14 +633,31 @@
         "#funnystory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-20 14:00",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "5FAZujrJj3w",
+          "url": "https://youtu.be/5FAZujrJj3w",
+          "at": "2026-12-20T08:30:00+00:00",
+          "uploaded": "2026-12-18T16:24:27+00:00",
+          "scheduled": true
+        },
+        "facebook": {
+          "tries": 1,
+          "id": "1221719153720085",
+          "url": "https://www.facebook.com/reel/1221719153720085",
+          "at": "2026-12-20T08:30:00+00:00",
+          "uploaded": "2026-12-18T16:24:36+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261209-0623-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0623-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-09T06:43:25+00:00",
       "title": "सोने की कुल्हाड़ी मिली, फिर भी मना क्यों किया? 🪓",
       "topic": "Folk tale: a poor woodcutter drops his axe in the river; the river goddess offers gold and silver axes; he refuses and gets all three",
@@ -639,14 +679,31 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-20 20:30",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "ndm0hPqApIc",
+          "url": "https://youtu.be/ndm0hPqApIc",
+          "at": "2026-12-20T15:00:00+00:00",
+          "uploaded": "2026-12-18T16:24:40+00:00",
+          "scheduled": true
+        },
+        "facebook": {
+          "tries": 1,
+          "id": "29524379110546950",
+          "url": "https://www.facebook.com/reel/29524379110546950",
+          "at": "2026-12-20T15:00:00+00:00",
+          "uploaded": "2026-12-18T16:24:49+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261209-0634-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0634-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-09T06:43:35+00:00",
       "title": "बीरबल ने पेड़ को गवाह क्यों बुलाया? 🌳",
       "topic": "A farmer's money taken by a cheating merchant; Birbal sends the farmer to call the tree as witness; the merchant gives himself away",
@@ -669,14 +726,31 @@
         "#funnystory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-21 14:00",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "RCB3K6z1a6A",
+          "url": "https://youtu.be/RCB3K6z1a6A",
+          "at": "2026-12-21T08:30:00+00:00",
+          "uploaded": "2026-12-18T16:25:08+00:00",
+          "scheduled": true
+        },
+        "facebook": {
+          "tries": 1,
+          "id": "1602208985047770",
+          "url": "https://www.facebook.com/reel/1602208985047770",
+          "at": "2026-12-21T08:30:00+00:00",
+          "uploaded": "2026-12-18T16:25:17+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261209-0612-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0612-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-09T06:43:43+00:00",
       "title": "रोज़ नदी तैरकर स्कूल जाने वाला लड़का कौन था? 🏫",
       "topic": "Lal Bahadur Shastri as a boy swam across the river to school with no money for the boat; later Prime Minister, 'Jai Jawan Jai Kisan'",
@@ -699,14 +773,31 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-21 20:30",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "ZW6MYS5XT6Q",
+          "url": "https://youtu.be/ZW6MYS5XT6Q",
+          "at": "2026-12-21T15:00:00+00:00",
+          "uploaded": "2026-12-18T16:25:21+00:00",
+          "scheduled": true
+        },
+        "facebook": {
+          "tries": 1,
+          "id": "2141625743225376",
+          "url": "https://www.facebook.com/reel/2141625743225376",
+          "at": "2026-12-21T15:00:00+00:00",
+          "uploaded": "2026-12-18T16:25:30+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261209-0631-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0631-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-09T06:43:56+00:00",
       "title": "सच और झूठ में बस चार उँगली का फ़र्क कैसे? 👁️",
       "topic": "Akbar asks the difference between truth and lies; Birbal puts four fingers between eye and ear: what you see vs what you only hear",
@@ -729,14 +820,23 @@
         "#funnystory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-22 14:00",
+      "posted": {
+        "facebook": {
+          "tries": 1,
+          "id": "2170642553819787",
+          "url": "https://www.facebook.com/reel/2170642553819787",
+          "at": "2026-12-22T08:30:00+00:00",
+          "uploaded": "2026-12-18T16:25:49+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261209-0637-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0637-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-09T06:44:05+00:00",
       "title": "ऊँट की गर्दन टेढ़ी क्यों? 🐪",
       "topic": "Akbar forgets his promise of land to Birbal; on a walk Birbal says the camel's neck is crooked because it forgot a promise; Akbar remembers",
@@ -758,14 +858,23 @@
         "#funnystory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-22 20:30",
+      "posted": {
+        "facebook": {
+          "tries": 1,
+          "id": "1159952986910721",
+          "url": "https://www.facebook.com/reel/1159952986910721",
+          "at": "2026-12-22T15:00:00+00:00",
+          "uploaded": "2026-12-18T16:26:01+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261209-0620-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0620-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-09T06:44:13+00:00",
       "title": "समुद्र नीला क्यों है? 🌊",
       "topic": "C.V. Raman on a 1921 ship voyage wondered why the sea is blue; discovered the Raman effect (28 Feb 1928, National Science Day); Nobel Prize 1930",
@@ -787,14 +896,23 @@
         "#nationalscienceday",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-23 14:00",
+      "posted": {
+        "facebook": {
+          "tries": 1,
+          "id": "1909607666731228",
+          "url": "https://www.facebook.com/reel/1909607666731228",
+          "at": "2026-12-23T08:30:00+00:00",
+          "uploaded": "2026-12-18T16:27:57+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261209-0609-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0609-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-09T06:44:20+00:00",
       "title": "शेख़चिल्ली का घी से भरा घड़ा क्यों टूटा? 🏺",
       "topic": "Sheikh Chilli carries a pot of ghee, daydreams of getting rich, shakes his head and breaks the pot",
@@ -816,14 +934,23 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-23 20:30",
+      "posted": {
+        "facebook": {
+          "tries": 1,
+          "id": "1816263152772908",
+          "url": "https://www.facebook.com/reel/1816263152772908",
+          "at": "2026-12-23T15:00:00+00:00",
+          "uploaded": "2026-12-18T16:28:07+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261209-0606-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0606-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-09T06:44:27+00:00",
       "title": "गिनती का जादूगर 🔢",
       "topic": "Srinivasa Ramanujan: slate and elbow, failed other subjects, clerk job, letter to Hardy, Cambridge, taxi number 1729",
@@ -846,8 +973,17 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-24 14:00",
+      "posted": {
+        "facebook": {
+          "tries": 1,
+          "id": "1584576723766408",
+          "url": "https://www.facebook.com/reel/1584576723766408",
+          "at": "2026-12-24T08:30:00+00:00",
+          "uploaded": "2026-12-18T16:28:18+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261209-1847-kahani",
@@ -1322,7 +1458,7 @@
       "id": "20261210-0652-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-0652-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T06:57:09+00:00",
       "title": "जादुई पेंसिल घर रह गई, फिर भी पूरे नंबर कैसे? ✏️",
       "topic": "Original school story: Golu believes his 'lucky pencil' gets him full marks; on the big maths test he forgets it at home, borrows an old stub, and still scores ten out of ten because the magic was his daily study",
@@ -1346,8 +1482,17 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-24 20:30",
+      "posted": {
+        "facebook": {
+          "tries": 1,
+          "id": "1497578502342987",
+          "url": "https://www.facebook.com/reel/1497578502342987",
+          "at": "2026-12-24T15:00:00+00:00",
+          "uploaded": "2026-12-18T16:28:33+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261210-0700-kahani",
@@ -1385,7 +1530,7 @@
       "id": "20261210-0752-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-0752-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T07:57:34+00:00",
       "title": "सपने वाला महल बनाओ! तेनाली ने क्या किया? 🏰",
       "topic": "Tenali Raman: King Krishnadevaraya dreams of a palace of colourful stones and offers one lakh gold coins to whoever builds it; Tenali brings an old man who says the king took his lakh coins in a dream; the king laughs and sees that a dream palace cannot be built",
@@ -1410,14 +1555,23 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-25 14:00",
+      "posted": {
+        "facebook": {
+          "tries": 1,
+          "id": "1206394528561854",
+          "url": "https://www.facebook.com/reel/1206394528561854",
+          "at": "2026-12-25T08:30:00+00:00",
+          "uploaded": "2026-12-18T16:28:44+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261210-0800-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-0800-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T08:05:30+00:00",
       "title": "सड़क की बत्ती में पढ़ने वाला लड़का 💡",
       "topic": "Ishwar Chandra Vidyasagar: born in Birsingha village, went to Calcutta at nine to study; the family could not afford a lamp so he studied under a street light; the Sanskrit College gave him the title Vidyasagar (ocean of knowledge); he later set up a girls' school",
@@ -1442,14 +1596,23 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-25 20:30",
+      "posted": {
+        "facebook": {
+          "tries": 1,
+          "id": "1616937448163790",
+          "url": "https://www.facebook.com/reel/1616937448163790",
+          "at": "2026-12-25T15:00:00+00:00",
+          "uploaded": "2026-12-18T16:28:55+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261210-0809-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-0809-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T08:14:25+00:00",
       "title": "रोज़ चढ़ते हो, पर कितनी सीढ़ियाँ? 🪜",
       "topic": "Akbar-Birbal: Akbar teases Birbal by asking how many bangles his wife wears; Birbal doesn't know; Birbal asks how many steps lead up to the palace that Akbar climbs every day; Akbar can't say: seeing is not the same as noticing",
@@ -1473,8 +1636,17 @@
         "#funnystory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-26 14:00",
+      "posted": {
+        "facebook": {
+          "tries": 1,
+          "id": "2596730124155278",
+          "url": "https://www.facebook.com/reel/2596730124155278",
+          "at": "2026-12-26T08:30:00+00:00",
+          "uploaded": "2026-12-18T16:29:06+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261210-0806-kahani",
@@ -1702,7 +1874,7 @@
       "id": "20261210-1226-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1226-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T12:31:29+00:00",
       "title": "अकबर ने माँगा हरा घोड़ा! बीरबल ने क्या किया? 🐎",
       "topic": "Akbar-Birbal classic: Akbar demands a green horse in seven days; Birbal returns saying the owner will hand it over only if Akbar comes himself on a day that is none of the seven days of the week; Akbar laughs: an impossible demand gets a clever answer, not an angry one",
@@ -1727,8 +1899,17 @@
         "#funnystory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-26 20:30",
+      "posted": {
+        "facebook": {
+          "tries": 1,
+          "id": "1483482309917327",
+          "url": "https://www.facebook.com/reel/1483482309917327",
+          "at": "2026-12-26T15:00:00+00:00",
+          "uploaded": "2026-12-18T16:29:16+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261210-0821-kahani",
@@ -1876,7 +2057,7 @@
       "id": "20261210-1235-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1235-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T12:40:45+00:00",
       "title": "रात में तीन लड्डू ग़ायब! चोर कौन निकला? 🕵️",
       "topic": "Original home story: ten laddoos become seven overnight; Mummy suspects Chintu, who turns detective and follows a trail of laddoo crumbs to Dadaji hiding behind his newspaper with crumbs on his moustache; Dadaji owns up laughing: the truth always leaves a trail",
@@ -1901,14 +2082,23 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-27 14:00",
+      "posted": {
+        "facebook": {
+          "tries": 1,
+          "id": "1523289449649877",
+          "url": "https://www.facebook.com/reel/1523289449649877",
+          "at": "2026-12-27T08:30:00+00:00",
+          "uploaded": "2026-12-18T16:29:27+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261210-1243-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1243-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T12:48:42+00:00",
       "title": "छह बार लौटे, सातवीं बार एवरेस्ट पर 🏔️",
       "topic": "True story: Tenzing Norgay, a Sherpa porter, went to Everest six times (first in 1935 as a porter) without reaching the top, came very close in 1952, and on 29 May 1953 with Edmund Hillary became one of the first two people on the summit; he raised flags on his ice axe including India's and buried sweets in the snow as an offering",
@@ -1932,14 +2122,23 @@
         "#truestory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-27 20:30",
+      "posted": {
+        "facebook": {
+          "tries": 1,
+          "id": "1187402527310467",
+          "url": "https://www.facebook.com/reel/1187402527310467",
+          "at": "2026-12-27T15:00:00+00:00",
+          "uploaded": "2026-12-18T16:29:37+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261210-1254-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1254-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T12:59:44+00:00",
       "title": "स्वर्ग ढूँढकर लाओ! तेनाली ने क्या दिखाया? 🌳",
       "topic": "Tenali Raman classic: King Krishnadevaraya asks Tenali to find heaven; Tenali asks for two months and gold coins; courtiers say he is wasting the money; Tenali brings the king to dry land he turned green with trees, gardens and fields: this is heaven on earth",
@@ -1964,14 +2163,23 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-28 14:00",
+      "posted": {
+        "facebook": {
+          "tries": 1,
+          "id": "1172439432283225",
+          "url": "https://www.facebook.com/reel/1172439432283225",
+          "at": "2026-12-28T08:30:00+00:00",
+          "uploaded": "2026-12-18T16:30:27+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261210-1302-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1302-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T13:10:43+00:00",
       "title": "सबसे अच्छा फूल कौन सा? 🌼",
       "topic": "Akbar-Birbal classic: Akbar asks which is the best flower; courtiers say rose, lotus, jasmine; Birbal says the cotton flower because cotton becomes the cloth that protects everyone from king to poor; being useful to all beats being pretty",
@@ -1996,14 +2204,19 @@
         "#moralstory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-28 20:30",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1313-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1313-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T13:20:00+00:00",
       "title": "किताब का नाम सुनते ही पंडित क्यों भाग गया? 📜",
       "topic": "Classic Tenali Raman tale: a proud scholar challenges Krishnadevaraya's court to debate; Tenali brings a silk-wrapped 'book' called Tilakashtha Mahisha Bandhana; the scholar, who has never heard of it, flees overnight; it was dry sesame stalks and a buffalo rope",
@@ -2028,14 +2241,19 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-29 14:00",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1322-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1322-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T13:30:34+00:00",
       "title": "जादुई मटका 🏺",
       "topic": "Folk tale (the magic pot): poor farmer Ramu digs up a pot that doubles whatever goes in, and shares the doubled seeds with the village; the greedy zamindar grabs it, leans in too far and falls in, and two identical zamindars come out quarrelling over the haveli; tired, they return the pot to Ramu: greed doubles trouble, not coins",
@@ -2059,14 +2277,19 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-29 20:30",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1334-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1334-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T13:40:40+00:00",
       "title": "रोज़ 56 किलोमीटर, एक सपने के लिए 🏸",
       "topic": "True story: P. V. Sindhu of Hyderabad took up badminton at eight, travelled about 56 km a day to reach Pullela Gopichand's coaching camp and was never late; she won silver at the 2016 Rio Olympics (first Indian woman with an Olympic silver), became world champion in 2019 and won bronze at Tokyo 2020",
@@ -2091,14 +2314,19 @@
         "#truestory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-30 14:00",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1344-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1344-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T13:50:28+00:00",
       "title": "चाँद हमारे साथ-साथ क्यों चलता है? 🌙",
       "topic": "Original home story with a science answer: on a night car ride Golu thinks the moon is following them; Didi explains the moon is about four lakh km away, so near things (trees, poles) rush past but the moon hardly seems to move",
@@ -2122,14 +2350,19 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-30 20:30",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1353-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1353-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T13:59:17+00:00",
       "title": "तेनाली राम और नकली बारिश 🍆",
       "topic": "Classic Tenali Raman tale of the royal brinjals: Tenali picks two for his wife, pours water on his sleeping son and says it rained, so the boy's account sounds like a dream; told with the honest ending: Tenali tells the king the truth and the king, amused, sends a basket of brinjals",
@@ -2153,14 +2386,19 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-31 14:00",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1402-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1402-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T14:08:20+00:00",
       "title": "एक सेकंड का सौवाँ हिस्सा! 🏃‍♀️",
       "topic": "True story: P. T. Usha of Payyoli, Kerala, coached by O. M. Nambiar and called the 'Payyoli Express', finished fourth in the 400 m hurdles at the 1984 Los Angeles Olympics, missing bronze by one hundredth of a second; two years later she won four golds and a silver at the 1986 Asian Games; she now trains girls at the Usha School of Athletics",
@@ -2184,14 +2422,19 @@
         "#truestory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-31 20:30",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1411-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1411-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T14:17:24+00:00",
       "title": "एक लकड़ी टूटी, गट्ठर नहीं! 🪵",
       "topic": "Folk tale (the bundle of sticks): an old farmer's two sons quarrel all day; he asks them to break a tied bundle of sticks, which neither can; untied, each stick snaps easily; the sons learn to stay together",
@@ -2216,14 +2459,19 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-01 14:00",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1420-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1420-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T14:25:08+00:00",
       "title": "जासूस चिंटू और ग़ायब चप्पल 🕵️",
       "topic": "Original home mystery (Jasoos Chintu series): Dadaji's slippers vanish every morning and are back by evening; clues: small muddy footprints on the stairs and Dadi's rooftop plants watered every morning; Chintu finds little Pinky wearing Dadaji's big slippers to water the plants because Dadaji's knees hurt",
@@ -2248,14 +2496,19 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-01 20:30",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1427-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1427-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T14:33:12+00:00",
       "title": "आधा इनाम पहरेदार का! 🪣",
       "topic": "Classic Akbar-Birbal origin tale, told gently: a greedy palace guard makes young Birbal promise half of any reward; Birbal asks Akbar for a hundred buckets of cold water (instead of the classic lashes) and asks that half go to the guard; Akbar understands, the guard gets fifty buckets and Birbal gold coins and a place at court",
@@ -2279,14 +2532,19 @@
         "#funnystory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-02 14:00",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1436-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1436-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T14:41:58+00:00",
       "title": "पेड़ की छाया बिकाऊ है! 🌳",
       "topic": "Indian folk tale (selling the shade of a tree): a greedy seth charges people to sit in his tree's shade; clever young Raju buys the shade for 500 rupees, then follows it into the seth's courtyard and house as it lengthens, until the seth gives up and makes the shade free for everyone",
@@ -2309,14 +2567,19 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-02 20:30",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1445-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1445-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T14:51:05+00:00",
       "title": "तीन गुड़िया, एक पहेली 🪆",
       "topic": "Classic Akbar-Birbal riddle: a merchant from a faraway land brings three identical dolls and asks which is best; Birbal passes a thin wire into each doll's ear: it comes out of the other ear (hears and forgets), out of the mouth (hears and tells everyone), or stays inside (listens and keeps secrets): the third is best",
@@ -2341,14 +2604,19 @@
         "#riddle",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-03 14:00",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1454-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1454-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T14:59:14+00:00",
       "title": "शेख़चिल्ली और कुएँ का चाँद 🌙",
       "topic": "Classic Sheikh Chilli tale: fetching water at night he sees the moon's reflection in a well, thinks the moon fell in, ties a hook to a rope, hooks a stone, pulls until he falls on his back, sees the moon in the sky and is proud he 'saved' it",
@@ -2370,14 +2638,19 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-03 20:30",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1502-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1502-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T15:07:57+00:00",
       "title": "ख़ाली गमले वाली बच्ची 🪴",
       "topic": "Folk tale (The Empty Pot), retold in an Indian kingdom: an old king with no heir gives every child a seed; whoever grows the most beautiful plant in six months will be the next ruler; honest Bindu's seed never sprouts and she brings an empty pot; the king had boiled every seed, so only she told the truth",
@@ -2401,14 +2674,19 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-04 14:00",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1510-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1510-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T15:16:18+00:00",
       "title": "अंतरिक्ष से भारत कैसा दिखा? 🚀",
       "topic": "True story: Squadron Leader Rakesh Sharma, an Indian Air Force pilot, became the first Indian in space on 3 April 1984 aboard Soyuz T-11 and spent about eight days on the Salyut 7 station; asked by Prime Minister Indira Gandhi how India looked from space, he answered 'Saare Jahan Se Achha'",
@@ -2431,14 +2709,19 @@
         "#truestory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-04 20:30",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1519-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1519-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T15:24:51+00:00",
       "title": "चोर की छड़ी बढ़ेगी! 🪄",
       "topic": "Classic Akbar-Birbal tale: Akbar's ring is stolen; Birbal gives each palace servant a stick of the same length and says the thief's stick will grow by a finger overnight; the guilty servant cuts his stick shorter, and next morning the one short stick gives him away",
@@ -2462,14 +2745,19 @@
         "#detective",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-05 14:00",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1528-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1528-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T15:33:57+00:00",
       "title": "सर्दी में मुँह से धुआँ क्यों निकलता है? 🌫️",
       "topic": "Original home story with a science answer: on a cold morning Golu pretends to be a steam engine because his breath looks like smoke; Dadaji explains our breath is warm and carries invisible water vapour, which the cold air turns into tiny water drops, a little cloud; it is not smoke",
@@ -2493,14 +2781,19 @@
         "#science",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-05 20:30",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1536-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1536-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T15:42:22+00:00",
       "title": "नानी की रेलगाड़ी 🚂",
       "topic": "Original home story: in the winter holidays at Nani's house, Golu is glued to the phone; Nani starts a game of railgadi, she is the engine and the children hold shoulders; at every 'station' she tells a memory from her own childhood; Golu forgets the phone",
@@ -2524,14 +2817,19 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-06 14:00",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1544-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1544-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T15:52:55+00:00",
       "title": "कुओं की शादी! 💍",
       "topic": "Classic Tenali Raman tale: Tenali leaves the court after an argument; to find him King Krishnadevaraya announces that the capital's wells are getting married and every village must send its wells; one village replies that its wells are ready but, by custom, the city wells must first come to welcome them; the king knows only Tenali could answer like that",
@@ -2556,15 +2854,20 @@
         "#funnystory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {},
+      "slot": "2027-01-06 20:30",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      },
       "restored": "2026-12-13: not a duplicate (1544 = wells wedding, 1853 = J. C. Bose plants); owner approved putting it back"
     },
     {
       "id": "20261210-1557-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1557-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T16:02:48+00:00",
       "title": "सिक्कों ने बताया सच! 🪙",
       "topic": "Classic Akbar-Birbal tale (told with an oil seller and a fruit seller): both claim the same bag of coins; Birbal puts the coins in a bowl of water overnight; a film of oil floats up, so the coins belong to the oil seller, who handles them with oily hands",
@@ -2588,14 +2891,19 @@
         "#detective",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-07 14:00",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1606-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1606-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T16:12:15+00:00",
       "title": "आम का पेड़, किसके लिए? 🥭",
       "topic": "Folk tale: a young king sees a very old man planting a mango sapling and asks why, since he will not live to eat its fruit; the old man says he eats mangoes from trees his grandfather planted, and plants this one for the children who come after; the pleased king gives him coins, and the old man laughs that his tree has already given fruit",
@@ -2619,14 +2927,19 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-07 20:30",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1615-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1615-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T16:20:16+00:00",
       "title": "राख की रस्सी! 🪢",
       "topic": "Folk tale retold gently: a young king says old people are of no use and sends the elders away to live in the hills; Mohan keeps his father hidden at home; a neighbouring king demands a rope made of ash; the old father's idea: soak a rope in salt water, dry it and burn it carefully on a plate so the ash keeps the rope's shape; the king brings the elders back",
@@ -2650,14 +2963,19 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-08 14:00",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1623-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1623-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T16:29:52+00:00",
       "title": "टूटा शीशा, सच्चा गोलू 🏏",
       "topic": "Original home story: Golu's cricket ball breaks strict Sharma Uncle's window; his friends run away but Golu rings the bell, says sorry and offers his piggy-bank money; Uncle, surprised, refuses the money, asks him to help put the new glass in, and joins the boys' next match as umpire",
@@ -2682,14 +3000,19 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-08 20:30",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1633-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1633-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T16:59:42+00:00",
       "title": "गोलू का सीक्रेट सांता 🎄",
       "topic": "Christmas special, original school story: the class plays Secret Santa; Golu draws the name of quiet new boy Rohan and has no money for a shop gift; he makes a paper star lamp because Rohan loves stars; at the party Rohan is happiest with the handmade gift; message: the best gift is made with love",
@@ -2714,14 +3037,19 @@
         "#merrychristmas",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-09 14:00",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1717-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1717-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T17:21:44+00:00",
       "title": "मूर्खों की सूची में बादशाह! 📜",
       "topic": "Classic Akbar-Birbal tale: Akbar asks Birbal for a list of the biggest fools; Birbal writes Akbar's own name first, because Akbar paid a stranger trader in advance to bring goods from a faraway land; if the trader comes back, Birbal will cut Akbar's name and write the trader's instead",
@@ -2745,14 +3073,19 @@
         "#funnystory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-09 20:30",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1727-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1727-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T17:33:31+00:00",
       "title": "चाँद की रोशनी वाला खिलाड़ी 🏑",
       "topic": "True story: Dhyan Singh joined the Indian Army at sixteen and practised hockey at night under the moon after duty, so friends called him 'Chand'; as Dhyan Chand he won Olympic gold with India in 1928, 1932 and 1936; his birthday, 29 August, is National Sports Day",
@@ -2775,14 +3108,19 @@
         "#truestory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-10 14:00",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1736-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1736-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T17:42:22+00:00",
       "title": "धरती घूमती है! 🌍",
       "topic": "True story: about 1,500 years ago (born 476 CE) Aryabhata wrote the Aryabhatiya at the age of twenty-three; he said the Earth spins on its own axis, which makes day and night, and that the stars only seem to move, like trees seem to move backwards to someone in a moving boat (his own example); India's first satellite, launched on 19 April 1975, was named Aryabhata",
@@ -2806,14 +3144,19 @@
         "#truestory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-10 20:30",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1745-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1745-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T17:50:34+00:00",
       "title": "दादी का पहला वीडियो कॉल 📱",
       "topic": "Original home story: Golu teaches village-dwelling Dadi to video call; at first only her ear, then the ceiling, then the fan show on screen; Golu stays patient and explains slowly; finally Dadi's face appears and she teaches Golu her laddoo recipe over the call; message: teach elders with the same patience they taught us",
@@ -2838,14 +3181,19 @@
         "#familystory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-11 14:00",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1753-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1753-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T18:01:15+00:00",
       "title": "रसगुल्ले की जड़ कहाँ है? 🍬",
       "topic": "Classic Tenali Raman tale: a guest from a faraway land asks King Krishnadevaraya's court for 'the root of rasgulla'; everyone is puzzled; Tenali brings a piece of sugarcane, since rasgulla gets its sweetness from sugar and sugar comes from sugarcane",
@@ -2869,14 +3217,19 @@
         "#funnystory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-11 20:30",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1804-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1804-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T18:09:53+00:00",
       "title": "पुराना कटोरा, सोने का! 🥣",
       "topic": "Jataka tale (Serivavanija): a poor grandmother owns an old blackened bowl that is really gold; a greedy merchant scratches it, sees gold, lies that it is worthless and plans to come back to take it cheap; an honest merchant tells her the truth and gives all his goods for it; the greedy one returns too late and regrets it",
@@ -2900,14 +3253,19 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-12 14:00",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1813-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1813-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T18:20:39+00:00",
       "title": "चार मूर्ख, कौन-कौन? 🤪",
       "topic": "Classic Akbar-Birbal tale (retold without animals): Akbar asks Birbal to bring four fools; the first sits in a cart carrying his load on his own head so the cart won't feel heavy; the second searches for a coin under a lamp although he lost it in a dark lane, because there is light here; the third is the emperor for asking, the fourth Birbal for looking",
@@ -2932,14 +3290,19 @@
         "#funnystory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-12 20:30",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1823-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1823-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T18:29:08+00:00",
       "title": "तारे टिमटिमाते क्यों हैं? ✨",
       "topic": "Original home story with a science answer: on the roof at night Golu asks why stars blink; Didi explains starlight travels very far and passes through layers of moving air that bend it a little this way and that, so it seems to flicker; planets shine steadier because they are much closer and look like tiny discs",
@@ -2963,8 +3326,13 @@
         "#science",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-13 14:00",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1833-kahani",
@@ -3001,7 +3369,7 @@
       "id": "20261210-1840-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1840-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T18:47:54+00:00",
       "title": "बिजली जैसी चाल! ♟️",
       "topic": "True story: Viswanathan Anand learned chess from his mother at about six; he played so fast he was called the 'Lightning Kid'; in 1988 he became India's first Grandmaster; he went on to be world chess champion five times (2000, 2007, 2008, 2010, 2012)",
@@ -3025,14 +3393,19 @@
         "#truestory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-13 20:30",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1853-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1853-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T18:59:35+00:00",
       "title": "पौधे भी जवाब देते हैं! 🌱",
       "topic": "True story: scientist Jagadish Chandra Bose showed that plants respond to heat, cold, touch and light; he built the crescograph, a machine that magnified a plant's very slow growth thousands of times so it could be seen and recorded",
@@ -3056,15 +3429,20 @@
         "#truestory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {},
+      "slot": "2027-01-14 09:00",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      },
       "restored": "2026-12-13: not a duplicate (1544 = wells wedding, 1853 = J. C. Bose plants); owner approved putting it back"
     },
     {
       "id": "20261210-1902-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1902-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T19:07:44+00:00",
       "title": "जासूस चिंटू और टूटा गमला 🪴",
       "topic": "Original home mystery (Jasoos Chintu series): Mummy's favourite money-plant pot is found cracked; everyone suspects a cricket ball; Chintu notices there is no ball, the cracks start from inside and roots are pushing out of the bottom hole; the plant had grown so big its roots cracked the pot; it gets a bigger pot",
@@ -3089,14 +3467,19 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-14 14:00",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1910-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1910-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T19:16:28+00:00",
       "title": "कुआँ बेचा, पानी नहीं! 🪣",
       "topic": "Classic Akbar-Birbal tale: a cunning man sells his well to a farmer, then stops him drawing water saying he sold the well, not the water; Birbal rules that if the water is his, he must take it out of the farmer's well at once or pay rent for keeping it there; the man gives up",
@@ -3120,14 +3503,19 @@
         "#justice",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-14 20:30",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1920-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1920-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T19:25:07+00:00",
       "title": "पत्थर का सूप! 🍲",
       "topic": "Folk tale (stone soup) in an Indian village: a hungry traveller finds nobody willing to share food; he boils a smooth stone in a pot of water; curious villagers come, and each adds a little (salt, vegetables, rice, spices) to make it 'tastier'; soon there is a big pot of soup everyone shares",
@@ -3151,14 +3539,19 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-15 09:00",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1928-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1928-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T19:35:31+00:00",
       "title": "गोलू बनाम रज़ाई! 🛌",
       "topic": "Original home story: on cold mornings Golu cannot leave his warm quilt and is late every day; Papa teaches him a trick: count backwards from five and jump out on zero before the mind can argue; Golu makes it a game and wins the 'war'; message: the first small step is the hardest",
@@ -3183,14 +3576,19 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-15 14:00",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-1938-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1938-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T19:43:46+00:00",
       "title": "आसमान में कितने तारे? ⭐",
       "topic": "Classic Akbar-Birbal riddle (retold with sand instead of the usual sheep): Akbar asks how many stars are in the sky; Birbal brings a sack of fine sand and says there are exactly as many stars as grains in the sack, and anyone who doubts it is welcome to count both",
@@ -3214,14 +3612,19 @@
         "#riddle",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-15 20:30",
+      "posted": {
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-2006-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-2006-kahani",
-      "status": "queued",
+      "status": "posting",
       "created": "2026-12-10T20:11:10+00:00",
       "title": "दरार वाला घड़ा 🏺",
       "topic": "Folk tale (the cracked pot): a water carrier has two pots, one cracked, which arrives half empty every day and feels ashamed; the carrier shows it the flowers blooming only along its side of the path, because he had sown seeds there knowing the crack would water them; message: our flaws can be useful too",
@@ -3244,8 +3647,20 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-18 20:30",
+      "posted": {
+        "youtube": {},
+        "instagram": {
+          "tries": 1,
+          "id": "18122370037796495",
+          "url": "https://www.instagram.com/reel/DhGMQWUSQSD/",
+          "at": "2026-12-18T16:34:04+00:00"
+        },
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        }
+      }
     },
     {
       "id": "20261210-2014-kahani",
@@ -4485,7 +4900,7 @@
       "id": "20261217-0459-kahani",
       "channel": "kids_stories",
       "tag": "video-20261217-0459-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-17T05:04:28+00:00",
       "title": "राजा भूखे रहे, तो रमैया को सज़ा क्यों? 🍽️",
       "topic": "Classic Tenali Raman tale (the 'unlucky' face), told gently: in Vijayanagara people said whoever saw Ramaiya's face first in the morning got no food all day; King Krishnadevaraya tested it, saw Ramaiya first, was so busy he could not eat, and ordered a harsh punishment; Tenali whispered to Ramaiya, who told the king: my face cost you a meal, your face cost me a punishment; the king saw his mistake and let him go. Short-form v2 test slot (09:00): cold-open hook, 'your turn' pause before the answer, ~35 s.",
@@ -4509,13 +4924,32 @@
         "#tenaliram",
         "#funnystory",
         "#kidsstories"
-      ]
+      ],
+      "slot": "2026-12-21 09:00",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "MefE-xOOwpo",
+          "url": "https://youtu.be/MefE-xOOwpo",
+          "at": "2026-12-21T03:30:00+00:00",
+          "uploaded": "2026-12-18T16:24:53+00:00",
+          "scheduled": true
+        },
+        "facebook": {
+          "tries": 1,
+          "id": "1161128586835008",
+          "url": "https://www.facebook.com/reel/1161128586835008",
+          "at": "2026-12-21T03:30:00+00:00",
+          "uploaded": "2026-12-18T16:25:03+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-0421-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-0421-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-18T04:25:38+00:00",
       "title": "स्कूल नहीं गई, फिर गणित की जादूगर कैसे बनी? 🧮",
       "topic": "True story for National Mathematics Day (22 Dec): Shakuntala Devi, born 1929 in Bangalore; her father, a circus performer, found she could remember numbers while teaching her a card trick when she was about three; she had no formal schooling; on 18 June 1980 at Imperial College London she multiplied two thirteen-digit numbers picked by a computer in 28 seconds, a feat in the Guinness Book of Records (1982); called the 'human computer'. Narrator only, no invented quotes. Short-form v2 test slot (09:00): one-person hook, 'your turn' pause before the answer, ~35 s.",
@@ -4539,7 +4973,18 @@
         "#mathsday",
         "#truestory",
         "#kidsstories"
-      ]
+      ],
+      "slot": "2026-12-22 09:00",
+      "posted": {
+        "facebook": {
+          "tries": 1,
+          "id": "1696769348468895",
+          "url": "https://www.facebook.com/reel/1696769348468895",
+          "at": "2026-12-22T03:30:00+00:00",
+          "uploaded": "2026-12-18T16:25:39+00:00",
+          "scheduled": true
+        }
+      }
     }
   ]
 }
