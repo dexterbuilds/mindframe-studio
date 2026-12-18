@@ -5441,7 +5441,7 @@
       "id": "20261218-1931-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-1931-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-18T19:36:28+00:00",
       "title": "सूरज ने कौन सी चीज़ कभी नहीं देखी? ☀️",
       "topic": "Classic Akbar-Birbal riddle (what can the sun and the moon never see? darkness). Only our telling has the storeroom: Birbal sends Akbar in with a lamp to look at the thing, and it is gone, so the child can see why the answer is true. Fair clue: the lamp itself. Short-form v2, 09:00 test slot: only-one hook, 'what was there before the lamp' pause, ends on a comfort line for children who fear the dark.",
@@ -5465,7 +5465,8 @@
         "#birbal",
         "#paheli",
         "#kidsstories"
-      ]
+      ],
+      "slot": "2027-01-05 09:00"
     }
   ]
 }
