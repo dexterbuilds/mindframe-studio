@@ -4510,6 +4510,36 @@
         "#funnystory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261218-0421-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261218-0421-kahani",
+      "status": "queued",
+      "created": "2026-12-18T04:25:38+00:00",
+      "title": "स्कूल नहीं गई, फिर गणित की जादूगर कैसे बनी? 🧮",
+      "topic": "True story for National Mathematics Day (22 Dec): Shakuntala Devi, born 1929 in Bangalore; her father, a circus performer, found she could remember numbers while teaching her a card trick when she was about three; she had no formal schooling; on 18 June 1980 at Imperial College London she multiplied two thirteen-digit numbers picked by a computer in 28 seconds, a feat in the Guinness Book of Records (1982); called the 'human computer'. Narrator only, no invented quotes. Short-form v2 test slot (09:00): one-person hook, 'your turn' pause before the answer, ~35 s.",
+      "hook": "एक लड़की, जो कभी स्कूल नहीं गई... कहलाई इंसानी कंप्यूटर!",
+      "cast": [
+        "shakuntala_kid",
+        "papa",
+        "shakuntala"
+      ],
+      "style": "kahani",
+      "seconds": 42.7,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20261222-0900-shakuntala-insani-computer.json",
+      "director": "script",
+      "calendar": "2026-12-22 09:00",
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#shakuntaladevi",
+        "#mathsday",
+        "#truestory",
+        "#kidsstories"
+      ]
     }
   ]
 }
