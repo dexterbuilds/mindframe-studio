@@ -5972,7 +5972,9 @@
         "#schoolstory",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261218-2308-kahani",
@@ -6003,7 +6005,36 @@
         "#paheli",
         "#kidsstories"
       ],
-      "slot": "2027-01-12 09:00"
+      "slot": "2027-01-12 09:00",
+      "posted": {}
+    },
+    {
+      "id": "20261218-2316-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261218-2316-kahani",
+      "status": "queued",
+      "created": "2026-12-18T23:23:01+00:00",
+      "title": "पाँच शब्द, और सात हज़ार लोग खड़े हो गए! 👏",
+      "topic": "True story for National Youth Day (12 January, Swami Vivekananda's birthday): at the Parliament of the World's Religions in Chicago on 11 September 1893, Vivekananda, then thirty and largely unknown, was nervous; he bowed in his mind to Saraswati and began 'Sisters and Brothers of America', and the crowd of about seven thousand gave him a two-minute standing ovation. (Wikipedia: Swami Vivekananda; Belur Math)",
+      "hook": "एक अनजान संन्यासी, सिर्फ़ पाँच शब्द... और सात हज़ार लोग खड़े हो गए!",
+      "cast": [
+        "vivekananda"
+      ],
+      "style": "kahani",
+      "seconds": 57.5,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20270112-1230-vivekananda-paanch-shabd.json",
+      "director": "script",
+      "calendar": null,
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#swamivivekananda",
+        "#nationalyouthday",
+        "#truestory",
+        "#kidsstories"
+      ]
     }
   ]
 }
