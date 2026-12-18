@@ -5594,7 +5594,9 @@
         "#gardening",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261218-2129-kahani",
@@ -5624,7 +5626,9 @@
         "#birbal",
         "#funnystory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261218-2137-kahani",
@@ -5654,7 +5658,38 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": "2027-01-07 09:00"
+      "slot": "2027-01-07 09:00",
+      "posted": {}
+    },
+    {
+      "id": "20261218-2145-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261218-2145-kahani",
+      "status": "queued",
+      "created": "2026-12-18T21:49:54+00:00",
+      "title": "तेनाली ने राजा के गुलदान क्यों तोड़े? 🏺",
+      "topic": "Classic Tenali Raman tale (the precious vases), told gently: King Krishnadevaraya treasures four beautiful vases; a servant breaks one while cleaning and the angry king orders a harsh punishment; Tenali breaks the other three and explains that now no other servant can ever be punished for them; the king forgives the servant.",
+      "hook": "तेनाली ने बचे हुए तीनों गुलदान भी ज़मीन पर गिरा दिए! छन्न!",
+      "cast": [
+        "raja",
+        "tenali",
+        "sevak"
+      ],
+      "style": "kahani",
+      "seconds": 58.4,
+      "voice": "gemini",
+      "judge_score": 5.0,
+      "writer": "inbox",
+      "script_file": "20270107-1930-tenali-chaar-guldaan.json",
+      "director": "script",
+      "calendar": null,
+      "label": "मज़ेदार कहानी",
+      "hashtags": [
+        "#tenaliraman",
+        "#tenaliram",
+        "#funnystory",
+        "#kidsstories"
+      ]
     }
   ]
 }
