@@ -5347,7 +5347,7 @@
       "id": "20261218-1909-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-1909-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-18T19:14:03+00:00",
       "title": "10 अमरूद, 5 संतरे: ठेले वाले की उम्र सबने ग़लत क्यों बताई? 🍊",
       "topic": "Original village-school story built on the well-known 'age of the captain' puzzle (a sum that has no answer; many children add the numbers anyway), moved from a ship to a fruit cart because the engine can draw a cart. Sir asks it on purpose under a tree in Pipariya; everyone says fifteen, only Chanda says 'I don't know, sir', which is the right answer. Follow-up to the madam-ki-galti breakout (a wise person does something wrong on purpose) with a new setting, a new kind of mistake and a new lesson. Short-form v2, 09:00 test slot: question hook, 'is your answer fifteen too?' pause.",
@@ -5372,7 +5372,8 @@
         "#schoolstory",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": "2027-01-03 09:00"
     }
   ]
 }
