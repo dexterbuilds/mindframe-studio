@@ -5535,7 +5535,7 @@
       "id": "20261218-2114-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-2114-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-18T21:19:15+00:00",
       "title": "कपिल देव ने ज़्यादा खाना माँगा, तो अफ़सर क्यों हँसे? 🏏",
       "topic": "True story for Kapil Dev's birthday, 6 January (born 1959, ICC Hall of Fame). At a camp in Bombay in the mid-1970s he was given two chapatis, said a fast bowler needs more food, and the official Keki Tarapore laughed that India had no fast bowlers. Kapil later said the remark gave him a goal in life (Scroll, The News Minute, Cricket Country, Outlook). 434 Test wickets, the world record from February 1994 to March 2000; captain of the 1983 World Cup winners (ESPNcricinfo, Wikipedia). Left out because sources differ: his age at the camp (15 to 17), dal or vegetable, and whether the food rule changed. The official is not named. Only the documented exchange is told, by the narrator. Short-form v2, 09:00 test slot: impossible hook, no 'your turn' pause (Jan 5 and 7 have one).",
@@ -5559,7 +5559,8 @@
         "#cricket",
         "#truestory",
         "#kidsstories"
-      ]
+      ],
+      "slot": "2027-01-06 09:00"
     }
   ]
 }
