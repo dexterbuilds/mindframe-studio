@@ -5816,7 +5816,9 @@
         "#birbal",
         "#funnystory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261218-2229-kahani",
@@ -5846,7 +5848,37 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": "2027-01-10 09:00"
+      "slot": "2027-01-10 09:00",
+      "posted": {}
+    },
+    {
+      "id": "20261218-2237-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261218-2237-kahani",
+      "status": "queued",
+      "created": "2026-12-18T22:42:09+00:00",
+      "title": "तीस पन्नों का होमवर्क, बस एक रात! 📚",
+      "topic": "Original school/home story for the end of the winter holidays: Monu's school gives thirty pages of holiday homework; his sister Pari does one page a day and plays, while Monu leaves it all for the last night; on the last night all thirty pages are empty; Pari does not do it for him but tells him to do what he can carefully and tell the teacher the truth; he does ten pages, owns up, gets two more days, and writes 'one page a day' on his wall.",
+      "hook": "दीदी ने तीस दिन लगाए... मोनू बोला, मैं तो एक रात में कर लूँगा!",
+      "cast": [
+        "monu",
+        "pari"
+      ],
+      "style": "kahani",
+      "seconds": 61.3,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20270110-1000-monu-tees-panne-ek-raat.json",
+      "director": "script",
+      "calendar": null,
+      "label": "स्कूल की कहानी",
+      "hashtags": [
+        "#homework",
+        "#schoolstory",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
