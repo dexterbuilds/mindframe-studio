@@ -5689,7 +5689,9 @@
         "#tenaliram",
         "#funnystory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261218-2153-kahani",
@@ -5720,7 +5722,37 @@
         "#paheli",
         "#kidsstories"
       ],
-      "slot": "2027-01-08 09:00"
+      "slot": "2027-01-08 09:00",
+      "posted": {}
+    },
+    {
+      "id": "20261218-2200-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261218-2200-kahani",
+      "status": "queued",
+      "created": "2026-12-18T22:10:59+00:00",
+      "title": "रॉकेट समुद्र में गिरा, फिर अंतरिक्ष पहुँचा! 🚀",
+      "topic": "True story: Dr A. P. J. Abdul Kalam was project director of SLV-3, India's first satellite launch vehicle. Its first flight on 10 August 1979 failed and fell into the Bay of Bengal; ISRO chairman Satish Dhawan faced the press himself and took the responsibility. On 18 July 1980 SLV-3 put the Rohini satellite into orbit, and this time Dhawan sent Kalam to face the press. (As Kalam himself told it; ISRO records.)",
+      "hook": "पहली बार कलाम का रॉकेट समुद्र में गिरा... अगली बार सीधे अंतरिक्ष में!",
+      "cast": [
+        "kalam",
+        "dhawan"
+      ],
+      "style": "kahani",
+      "seconds": 54.8,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20270108-1230-kalam-rocket-samundar-mein.json",
+      "director": "script",
+      "calendar": null,
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#apjabdulkalam",
+        "#isro",
+        "#truestory",
+        "#kidsstories"
+      ]
     }
   ]
 }
