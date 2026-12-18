@@ -5248,7 +5248,7 @@
       "id": "20261218-1847-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-1847-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-18T18:52:38+00:00",
       "title": "सब ढूँढते रहे, पोटली चुप बैठी मुन्नी को ही क्यों मिली? ⏰",
       "topic": "Original home story built on a well-known parable (the lost watch found by the child who sat still and listened), told without naming any real person: Dadaji's ticking watch, tied in a cloth bundle, is lost in the storeroom; two boys turn everything over noisily and give up; little Munni goes in alone, closes her eyes and hears the tick-tick. The fair clue (the watch ticks) is in line 2. The watch stays inside the potli because the engine has no watch to draw. Short-form v2, 09:00 test slot: flipped-saying hook (the one who sits still wins), 'how can you find it with eyes closed?' pause. No New Year tie-in: the 19:00 special has that.",
@@ -5273,7 +5273,8 @@
         "#moralstory",
         "#kidsstories",
         "#bedtimestory"
-      ]
+      ],
+      "slot": "2026-12-31 09:00"
     }
   ]
 }
