@@ -803,6 +803,29 @@ def test_instagram_cover_frame_sent_and_dropped_first_if_refused(monkeypatch, tm
     assert "thumb_offset" not in calls["containers"][1] and calls["containers"][1]["is_ai_generated"] == "true"  # label kept
 
 
+def test_facebook_long_video_sends_our_thumbnail_and_survives_a_refusal(monkeypatch, tmp_path):
+    from studio import platforms
+    monkeypatch.setenv("META_PAGE_TOKEN", "t")
+    monkeypatch.setenv("FB_PAGE_ID", "p")
+    video = tmp_path / "final.mp4"
+    video.write_bytes(b"0" * 10)
+    (tmp_path / "thumb.jpg").write_bytes(b"jpg")
+    meta = {"seconds": 600, "metadata": {"short": False, "facebook": {"title": "t", "description": "d"}}}
+    cfg = {"platforms": {"facebook": {}}}
+    sent, refuse = [], [False]
+
+    def post(url, data=None, files=None, timeout=None, **kw):
+        sent.append(sorted(files))
+        if refuse[0] and "thumb" in files:
+            return _Resp({"error": {"code": 100, "message": "Invalid parameter thumb"}}, 400)
+        return _Resp({"id": "v1"})
+    monkeypatch.setattr(platforms.requests, "post", post)
+    assert platforms.facebook(video, meta, cfg)["id"] == "v1" and sent == [["source", "thumb"]]
+    sent.clear()
+    refuse[0] = True
+    assert platforms.facebook(video, meta, cfg)["id"] == "v1" and sent == [["source", "thumb"], ["source"]]
+
+
 def test_instagram_without_public_url_reports_error(monkeypatch, tmp_path):
     platforms, video, meta, cfg, calls = _fake_meta(monkeypatch, tmp_path, [400, 400, 400])
     meta.pop("public_url")

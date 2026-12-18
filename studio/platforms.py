@@ -1,6 +1,7 @@
 """Uploaders: YouTube Data API v3, Instagram Graph API (Reels, resumable upload) and Facebook Page videos / Reels.
 Each returns a dict {id, url}. Each raises PlatformError with a human message (token expired, quota ...)."""
 
+import contextlib
 import datetime
 import json
 import os
@@ -228,15 +229,22 @@ def facebook(video, meta, cfg, publish_at=None):
             data.update(video_state="SCHEDULED", scheduled_publish_time=str(int(publish_at.timestamp())))
         _check(requests.post(f"{GRAPH}/{page}/video_reels", data=data, timeout=120), "Facebook reel publish")
         return {"id": vid, "url": f"https://www.facebook.com/reel/{vid}"}
-    with open(video, "rb") as f:
-        r = requests.post(
-            f"https://graph-video.facebook.com/{GRAPH_VER}/{page}/videos",
-            data={"title": m["title"], "description": m["description"], "access_token": token,
-                  **({"published": "false", "scheduled_publish_time": str(int(publish_at.timestamp()))} if publish_at else {})},
-            files={"source": (video.name, f, "video/mp4")},
-            timeout=1800,
-        )
-    res = _check(r, "Facebook video upload")
+    data = {"title": m["title"], "description": m["description"], "access_token": token,
+            **({"published": "false", "scheduled_publish_time": str(int(publish_at.timestamp()))} if publish_at else {})}
+    thumb = video.with_name("thumb.jpg")  # a compilation's drawn 16:9 thumbnail (tools/make_thumbs.py)
+    for with_thumb in ([True, False] if thumb.exists() else [False]):
+        with open(video, "rb") as f, (open(thumb, "rb") if with_thumb else contextlib.nullcontext()) as t:
+            files = {"source": (video.name, f, "video/mp4"), **({"thumb": ("thumb.jpg", t, "image/jpeg")} if t else {})}
+            r = requests.post(f"https://graph-video.facebook.com/{GRAPH_VER}/{page}/videos", data=data, files=files, timeout=1800)
+        try:
+            res = _check(r, "Facebook video upload")
+            break
+        except QuotaError:
+            raise
+        except PlatformError as e:
+            if not with_thumb:
+                raise
+            log(f"Facebook refused the thumbnail, uploading without it: {e}", "WARN")
     return {"id": res["id"], "url": f"https://www.facebook.com/{page}/videos/{res['id']}"}
 
 
