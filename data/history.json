@@ -5817,6 +5817,35 @@
         "#funnystory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261218-2229-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261218-2229-kahani",
+      "status": "queued",
+      "created": "2026-12-18T22:33:44+00:00",
+      "title": "\"कल लड्डू मुफ़्त!\" फिर वो कल कभी आया क्यों नहीं? 🍬",
+      "topic": "Original story for World Hindi Day (10 January), built on the old shop-sign joke ('free tomorrow'): the halwai's board always says 'laddoos free kal', so nobody ever gets one, until seven-year-old Tinni notices that in Hindi 'kal' is also yesterday, and yesterday she was there. Fair clue: the word itself, on screen from frame 1. Short-form v2, 09:00 test slot: cold-open paradox, a 'did you spot the secret in the word?' pause, ends with a riddle families can play at dinner.",
+      "hook": "बोर्ड पर लिखा था, कल लड्डू मुफ़्त! पर वो कल कभी आया ही नहीं।",
+      "cast": [
+        "halwai",
+        "tinni"
+      ],
+      "style": "kahani",
+      "seconds": 44.7,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20270110-0900-kal-laddoo-muft.json",
+      "director": "script",
+      "calendar": "2027-01-10 09:00",
+      "label": "गाँव की कहानी",
+      "hashtags": [
+        "#hindidiwas",
+        "#paheli",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
