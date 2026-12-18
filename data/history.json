@@ -5021,7 +5021,7 @@
       "id": "20261218-1757-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-1757-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-18T18:02:06+00:00",
       "title": "रोते को हँसाए, हँसते को चुप करे: बीरबल ने क्या लिखा? 📜",
       "topic": "Classic Akbar-Birbal tale (\"this too shall pass\"): Akbar asks his court for one sentence that makes a happy man calm and a sad man smile; the courtiers give up; Birbal writes something on a paper, folds it and says to open it only when very happy or very sad; at a celebration Akbar opens it and reads 'ये वक़्त भी गुज़र जाएगा', stops laughing and thinks; on a sad evening he reads it again and smiles. Short-form v2 test slot (09:00): impossible hook (the court's doubt, then Birbal's calm answer), the hook's puzzle paid off in the last line, ~35 s. Akbar-Birbal is the page's best story type (84 views a day, learnings.md 2026-12-13); a puzzle the child judges, as in the moonchh reel that was rewatched.",
@@ -5045,7 +5045,8 @@
         "#birbal",
         "#moralstory",
         "#kidsstories"
-      ]
+      ],
+      "slot": "2026-12-24 09:00"
     }
   ]
 }
