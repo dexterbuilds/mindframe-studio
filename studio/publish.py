@@ -59,6 +59,9 @@ def pending(v, cfg):
     return out
 
 
+_FB_LIMITED = []  # set once Facebook says "rate limit" in this run: no more Facebook calls until the next run
+
+
 def fb_scheduled_last_day(hist, now):
     """Facebook reels scheduled ahead in the last 24 h (Meta allows about 30 API-published reels per 24 h)"""
     n = 0
@@ -83,7 +86,7 @@ def post_video(cfg, hist, v, publish_at=None):
         posted = v.get("posted") or {}
         todo = [n for n in todo if n in platforms.SCHEDULES and not (posted.get(n) or {}).get("schedule_failed")]
         cap = int((cfg["platforms"].get("facebook") or {}).get("max_scheduled_per_day", 25))
-        if "facebook" in todo and fb_scheduled_last_day(hist, now) >= cap:
+        if "facebook" in todo and (_FB_LIMITED or fb_scheduled_last_day(hist, now) >= cap):
             todo.remove("facebook")  # Meta's 24 h limit: the rest are scheduled on a later run
         if "youtube" in todo and yt_uploads_today(hist, now) >= int((cfg["platforms"].get("youtube") or {}).get("max_uploads_per_day", 6)):
             todo.remove("youtube")  # cap reached: no download for nothing
@@ -127,6 +130,8 @@ def post_video(cfg, hist, v, publish_at=None):
                 r["tries"] -= 1  # a limit is not the video's fault
                 r["error"] = str(e)
                 log(str(e), "WARN")
+                if name == "facebook":
+                    _FB_LIMITED.append(now)
                 if name == "youtube":
                     common.write_json(common.DATA / "yt_state.json", {"pause_until": (quota_day_start(now) + dt.timedelta(days=1, minutes=5)).astimezone(dt.UTC).isoformat(timespec="seconds"), "reason": str(e)})
             except Exception as e:  # one platform failing never blocks the others

@@ -996,6 +996,7 @@ def test_three_a_day_skip_slot_inbox_plan_and_facebook_cap(monkeypatch, tmp_path
            "schedule": {"timezone": "Asia/Kolkata", "times": ["09:00", "14:00", "20:30"], "ahead_days": 2,
                         "skip_slots": ["2026-12-19 20:30"]},
            "platforms": {"youtube": {"max_uploads_per_day": 0}, "facebook": {"max_scheduled_per_day": 2}}}
+    publish._FB_LIMITED.clear()
     assert schedule.times_for(cfg, dt.date(2026, 12, 19)) == ["09:00", "14:00"]  # changeover day only
     assert schedule.times_for(cfg, dt.date(2026, 12, 20)) == ["09:00", "14:00", "20:30"]
     z = schedule.tz(cfg)
