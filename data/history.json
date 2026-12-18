@@ -5499,7 +5499,9 @@
         "#hindimoralstory",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261218-1945-kahani",
@@ -5529,7 +5531,9 @@
         "#birbal",
         "#funnystory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261218-2114-kahani",
@@ -5560,7 +5564,37 @@
         "#truestory",
         "#kidsstories"
       ],
-      "slot": "2027-01-06 09:00"
+      "slot": "2027-01-06 09:00",
+      "posted": {}
+    },
+    {
+      "id": "20261218-2121-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261218-2121-kahani",
+      "status": "queued",
+      "created": "2026-12-18T21:27:07+00:00",
+      "title": "रोज़ खोदा, तो बीज क्यों नहीं उगा? 🌱",
+      "topic": "Original village story about patience: in the winter holidays at Dadi's house Golu plants a seed and digs it up every morning to check if it has grown; Dadi explains that a seed works quietly underground and needs time; Golu waters it and waits, and on the sixth morning a tiny green leaf comes up.",
+      "hook": "...और गोलू ने फिर से मिट्टी खोदकर बीज बाहर निकाल लिया!",
+      "cast": [
+        "golu",
+        "dadi"
+      ],
+      "style": "kahani",
+      "seconds": 60.5,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20270106-1230-dadi-ka-bagicha.json",
+      "director": "script",
+      "calendar": null,
+      "label": "गाँव की कहानी",
+      "hashtags": [
+        "#patience",
+        "#gardening",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
