@@ -782,6 +782,26 @@ def test_instagram_ai_label_refused_still_posts(monkeypatch, tmp_path):
     assert res["id"] == "m1" and len(calls["containers"]) == 2 and "is_ai_generated" not in calls["containers"][1]
 
 
+def test_instagram_cover_frame_sent_and_dropped_first_if_refused(monkeypatch, tmp_path):
+    platforms, video, meta, cfg, calls = _fake_meta(monkeypatch, tmp_path, [200])
+    cfg["platforms"]["instagram"].update(ai_label=True, cover_ms=1000)
+    platforms.instagram(video, meta, cfg)
+    assert calls["containers"][0]["thumb_offset"] == "1000" and calls["containers"][0]["is_ai_generated"] == "true"
+    platforms, video, meta, cfg, calls = _fake_meta(monkeypatch, tmp_path, [200])
+    cfg["platforms"]["instagram"].update(ai_label=True, cover_ms=1000)
+    real_post = platforms.requests.post
+
+    def post(url, data=None, **kw):
+        if url.endswith("/media") and data and "thumb_offset" in data:
+            calls["containers"].append(dict(data))
+            return _Resp({"error": {"code": 100, "message": "Invalid parameter thumb_offset"}}, 400)
+        return real_post(url, data=data, **kw)
+    monkeypatch.setattr(platforms.requests, "post", post)
+    res = platforms.instagram(video, meta, cfg)
+    assert res["id"] == "m1" and len(calls["containers"]) == 2
+    assert "thumb_offset" not in calls["containers"][1] and calls["containers"][1]["is_ai_generated"] == "true"  # label kept
+
+
 def test_instagram_without_public_url_reports_error(monkeypatch, tmp_path):
     platforms, video, meta, cfg, calls = _fake_meta(monkeypatch, tmp_path, [400, 400, 400])
     meta.pop("public_url")
@@ -845,6 +865,22 @@ def test_compilation_picks_unused_shorts_and_a_sunday_slot():
     m = compilation.metadata(cfg, group, parts, [(0, "t2"), (56.2, "t7"), (3725, "t8")], 3780)
     assert m["short"] is False and "0:00 t2\n0:56 t7\n1:02:05 t8" in m["youtube"]["description"]
     assert m["youtube"]["title"].startswith("3 नई कहानियाँ | Hindi Kahaniyan")
+
+
+def test_compilation_thumbnail_rotates_and_skips_missing_files():
+    from studio import compilation
+    cfg = {"channel": {"niche": "kids_stories"}}
+    group = {"thumbs": ["thumbs/akbar-birbal-1.jpg", "thumbs/akbar-birbal-2.jpg", "thumbs/not-drawn-yet.jpg"]}
+    hist = {"videos": []}
+    assert compilation.pick_thumb(cfg, group, hist) == "thumbs/akbar-birbal-1.jpg"
+    hist["videos"].append({"id": "c1", "kind": "compilation", "thumb": "thumbs/akbar-birbal-1.jpg"})
+    assert compilation.pick_thumb(cfg, group, hist) == "thumbs/akbar-birbal-2.jpg"  # never two weeks in a row
+    hist["videos"].append({"id": "c2", "kind": "compilation", "thumb": "thumbs/akbar-birbal-2.jpg"})
+    assert compilation.pick_thumb(cfg, group, hist) == "thumbs/akbar-birbal-1.jpg"  # used longest ago
+    assert compilation.pick_thumb(cfg, {}, hist) is None and compilation.pick_thumb(cfg, {"thumbs": ["thumbs/x.jpg"]}, hist) is None
+    for name in common.load_config("kids_stories")["compilation"]["series"]:  # every listed picture is in the repo
+        for t in common.load_config("kids_stories")["compilation"]["series"][name].get("thumbs", []):
+            assert (common.CHANNELS / "kids_stories" / t).exists(), t
 
 
 def test_check_script_catches_unknown_names():

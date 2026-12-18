@@ -55,6 +55,18 @@ def choose(cfg, hist):
     return None, []
 
 
+def pick_thumb(cfg, group, hist):
+    """the group's drawn 16:9 thumbnail (channel.yaml `thumbs`, made by tools/make_thumbs.py), the one used longest
+    ago first, so two weeks in a row never share a picture. None: no list, or none of its files exist (the build's
+    first-frame thumb is used, as before)."""
+    folder = common.CHANNELS / cfg["channel"].get("niche", "")
+    opts = [t for t in group.get("thumbs") or [] if (folder / t).exists()]
+    if not opts:
+        return None
+    last = {v.get("thumb"): i for i, v in enumerate(hist["videos"]) if v.get("kind") == "compilation"}
+    return min(opts, key=lambda t: last.get(t, -1))
+
+
 def next_slot(cfg, now):
     """the next compilation day/time at least a few hours away -> (key, aware datetime)"""
     s, z = settings(cfg), schedule.tz(cfg)
@@ -138,6 +150,9 @@ def main(argv):
         work = d / "out"
         work.mkdir(exist_ok=True)
         final, thumb, chapters, secs = build_video(files, work)
+        drawn = pick_thumb(cfg, settings(cfg)["mix"], hist)
+        if drawn:
+            thumb.write_bytes((common.CHANNELS / cfg["channel"]["niche"] / drawn).read_bytes())
         meta = metadata(cfg, settings(cfg)["mix"], files, chapters, secs)
         (work / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
         log(f"local build: {final} ({secs / 60:.1f} min)")
@@ -163,6 +178,9 @@ def main(argv):
             common.run(["gh", "release", "download", v["tag"], "-p", "final.mp4", "-D", sub, "--clobber"])
             files.append((v["title"], sub / "final.mp4"))
         final, thumb, chapters, secs = build_video(files, work)
+        drawn = pick_thumb(cfg, group, hist)
+        if drawn:  # the scene + big title beats a frame of the first Short (research/2026-12-18.md)
+            thumb.write_bytes((common.CHANNELS / cfg["channel"]["niche"] / drawn).read_bytes())
         meta = {"id": vid, "style": "compilation", "seconds": secs, "title": group.get("title", "").format(n=len(parts)),
                 "metadata": metadata(cfg, group, parts, chapters, secs)}
         (work / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
@@ -171,7 +189,7 @@ def main(argv):
                     "--notes", f"Compilation, {secs / 60:.1f} min: " + ", ".join(v["id"] for v in parts), "--latest=false"])
     v = {"id": vid, "kind": "compilation", "channel": cfg["channel"].get("niche", ""), "tag": tag, "status": "scheduled",
          "slot": key, "created": now.isoformat(timespec="seconds"), "title": meta["title"], "label": "संकलन",
-         "seconds": round(secs, 1), "parts": [p["id"] for p in parts]}
+         "seconds": round(secs, 1), "parts": [p["id"] for p in parts], "thumb": drawn}
     hist["videos"].append(v)
     common.save_history(hist)
     publish.post_video(cfg, hist, v, publish_at=at)  # YouTube + Facebook scheduled; Instagram is skipped by length later

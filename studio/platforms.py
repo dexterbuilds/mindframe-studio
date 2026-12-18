@@ -109,17 +109,27 @@ IG_UPLOAD_TRIES = 3  # rupload sometimes answers 400 ProcessingFailedError and t
 IG_RETRY_WAIT = 20
 
 
-def _ig_container(ig, token, caption, share, ai=False, **extra):
-    """ai: Meta's "AI info" self-disclosure (is_ai_generated, Instagram API changelog 2026-06-22). If Meta refuses the
-    container with the label, it is made again without it so the post still goes out, and the run log says so."""
+def _ig_container(ig, token, caption, share, ai=False, cover_ms=0, **extra):
+    """ai: Meta's "AI info" self-disclosure (is_ai_generated, Instagram API changelog 2026-06-22).
+    cover_ms: the frame Instagram shows as the cover on the profile grid (thumb_offset; Meta's default is frame 0,
+    which comes before our hook question card fades in: research/2026-12-18.md).
+    If Meta refuses an extra, the container is made again without it (the cover goes first, the AI label last) so the
+    post still goes out, and the run log says so."""
     data = {"media_type": "REELS", "caption": caption, "share_to_feed": share, "access_token": token, **extra}
-    if ai:
+    label = {"is_ai_generated": "true"} if ai else {}
+    cover = {"thumb_offset": str(int(cover_ms))} if cover_ms else {}
+    tries = []  # (what the log calls it, extra fields), fullest first
+    if cover and label:
+        tries = [("the cover frame and AI label", {**cover, **label}), ("the AI label", label)]
+    elif cover or label:
+        tries = [("the cover frame" if cover else "the AI label", cover or label)]
+    for what, opt in tries:
         try:
-            return _check(requests.post(f"{GRAPH}/{ig}/media", data={**data, "is_ai_generated": "true"}, timeout=60), "Instagram container")["id"]
+            return _check(requests.post(f"{GRAPH}/{ig}/media", data={**data, **opt}, timeout=60), "Instagram container")["id"]
         except QuotaError:
             raise
         except PlatformError as e:
-            log(f"Instagram refused the AI label, posting without it: {e}", "WARN")
+            log(f"Instagram refused the container with {what}, trying without: {e}", "WARN")
     return _check(requests.post(f"{GRAPH}/{ig}/media", data=data, timeout=60), "Instagram container")["id"]
 
 
@@ -168,7 +178,8 @@ def instagram(video, meta, cfg):
     caption = meta["metadata"]["instagram"]["caption"]
     share = "true" if cfg["platforms"]["instagram"].get("share_to_feed", True) else "false"
     ai = bool(cfg["platforms"]["instagram"].get("ai_label", False))
-    cid = _ig_container(ig, token, caption, share, ai, upload_type="resumable")
+    cover_ms = int(cfg["platforms"]["instagram"].get("cover_ms", 0) or 0)
+    cid = _ig_container(ig, token, caption, share, ai, cover_ms, upload_type="resumable")
     if not _ig_rupload(video, cid, token):
         url = meta.get("public_url")
         if not url:
@@ -178,7 +189,7 @@ def instagram(video, meta, cfg):
         except requests.RequestException:
             pass
         log("Instagram: letting Instagram fetch the video from its public release URL")
-        cid = _ig_container(ig, token, caption, share, ai, video_url=url)
+        cid = _ig_container(ig, token, caption, share, ai, cover_ms, video_url=url)
     _ig_wait(cid, token)
     pub = _check(requests.post(f"{GRAPH}/{ig}/media_publish", data={"creation_id": cid, "access_token": token}, timeout=120), "Instagram publish")
     link, info = "", {}

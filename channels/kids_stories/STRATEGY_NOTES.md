@@ -38,18 +38,18 @@ content. Facts marked (verify) still need a primary source.
    lists the reels people stayed with longest
    ([Meta](https://developers.facebook.com/documentation/instagram-platform/reference/instagram-media/insights)).
    Judge on 2026-12-20: Instagram watch %, skip rate and day-2 growth against week 1.
-   **Next (owner's OK):** grid cover = frame 0, no title card; send `thumb_offset` ~1,500 ms or `cover_url` = thumb.jpg
-   ([Meta](https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media)). (research/2026-12-18.md)
+   **Built 2026-12-18 (owner OK):** grid cover = the 1.0 s frame with the hook card (`cover_ms: 1000`, `thumb_offset`,
+   [Meta](https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media)). Frame 0 had no card. (research/2026-12-18.md)
 5. **Long-form compilations on YouTube (first one posted 2026-12-13: "9 नई हिंदी कहानियाँ", 1 view).** One series per
    video, 10-15 min, a fresh narrated intro, title card and one-line link between stories, own chapter titles (YPP
    reused-content rule; [Shorts originality change ~1 Oct 2026](https://9to5google.com/2026/10/02/youtube-wont-recommend-unoriginal-shorts/)).
    Hindi Fairy Tales (12.3M subs) posts only 10-17 min videos. Judge on watch hours, not views. (research/2026-12-11.md, 2026-12-14.md)
    **Owner's OK needed (2026-12-15):** v2 Shorts are 30-40 s, so channel.yaml's 8-12 parts now make ~5-8 min, under
-   the 8-min mid-roll line. Build by length (`min_seconds: 540`, ~15-18 parts), and add a 2nd weekly compilation (~12:00,
-   Wed or Sat; the leaders publish long-form 10:00-17:00, never evenings) once 15+ parts are left over. (research/2026-12-15.md)
-   **Thumbnail (owner's OK, pipeline):** ours is a pillarboxed 9:16 frame with no title, so it reads as a Short. Leaders
-   use one full-width 16:9 scene, a big Devanagari title bar, one clear emotion. Draw a 16:9 series scene + "अकबर बीरबल
-   की 15 कहानियाँ"; first check in Studio whether comp-20261213 took our image. No A/B testing on made-for-kids
+   the 8-min mid-roll line. Build by length (`min_seconds: 540`, ~15-18 parts), and add a 2nd weekly compilation once
+   15+ parts are left over. (research/2026-12-15.md)
+   **Thumbnails built 2026-12-18 (owner OK):** 8 drawn 16:9 scenes with a big Devanagari title (2 per series + mix,
+   tools/make_thumbs.py, channels/kids_stories/thumbs/), taken in turn; was a pillarboxed 9:16 frame. A 2nd weekly
+   compilation, when added, goes out ~12:00 (owner OK). No A/B testing on made-for-kids
    ([YouTube](https://support.google.com/youtube/answer/16391400)). (research/2026-12-18.md)
 6. **Twist-tease titles on every Short (writer, live now).** In our genre the Shorts with 0.5M-1.4M views ask a
    question or state the surprise; a tiny channel's Khichdi Short asked one and reached 1.26M by Dec 18 (58K on Dec 11). See

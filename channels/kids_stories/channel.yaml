@@ -67,11 +67,18 @@ compilation:
   time: "11:30"                # IST, weekend family TV time
   min_parts: 8                 # 8 x ~55 s = 7-8 min; 10+ crosses 8 min, where mid-roll ads unlock
   max_parts: 12
+  # thumbs: 16:9 pictures drawn by tools/make_thumbs.py (thumbs/specs.json), taken in turn (owner OK 2026-12-18,
+  # research/2026-12-18.md). Each title must stay true for every compilation of that group (no count in it).
   series:
-    "अकबर-बीरबल": {title: "अकबर बीरबल की {n} मज़ेदार कहानियाँ 🍲", keyword: "Akbar Birbal Ki Kahani"}
-    "सच्ची कहानी": {title: "{n} सच्चे हीरो की प्रेरक कहानियाँ 🌟", keyword: "Sacchi Prerak Kahani"}
-    "मज़ेदार कहानी": {title: "{n} मज़ेदार हिंदी कहानियाँ 😄", keyword: "Mazedar Kahani"}
-  mix: {title: "{n} नई हिंदी कहानियाँ 📚", keyword: "Hindi Kahaniyan"}
+    "अकबर-बीरबल": {title: "अकबर बीरबल की {n} मज़ेदार कहानियाँ 🍲", keyword: "Akbar Birbal Ki Kahani",
+                   thumbs: [thumbs/akbar-birbal-1.jpg, thumbs/akbar-birbal-2.jpg]}
+    "सच्ची कहानी": {title: "{n} सच्चे हीरो की प्रेरक कहानियाँ 🌟", keyword: "Sacchi Prerak Kahani",
+                   thumbs: [thumbs/sacchi-1.jpg, thumbs/sacchi-2.jpg]}
+    "मज़ेदार कहानी": {title: "{n} मज़ेदार हिंदी कहानियाँ 😄", keyword: "Mazedar Kahani",
+                     thumbs: [thumbs/mazedar-1.jpg, thumbs/mazedar-2.jpg]}
+  mix: {title: "{n} नई हिंदी कहानियाँ 📚", keyword: "Hindi Kahaniyan", thumbs: [thumbs/mix-1.jpg, thumbs/mix-2.jpg]}
+  # A 2nd weekly compilation, when one is added, goes out around 12:00 (Wed or Sat), not in the evening: the big Hindi
+  # long-form channels publish 10:00-17:00 (owner OK 2026-12-18, research/2026-12-18.md).
 
 calendar: channels/content-calendar.md   # Make writes planned rows in order; Post sends each in its own slot
 formats: ["story"]
@@ -99,6 +106,8 @@ platforms:
     language: hi               # title + audio language on every upload (Hindi search)
   instagram:
     ai_label: true             # owner, 2026-12-12: label every reel "AI info" (realistic AI voice; Meta rule of 2 Dec 2026)
+    cover_ms: 1000             # grid cover = the frame at 1.0 s, when the hook question card is on screen (frame 0 has none);
+                               # owner OK 2026-12-18, research/2026-12-18.md
 
 voice:
   # Indian voices only. Owner, 2026-12-09: "Use varun for male voice narration" (the Varun sample they heard).

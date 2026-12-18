@@ -1,0 +1,325 @@
+{
+ "akbar-birbal-1": {
+  "title": "अकबर बीरबल की मज़ेदार कहानियाँ",
+  "place": "palace",
+  "fx": [
+   "sparkles"
+  ],
+  "mood": "happy",
+  "cast": [
+   {
+    "id": "birbal",
+    "name": "Birbal",
+    "gender": "male",
+    "x": 0.32,
+    "pose": "point",
+    "expression": "happy",
+    "facing": "right"
+   },
+   {
+    "id": "akbar",
+    "name": "Akbar",
+    "gender": "male",
+    "x": 0.68,
+    "pose": "stand",
+    "expression": "surprised",
+    "facing": "left"
+   }
+  ]
+ },
+ "akbar-birbal-2": {
+  "title": "अकबर बीरबल की कहानियाँ",
+  "place": "park",
+  "fx": [
+   "petals"
+  ],
+  "mood": "happy",
+  "cast": [
+   {
+    "id": "akbar",
+    "name": "Akbar",
+    "gender": "male",
+    "x": 0.32,
+    "pose": "stroke_beard",
+    "expression": "happy",
+    "facing": "right"
+   },
+   {
+    "id": "birbal",
+    "name": "Birbal",
+    "gender": "male",
+    "x": 0.68,
+    "pose": "talk",
+    "expression": "happy",
+    "facing": "left"
+   }
+  ]
+ },
+ "sacchi-1": {
+  "title": "सच्चे हीरो की प्रेरक कहानियाँ",
+  "place": "village",
+  "time": "dawn",
+  "fx": [
+   "light_rays"
+  ],
+  "mood": "hopeful",
+  "cast": [
+   {
+    "id": "meera",
+    "name": "Meera",
+    "gender": "female",
+    "x": 0.5,
+    "pose": "cheer",
+    "expression": "hopeful",
+    "facing": "front",
+    "look": {
+     "kid": true,
+     "hairStyle": "long",
+     "hair": "#1f1a24",
+     "skin": "#b07850",
+     "top": "#f77f00",
+     "outfit": "kurti",
+     "bottom": "#2a9d8f"
+    }
+   }
+  ]
+ },
+ "sacchi-2": {
+  "title": "सच्चे हीरो की प्रेरक कहानियाँ",
+  "place": "classroom",
+  "fx": [
+   "sparkles"
+  ],
+  "mood": "hopeful",
+  "cast": [
+   {
+    "id": "arjun",
+    "name": "Arjun",
+    "gender": "male",
+    "x": 0.5,
+    "pose": "cheer",
+    "expression": "happy",
+    "facing": "front",
+    "look": {
+     "kid": true,
+     "hairStyle": "short",
+     "hair": "#1f1a24",
+     "skin": "#8d5a3b",
+     "top": "#e9f1f7",
+     "outfit": "shirt",
+     "bottom": "#264653"
+    }
+   }
+  ]
+ },
+ "mazedar-1": {
+  "title": "मज़ेदार हिंदी कहानियाँ",
+  "place": "village",
+  "fx": [
+   "sparkles"
+  ],
+  "mood": "happy",
+  "cast": [
+   {
+    "id": "golu",
+    "name": "Golu",
+    "gender": "male",
+    "x": 0.36,
+    "pose": "cheer",
+    "expression": "happy",
+    "facing": "right",
+    "look": {
+     "kid": true,
+     "hairStyle": "spiky",
+     "hair": "#2b2b2b",
+     "skin": "#a8693f",
+     "top": "#e63946",
+     "outfit": "tee",
+     "bottom": "#1d3557"
+    }
+   },
+   {
+    "id": "pinky",
+    "name": "Pinky",
+    "gender": "female",
+    "x": 0.64,
+    "pose": "point",
+    "expression": "happy",
+    "facing": "left",
+    "look": {
+     "kid": true,
+     "hairStyle": "long",
+     "hair": "#1f1a24",
+     "skin": "#c68b62",
+     "top": "#ffd166",
+     "outfit": "kurti",
+     "bottom": "#118ab2",
+     "earrings": true
+    }
+   }
+  ]
+ },
+ "mazedar-2": {
+  "title": "मज़ेदार हिंदी कहानियाँ",
+  "place": "cricket_ground",
+  "fx": [
+   "sparkles"
+  ],
+  "mood": "happy",
+  "cast": [
+   {
+    "id": "pinky",
+    "name": "Pinky",
+    "gender": "female",
+    "x": 0.36,
+    "pose": "point",
+    "expression": "happy",
+    "facing": "right",
+    "look": {
+     "kid": true,
+     "hairStyle": "long",
+     "hair": "#1f1a24",
+     "skin": "#c68b62",
+     "top": "#ffd166",
+     "outfit": "kurti",
+     "bottom": "#118ab2",
+     "earrings": true
+    }
+   },
+   {
+    "id": "golu",
+    "name": "Golu",
+    "gender": "male",
+    "x": 0.64,
+    "pose": "cheer",
+    "expression": "surprised",
+    "facing": "left",
+    "look": {
+     "kid": true,
+     "hairStyle": "spiky",
+     "hair": "#2b2b2b",
+     "skin": "#a8693f",
+     "top": "#e63946",
+     "outfit": "tee",
+     "bottom": "#1d3557"
+    }
+   }
+  ]
+ },
+ "mix-1": {
+  "title": "नई हिंदी कहानियाँ",
+  "place": "living_room",
+  "time": "evening",
+  "fx": [
+   "sparkles"
+  ],
+  "mood": "calm",
+  "cast": [
+   {
+    "id": "dadi",
+    "name": "Dadi",
+    "gender": "female",
+    "x": 0.3,
+    "pose": "talk",
+    "expression": "happy",
+    "facing": "right",
+    "look": {
+     "hairStyle": "bun",
+     "hair": "#d9d9d9",
+     "skin": "#b07850",
+     "top": "#9b5de5",
+     "outfit": "kurti",
+     "bottom": "#f4f1ea",
+     "glasses": true,
+     "body": "round",
+     "bindi": true
+    }
+   },
+   {
+    "id": "golu",
+    "name": "Golu",
+    "gender": "male",
+    "x": 0.58,
+    "pose": "sit",
+    "expression": "surprised",
+    "facing": "left",
+    "look": {
+     "kid": true,
+     "hairStyle": "spiky",
+     "hair": "#2b2b2b",
+     "skin": "#a8693f",
+     "top": "#e63946",
+     "outfit": "tee",
+     "bottom": "#1d3557"
+    }
+   },
+   {
+    "id": "pinky",
+    "name": "Pinky",
+    "gender": "female",
+    "x": 0.76,
+    "pose": "sit",
+    "expression": "happy",
+    "facing": "left",
+    "look": {
+     "kid": true,
+     "hairStyle": "long",
+     "hair": "#1f1a24",
+     "skin": "#c68b62",
+     "top": "#ffd166",
+     "outfit": "kurti",
+     "bottom": "#118ab2",
+     "earrings": true
+    }
+   }
+  ]
+ },
+ "mix-2": {
+  "title": "नई हिंदी कहानियाँ",
+  "place": "village",
+  "fx": [
+   "petals"
+  ],
+  "mood": "happy",
+  "cast": [
+   {
+    "id": "dadi",
+    "name": "Dadi",
+    "gender": "female",
+    "x": 0.35,
+    "pose": "point",
+    "expression": "happy",
+    "facing": "right",
+    "look": {
+     "hairStyle": "bun",
+     "hair": "#d9d9d9",
+     "skin": "#b07850",
+     "top": "#9b5de5",
+     "outfit": "kurti",
+     "bottom": "#f4f1ea",
+     "glasses": true,
+     "body": "round",
+     "bindi": true
+    }
+   },
+   {
+    "id": "meera",
+    "name": "Meera",
+    "gender": "female",
+    "x": 0.65,
+    "pose": "wave",
+    "expression": "happy",
+    "facing": "left",
+    "look": {
+     "kid": true,
+     "hairStyle": "long",
+     "hair": "#1f1a24",
+     "skin": "#b07850",
+     "top": "#f77f00",
+     "outfit": "kurti",
+     "bottom": "#2a9d8f"
+    }
+   }
+  ]
+ }
+}
