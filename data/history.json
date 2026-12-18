@@ -6040,7 +6040,7 @@
       "id": "20261218-2325-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-2325-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-18T23:29:56+00:00",
       "title": "माँ सो रही थीं, तो बुमराह ने गेंद कहाँ फेंकी? 🏏",
       "topic": "True story of Jasprit Bumrah's childhood in Ahmedabad: on hot afternoons he had to stay in while his mother slept, and found that a ball bowled into the skirting, where wall meets floor, made no sound. Bumrah confirmed it ('It's the truth', Guardian, Ali Martin, 22 Jan 2024); Wisden (3 Jan 2020) calls his yorker a by-product of it. Player of the Tournament at the 2024 T20 World Cup, which India won (Wikipedia, ICC). Left out: his age (sources give none), his father's death, any quote. Only the narrator speaks. Question hook; the pause asks for the silent spot.",
@@ -6064,7 +6064,8 @@
         "#cricket",
         "#truestory",
         "#kidsstories"
-      ]
+      ],
+      "slot": "2027-01-13 09:00"
     }
   ]
 }
