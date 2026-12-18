@@ -5053,7 +5053,7 @@
       "id": "20261218-1804-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-1804-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-18T18:10:01+00:00",
       "title": "एक सिक्के में पूरा कमरा कैसे भरा? 🪔",
       "topic": "Folk tale retold in our own setting (the old test 'fill the room with one coin'; the classic has a father and sons buying hay vs a lamp): Dadi gives Raju and Gudiya one coin each to fill an empty room by evening; Raju runs to the market and brings a pile of old newspapers, which fill only one corner; Gudiya waits for dark and lights one small diya, and its light fills every corner; Raju smiles too. Contrast-pair story (STRATEGY_NOTES: two a week), kind ending. Short-form v2 test slot (09:00): question hook (a puzzle the child solves), a fair clue (the unlit diya on the shelf) in the first shots, a 'your turn' pause before the answer, the last line brings back the hook's coin and room, ~32 s.",
@@ -5077,7 +5077,8 @@
         "#moralstory",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": "2026-12-25 09:00"
     }
   ]
 }
