@@ -5182,7 +5182,7 @@
       "id": "20261218-1832-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-1832-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-18T18:38:06+00:00",
       "title": "मुसाफ़िर ने ऊँट दिया, फिर वापस क्यों ले गया? 🐪",
       "topic": "Old Indian folk puzzle (the seventeen camels): three brothers get seventeen camels from their father, to be shared as a half, a third and a ninth; seventeen will not split, they quarrel; an old traveller adds his own camel, making eighteen: nine, six and two, total seventeen, and he rides away on his own camel. Father alive, no inheritance or death. Short-form v2, 09:00 test slot: cold-open on the strange picture (gave his camel, took it back), number cards for every number, a 'your turn' pause, last line brings back the traveller leaving with his camel. The math checks: 18/2=9, 18/3=6, 18/9=2, 9+6+2=17.",
@@ -5207,7 +5207,8 @@
         "#17camels",
         "#moralstory",
         "#kidsstories"
-      ]
+      ],
+      "slot": "2026-12-29 09:00"
     }
   ]
 }
