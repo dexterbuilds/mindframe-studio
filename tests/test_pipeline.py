@@ -528,7 +528,8 @@ def test_schedule_ahead_then_instagram_at_the_slot(monkeypatch, tmp_path):
     publish.post_video(cfg, hist, a)
     assert calls == [("instagram", None)] and a["status"] == "published"
     hist["videos"].append({"id": "d", "status": "queued", "tag": "t", "title": "d"})
-    assert schedule.need_make({"channel": {"niche": "kids_stories"}, "schedule": {"make_ahead": 3}}, hist, has_llm=True) is False  # 1 scheduled + 2 queued
+    monkeypatch.setattr(common, "niche_dir", lambda cfg: tmp_path)  # no inbox: not the live channels/kids_stories/inbox
+    assert schedule.need_make({"channel": {"niche": "kids_stories"}, "schedule": {"make_ahead": 3}}, hist, later, has_llm=True) is False  # 1 scheduled + 2 queued
 
 
 def test_series_gets_a_one_off_slot_and_stays_out_of_compilations(monkeypatch, cfg):
