@@ -5111,7 +5111,37 @@
         "#moralstory",
         "#kidsstories"
       ],
-      "slot": "2026-12-26 09:00"
+      "slot": "2026-12-26 09:00",
+      "posted": {}
+    },
+    {
+      "id": "20261218-1818-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261218-1818-kahani",
+      "status": "queued",
+      "created": "2026-12-18T18:23:15+00:00",
+      "title": "एक पोस्टकार्ड ने कैसे खोला बंद दरवाज़ा? ✉️",
+      "topic": "True story (सच्चे हीरो): as a student, Sudha Murty saw a job advertisement on her institute's notice board saying women need not apply; she wrote a postcard to the head of the company protesting it; she was called for an interview and became the company's first woman engineer (widely documented: her essay 'Appro JRD', Wikipedia, The Better India, Business Today). Company and chairman left unnamed (NICHE: no brands). Today she also writes stories for children. No age, no year (sources differ on 1974/1976). One-person hook, girls-can angle, no 'your turn' pause (the Dec 26 script has one). Short-form v2, 09:00 test slot.",
+      "hook": "एक लड़की, एक पोस्टकार्ड... और कंपनी को मिली पहली महिला इंजीनियर!",
+      "cast": [
+        "sudha",
+        "sudha_today"
+      ],
+      "style": "kahani",
+      "seconds": 42.1,
+      "voice": "gemini",
+      "judge_score": 8.0,
+      "writer": "inbox",
+      "script_file": "20261227-0900-sudha-murty-postcard.json",
+      "director": "script",
+      "calendar": "2026-12-27 09:00",
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#sudhamurty",
+        "#sudhamurthy",
+        "#truestory",
+        "#kidsstories"
+      ]
     }
   ]
 }
