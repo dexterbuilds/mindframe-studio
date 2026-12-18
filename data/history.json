@@ -5046,7 +5046,38 @@
         "#moralstory",
         "#kidsstories"
       ],
-      "slot": "2026-12-24 09:00"
+      "slot": "2026-12-24 09:00",
+      "posted": {}
+    },
+    {
+      "id": "20261218-1804-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261218-1804-kahani",
+      "status": "queued",
+      "created": "2026-12-18T18:10:01+00:00",
+      "title": "एक सिक्के में पूरा कमरा कैसे भरा? 🪔",
+      "topic": "Folk tale retold in our own setting (the old test 'fill the room with one coin'; the classic has a father and sons buying hay vs a lamp): Dadi gives Raju and Gudiya one coin each to fill an empty room by evening; Raju runs to the market and brings a pile of old newspapers, which fill only one corner; Gudiya waits for dark and lights one small diya, and its light fills every corner; Raju smiles too. Contrast-pair story (STRATEGY_NOTES: two a week), kind ending. Short-form v2 test slot (09:00): question hook (a puzzle the child solves), a fair clue (the unlit diya on the shelf) in the first shots, a 'your turn' pause before the answer, the last line brings back the hook's coin and room, ~32 s.",
+      "hook": "एक सिक्के में पूरा कमरा भरना है... तुम क्या ख़रीदोगे?",
+      "cast": [
+        "dadi",
+        "raju",
+        "gudiya"
+      ],
+      "style": "kahani",
+      "seconds": 47.3,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20261225-0900-ek-sikke-mein-kamra.json",
+      "director": "script",
+      "calendar": "2026-12-25 09:00",
+      "label": "दादी की कहानियाँ",
+      "hashtags": [
+        "#dadikikahani",
+        "#moralstory",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
