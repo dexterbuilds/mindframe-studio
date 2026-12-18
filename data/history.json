@@ -5879,6 +5879,35 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261218-2244-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261218-2244-kahani",
+      "status": "queued",
+      "created": "2026-12-18T22:50:31+00:00",
+      "title": "शेख़चिल्ली मेले में दरवाज़ा क्यों ले गया? 🚪",
+      "topic": "Classic Sheikh Chilli tale (the door): his mother goes to the market and tells him to look after the door; his friends call him to the village fair, so he lifts the door off and carries it on his back to the fair so he can keep an eye on it; everyone laughs; his mother finds the house open and explains she meant 'guard the house'; Chilli proudly says the door is perfectly safe.",
+      "hook": "शेख़चिल्ली पीठ पर पूरा दरवाज़ा लादे, मेले में घूम रहा था!",
+      "cast": [
+        "chilli",
+        "ammi"
+      ],
+      "style": "kahani",
+      "seconds": 62.1,
+      "voice": "gemini",
+      "judge_score": 4.0,
+      "writer": "inbox",
+      "script_file": "20270110-1930-chilli-darwaza-mele-mein.json",
+      "director": "script",
+      "calendar": null,
+      "label": "मज़ेदार कहानी",
+      "hashtags": [
+        "#shekhchilli",
+        "#funnystory",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
