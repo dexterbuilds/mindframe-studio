@@ -1,10 +1,10 @@
 {
   "2026-12": {
-    "calls": 238,
-    "prompt_tokens": 3182744,
-    "completion_tokens": 51709,
+    "calls": 239,
+    "prompt_tokens": 3197698,
+    "completion_tokens": 51864,
     "by_model": {
-      "google/gemini-3.5-flash": 132,
+      "google/gemini-3.5-flash": 133,
       "google/gemini-3-flash-preview": 106
     }
   }
