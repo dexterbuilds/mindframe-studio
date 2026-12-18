@@ -5085,7 +5085,7 @@
       "id": "20261218-1812-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-1812-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-18T18:16:18+00:00",
       "title": "चोर को सज़ा की जगह सोने का बीज क्यों? 🌾",
       "topic": "Classic Akbar-Birbal tale (the golden seed): a small thief is about to be punished harshly; Birbal brings a 'seed of gold' that will grow a golden crop, but only someone who has never taken anything can sow it; the courtier rushes forward and backs off, nobody can sow it, Akbar laughs that he cannot either, and forgives the man. Gentle kids' version: the theft is one laddoo from the royal kitchen. Shape of our best reel (मूँछ: an accusation + 'what punishment?' puzzle the child judges, 136% watched); cold-open on the strangest picture, a 'your turn' pause, last line returns to the seed. Short-form v2, 09:00 test slot.",
@@ -5110,7 +5110,8 @@
         "#birbal",
         "#moralstory",
         "#kidsstories"
-      ]
+      ],
+      "slot": "2026-12-26 09:00"
     }
   ]
 }
