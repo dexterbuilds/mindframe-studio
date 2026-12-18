@@ -4333,7 +4333,7 @@
       "id": "20261214-0457-kahani",
       "channel": "kids_stories",
       "tag": "video-20261214-0457-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-14T05:01:33+00:00",
       "title": "पूरी क्लास कूद रही थी, मीनू क्यों बैठी रही? 📝",
       "topic": "Original school story (a well-known classroom parable, told without naming any real person): Madam hands out a 'test' sheet of ten tasks and says the fastest wins; the class stands, claps and crows like a rooster; quiet Meenu read the whole sheet first, and its last line says: do nothing, just write your name. Short-form v2 test slot (09:00): only-one hook, a 'your turn' pause, ~35 s.",
@@ -4375,6 +4375,12 @@
           "at": "2026-12-18T03:30:00+00:00",
           "uploaded": "2026-12-16T03:36:48+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "17996106464861927",
+          "url": "https://www.instagram.com/reel/DhE2rcABbQ9/",
+          "at": "2026-12-18T04:06:32+00:00"
         }
       }
     },
@@ -4430,7 +4436,7 @@
       "id": "20261216-0458-kahani",
       "channel": "kids_stories",
       "tag": "video-20261216-0458-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-16T05:03:32+00:00",
       "title": "एक पेड़, दो मालिक: बीरबल ने रात को ख़बर क्यों भिजवाई? 🥭",
       "topic": "Classic Akbar-Birbal tale (who owns the mango tree): neighbours Kesav and Raghav both claim one mango tree; Birbal says the verdict will come tomorrow; that night he sends word to both houses that thieves are at the tree; Raghav says let them, dinner first; Kesav runs barefoot to save it; Birbal gives the tree to the one who cared. Short-form v2 test slot (09:00): question hook (a puzzle the child solves), a 'your turn' pause before the verdict, ~35 s.",
@@ -4454,7 +4460,26 @@
         "#birbal",
         "#funnystory",
         "#kidsstories"
-      ]
+      ],
+      "slot": "2026-12-20 09:00",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "_RKtUce4mcQ",
+          "url": "https://youtu.be/_RKtUce4mcQ",
+          "at": "2026-12-20T03:30:00+00:00",
+          "uploaded": "2026-12-18T04:06:35+00:00",
+          "scheduled": true
+        },
+        "facebook": {
+          "tries": 1,
+          "id": "2632230413884772",
+          "url": "https://www.facebook.com/reel/2632230413884772",
+          "at": "2026-12-20T03:30:00+00:00",
+          "uploaded": "2026-12-18T04:06:43+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261217-0459-kahani",
