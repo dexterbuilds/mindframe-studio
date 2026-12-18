@@ -5878,7 +5878,9 @@
         "#schoolstory",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261218-2244-kahani",
@@ -5907,7 +5909,9 @@
         "#funnystory",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261218-2253-kahani",
@@ -5938,7 +5942,37 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": "2027-01-11 09:00"
+      "slot": "2027-01-11 09:00",
+      "posted": {}
+    },
+    {
+      "id": "20261218-2300-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261218-2300-kahani",
+      "status": "queued",
+      "created": "2026-12-18T23:06:18+00:00",
+      "title": "बीस साल में किसी ने काका का नाम क्यों नहीं पूछा? 👋",
+      "topic": "Original school story about noticing and thanking helpers: every morning the old gatekeeper opens the school gate and children rush past without looking; one day Riya stops and asks his name; he says Ramdeen, twenty years at this gate, and no one ever asked; Riya tells her class, and next morning the whole class greets 'Good morning, Ramdeen Kaka', and he smiles all day.",
+      "hook": "पूरे स्कूल में सिर्फ़ एक बच्ची ने गेट वाले काका से उनका नाम पूछा!",
+      "cast": [
+        "riya",
+        "kaka"
+      ],
+      "style": "kahani",
+      "seconds": 57.5,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20270111-1230-gate-wale-ramdeen-kaka.json",
+      "director": "script",
+      "calendar": null,
+      "label": "स्कूल की कहानी",
+      "hashtags": [
+        "#kindness",
+        "#schoolstory",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
