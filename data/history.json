@@ -5149,7 +5149,7 @@
       "id": "20261218-1825-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-1825-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-18T18:30:25+00:00",
       "title": "रास्ता कहीं नहीं जाता? लड़के ने बादशाह से ऐसा क्यों कहा! 🛤️",
       "topic": "Classic Akbar-Birbal origin folk tale (how Akbar first met Mahesh Das): lost on an outing, Akbar asks a village boy whether this road goes to Agra; the boy says roads don't go anywhere, people do, and shows the way; Akbar laughs, asks his name: Mahesh Das, who grew up to be Birbal (Birbal's birth name Mahesh Das is widely recorded; the road meeting is folklore). Told without the ring (the engine cannot draw one) and without hunting. Short-form v2, 09:00 test slot: mid-sentence hook at the turn, the boy wears Birbal's teal so the reveal clicks, last line brings back the road.",
@@ -5174,7 +5174,8 @@
         "#birbal",
         "#moralstory",
         "#kidsstories"
-      ]
+      ],
+      "slot": "2026-12-28 09:00"
     }
   ]
 }
