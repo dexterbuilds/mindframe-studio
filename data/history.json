@@ -5215,7 +5215,7 @@
       "id": "20261218-1840-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-1840-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-18T18:45:29+00:00",
       "title": "तीन राजा, तीन ताज: बीरबल ने असली को कैसे पहचाना? 👑",
       "topic": "Classic Akbar-Birbal tale (Birbal picks out the real king): on his first visit to a neighbouring kingdom the king tests Birbal's wit by seating two courtiers beside him, all dressed as kings; Birbal bows to the right one, because the two fakes kept glancing at their king while the king looked straight at Birbal. Kingdom left unnamed (versions differ). Puzzle the child can judge: the clue (the two fakes look sideways at the middle king) is visible from frame 1, so a second watch pays. The three kings have different faces, builds and robes; only the crowns match. Short-form v2, 09:00 test slot: only-one hook, 'look at their eyes' pause.",
@@ -5240,7 +5240,8 @@
         "#birbal",
         "#paheli",
         "#kidsstories"
-      ]
+      ],
+      "slot": "2026-12-30 09:00"
     }
   ]
 }
