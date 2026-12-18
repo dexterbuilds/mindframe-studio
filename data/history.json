@@ -5405,7 +5405,37 @@
         "#truestory",
         "#kidsstories"
       ],
-      "slot": "2027-01-04 09:00"
+      "slot": "2027-01-04 09:00",
+      "posted": {}
+    },
+    {
+      "id": "20261218-1924-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261218-1924-kahani",
+      "status": "queued",
+      "created": "2026-12-18T19:29:26+00:00",
+      "title": "बीरबल रो क्यों रहे थे? 😭 गन्ने वाली ज़िद",
+      "topic": "Classic Akbar-Birbal tale (the child's tantrum): Birbal comes late because his child would not stop crying; Akbar says calming a child is easy; Birbal plays the child, demands a sugarcane, then wants it cut in pieces, then wants the pieces joined again, and Akbar gives up. SEQUEL slot: copies the Khichdi shape (Birbal proves a point by acting it out), the strongest Akbar-Birbal video so far. Short-form v2: cold-open on the funniest moment, a \"what would you do?\" pause before the answer, ~40 s.",
+      "hook": "बीरबल रो रहे थे, और बादशाह के हाथ में गन्ने के टुकड़े!",
+      "cast": [
+        "akbar",
+        "birbal"
+      ],
+      "style": "kahani",
+      "seconds": 47.1,
+      "voice": "gemini",
+      "judge_score": 5.0,
+      "writer": "inbox",
+      "script_file": "20270104-1930-birbal-bachche-ki-zid.json",
+      "director": "script",
+      "calendar": null,
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#funnystory",
+        "#kidsstories"
+      ]
     }
   ]
 }
