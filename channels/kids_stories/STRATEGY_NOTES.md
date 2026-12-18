@@ -25,10 +25,10 @@ content. Facts marked (verify) still need a primary source.
    window, then switch the bot over. Once visible: send the Content Monetization interest form and read Business Suite >
    Monetisation > View Page eligibility. Steps: research/2026-12-17.md. Creator Fast Track is closed to us (20K followers
    elsewhere, [Meta](https://creators.facebook.com/creator-fast-track)).
-2. **Follow up the first breakout (owner's OK: queue order).** "मैडम ने जानबूझकर ग़लती क्यों की?" (Dec 15): 1,170 Instagram
-   views in 18 h against a median of 145, lowest skip rate (26%). Five undated school stories are already made but
-   buried in an 88-video queue: give three of them 19:00 slots by Dec 22. Hook shape: see Writer rules. One reel is
-   a lead, not proof; re-check Sun 2026-12-20. (research/2026-12-16.md)
+2. **Follow up the breakouts (owner's OK: queue order).** "मैडम ने जानबूझकर ग़लती क्यों की?" (Tue 09:00, 1,208 Instagram
+   views) and "बिना ढूँढे बीरबल ने चोर कैसे पकड़ा? 👑" (Wed 19:00, 1,116, skip 32%) against a median of ~145: both "why/how"
+   puzzles, one per slot, so the time is not the lever. Five undated school stories sit in an 88-video queue: give three
+   of them 19:00 slots by Dec 22. Re-check both Sun 2026-12-20. (research/2026-12-16.md, 2026-12-18.md)
 3. **Rewatch hooks (writer, live from 2026-12-13).** Instagram tests each reel on ~110-160 accounts, then stops; the
    one reel that grew on day 2 (मूँछ, 155 -> 274) was rewatched (81.4 s average on 58.7 s). Watch time and sends are
    what Instagram ranks on; our sends are 0. See Writer rules. (research/2026-12-13.md)
@@ -38,17 +38,21 @@ content. Facts marked (verify) still need a primary source.
    lists the reels people stayed with longest
    ([Meta](https://developers.facebook.com/documentation/instagram-platform/reference/instagram-media/insights)).
    Judge on 2026-12-20: Instagram watch %, skip rate and day-2 growth against week 1.
+   **Next (owner's OK):** grid cover = frame 0, no title card; send `thumb_offset` ~1,500 ms or `cover_url` = thumb.jpg
+   ([Meta](https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media)). (research/2026-12-18.md)
 5. **Long-form compilations on YouTube (first one posted 2026-12-13: "9 नई हिंदी कहानियाँ", 1 view).** One series per
-   video, 10-15 min, title card between stories, a fresh narrated intro and a one-line link between stories, own
-   chapter titles. The adding-something-new part is now required twice over: YPP's reused-content rule and the Shorts
-   feed's originality change of ~1 Oct 2026 ([9to5Google](https://9to5google.com/2026/10/02/youtube-wont-recommend-unoriginal-shorts/)).
-   Why: the biggest Hindi story channel (Hindi Fairy Tales, 12.3M subs) posts only 10-17 min videos; Shorts money
-   needs a rolling 10M views. Judge on watch hours after 2 weeks, not views. (research/2026-12-11.md, 2026-12-14.md)
+   video, 10-15 min, a fresh narrated intro, title card and one-line link between stories, own chapter titles (YPP
+   reused-content rule; [Shorts originality change ~1 Oct 2026](https://9to5google.com/2026/10/02/youtube-wont-recommend-unoriginal-shorts/)).
+   Hindi Fairy Tales (12.3M subs) posts only 10-17 min videos. Judge on watch hours, not views. (research/2026-12-11.md, 2026-12-14.md)
    **Owner's OK needed (2026-12-15):** v2 Shorts are 30-40 s, so channel.yaml's 8-12 parts now make ~5-8 min, under
-   the 8-min mid-roll line. Build by length (`min_seconds: 540`, ~15-18 parts), and add a 2nd weekly compilation once
-   15+ parts are left over. 8,000 hours needs long-form volume. (research/2026-12-15.md)
+   the 8-min mid-roll line. Build by length (`min_seconds: 540`, ~15-18 parts), and add a 2nd weekly compilation (~12:00,
+   Wed or Sat; the leaders publish long-form 10:00-17:00, never evenings) once 15+ parts are left over. (research/2026-12-15.md)
+   **Thumbnail (owner's OK, pipeline):** ours is a pillarboxed 9:16 frame with no title, so it reads as a Short. Leaders
+   use one full-width 16:9 scene, a big Devanagari title bar, one clear emotion. Draw a 16:9 series scene + "अकबर बीरबल
+   की 15 कहानियाँ"; first check in Studio whether comp-20261213 took our image. No A/B testing on made-for-kids
+   ([YouTube](https://support.google.com/youtube/answer/16391400)). (research/2026-12-18.md)
 6. **Twist-tease titles on every Short (writer, live now).** In our genre the Shorts with 0.5M-1.4M views ask a
-   question or state the surprise; a 67-subscriber channel got 58K in 5 days on the Khichdi story that way. See
+   question or state the surprise; a tiny channel's Khichdi Short asked one and reached 1.26M by Dec 18 (58K on Dec 11). See
    Writer rules.
 7. **YouTube Shorts get no feed tests (Shorts feed 0%, Studio 2026-12-11).** Views count the moment a Short starts
    ([YouTube](https://support.google.com/youtube/answer/12220281)), so 0-6 views = not shown, not swiped away; hooks
@@ -59,7 +63,7 @@ content. Facts marked (verify) still need a primary source.
    subscribers. YouTube Studio, one-time setup, then the bot adds each new video (needs the youtube scope; verify).
 9. **Shorts gate (20M feed views in 90 days for us, since we apply after 1 Feb 2027):** 3-4 a day x 90 days =
    270-360 Shorts, so 56K-74K feed views per Short. Not reachable while feed share is 0%. Sequel winners within 7 days (playbook
-   rule 5), re-hook flops after 30 days. The old 4,000 h / 10M bar would need ~83 h a day before 31 Jan: out of reach.
+   rule 5), re-hook flops after 30 days.
 10. **Brand deals:** children's books, learning toys, school supplies. Start at 1,000 Instagram followers (Creator
    Marketplace), not 50K subs. Made-for-kids paid promotions have extra rules (verify before any deal).
 
@@ -107,10 +111,8 @@ content. Facts marked (verify) still need a primary source.
 - Does a made-for-kids Short's "related video" link (playbook section 4) work, to send Shorts viewers to the
   compilation? No YouTube page found; the owner can see it in the Short's edit screen in Studio.
 - Compilation watch hours and average view duration, first 3 compilations (Sun 2026-12-27).
-- Is a Facebook reel posted through Buffer public? (test one, open it logged out; until fixed ignore all
-  Facebook numbers until then)
-- Does a children rule cover Facebook Content Monetization? None on its public page; the detailed policy lists did not
-  expand for us. The owner's View Page eligibility screen answers it (idea 1).
+- Is a Facebook reel posted through Buffer public? (test one, open it logged out; until then ignore Facebook numbers)
+- Does a children rule cover Facebook Content Monetization? Not on its public page; the owner's View Page eligibility screen answers it (idea 1).
 - Does मैडम keep growing after day 1, and do the next reels start higher? (Sun 2026-12-20)
 - Facebook India earnings per 1,000 qualified views: only blog guesses (₹0.50-3); wait for our own earnings rate.
 - Does Meta's realistic-audio rule cover an AI narrator over cartoon visuals? No Meta page says; watch for a Meta notice on any reel. Facebook reels have the same
@@ -119,4 +121,6 @@ content. Facts marked (verify) still need a primary source.
 - Does short-form v2 (30-40 s, since 2026-12-12) lift Instagram watch % above week 1's 14-29% and day-2 growth? (Sun 2026-12-20)
 - Instagram follower count: trial reels (API `trial_params`, auto-graduation) need 200 followers on a professional
   account ([Instagram](https://help.instagram.com/1013292530224018)); useful only if follower-first posting looks weaker.
-- Posting times and thumbnails of top Hindi kids' channels (lengths, titles and formats done: research/2026-12-11.md).
+- Our own best hours: Instagram "Most active times" and YouTube "When your viewers are on YouTube" once 14 days of data
+  exist (owner reads, from 2026-12-23). Leaders' times and thumbnails: done (research/2026-12-18.md).
+- Roman-script Hinglish titles (Funtun: 1.26M, 2.16M; likely not made-for-kids) vs our Devanagari: worth a test?
