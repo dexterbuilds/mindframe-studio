@@ -4985,6 +4985,35 @@
           "scheduled": true
         }
       }
+    },
+    {
+      "id": "20261218-1749-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261218-1749-kahani",
+      "status": "queued",
+      "created": "2026-12-18T17:54:40+00:00",
+      "title": "आधी रोटी फेंकने वाला बबलू खेत में चुप क्यों हो गया? 🌾",
+      "topic": "Original village story for Kisan Diwas (National Farmers' Day, 23 Dec): city boy Bablu always leaves half his roti; in the winter holidays his grandfather takes him to the wheat field at dawn and waters the young green shoots; Bablu asks why he waters grass; it is wheat, his roti, and it takes about four months from sowing to harvest; Bablu never wastes roti again. Short-form v2 test slot (09:00): time-gap hook (one moment to throw, months to grow), ~35 s.",
+      "hook": "आधी रोटी फेंकने में एक पल... और उसे उगाने में चार महीने!",
+      "cast": [
+        "bablu",
+        "nana"
+      ],
+      "style": "kahani",
+      "seconds": 42.5,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20261223-0900-bablu-aadhi-roti.json",
+      "director": "script",
+      "calendar": "2026-12-23 09:00",
+      "label": "गाँव की कहानी",
+      "hashtags": [
+        "#kisandiwas",
+        "#farmersday",
+        "#moralstory",
+        "#kidsstories"
+      ]
     }
   ]
 }
