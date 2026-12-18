@@ -5380,7 +5380,7 @@
       "id": "20261218-1916-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-1916-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-18T19:22:03+00:00",
       "title": "बिना देखे किताब कैसे पढ़ी? छह बिंदुओं का कमाल ✨",
       "topic": "True story for his birthday and World Braille Day, 4 January (born 1809, Coupvray, France). Louis Braille could not see from early childhood; at his Paris school the raised-letter books were big and slow to read. He met Charles Barbier's code of up to twelve raised dots, too tall for one fingertip, and cut the cell to six, largely finished by 1824 when he was fifteen (Encyclopedia.com, AFB, NFB, National Geographic, Wikipedia). Left out because sources differ or it is not gentle: the childhood accident, his siblings, and whether Barbier's code was used by soldiers. No invented quotes: the narrator tells everything. Short-form v2, 09:00 test slot: one-person hook, no 'your turn' pause (Jan 2 and 3 have one); ends on something to look for in a lift.",
@@ -5404,7 +5404,8 @@
         "#worldbrailleday",
         "#truestory",
         "#kidsstories"
-      ]
+      ],
+      "slot": "2027-01-04 09:00"
     }
   ]
 }
