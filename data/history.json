@@ -5752,7 +5752,9 @@
         "#isro",
         "#truestory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261218-2213-kahani",
@@ -5783,7 +5785,38 @@
         "#truestory",
         "#kidsstories"
       ],
-      "slot": "2027-01-09 09:00"
+      "slot": "2027-01-09 09:00",
+      "posted": {}
+    },
+    {
+      "id": "20261218-2220-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261218-2220-kahani",
+      "status": "queued",
+      "created": "2026-12-18T22:25:59+00:00",
+      "title": "आधी रात को कपड़े क्यों धो रही थी बीरबल की बेटी? 🌙",
+      "topic": "Classic Akbar-Birbal tale (the bull's milk): Akbar orders Birbal to bring bull's milk within a week; Birbal's little daughter washes clothes loudly by the lake at midnight, and when Akbar asks why, she says her father has just had a baby; Akbar says men can't have babies, and she replies that bulls can't give milk either; Akbar laughs and takes back the order.",
+      "hook": "बैल का दूध? नामुमकिन! पर बीरबल की बेटी मुस्कुराई।",
+      "cast": [
+        "akbar",
+        "birbal",
+        "beti"
+      ],
+      "style": "kahani",
+      "seconds": 60.9,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20270109-1930-birbal-bail-ka-doodh.json",
+      "director": "script",
+      "calendar": null,
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#funnystory",
+        "#kidsstories"
+      ]
     }
   ]
 }
