@@ -5500,6 +5500,36 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261218-1945-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261218-1945-kahani",
+      "status": "queued",
+      "created": "2026-12-18T19:50:12+00:00",
+      "title": "नींद में पकड़ी गई असली भाषा! 😴",
+      "topic": "Classic Akbar-Birbal tale (the mother tongue): a scholar who speaks every language like a native challenges the court to guess his mother tongue; nobody can; at night Birbal tickles his foot with a straw while he sleeps, he wakes up shouting in Marathi, and Birbal explains that when startled everyone speaks their own mother tongue.",
+      "hook": "हर भाषा फ़र्राटे से बोलता है... पर उसकी अपनी भाषा कौन सी? पकड़ोगे कैसे?",
+      "cast": [
+        "akbar",
+        "birbal",
+        "pandit"
+      ],
+      "style": "kahani",
+      "seconds": 59.1,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20270105-1930-birbal-matribhasha.json",
+      "director": "script",
+      "calendar": null,
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#funnystory",
+        "#kidsstories"
+      ]
     }
   ]
 }
