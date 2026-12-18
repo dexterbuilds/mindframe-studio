@@ -5753,6 +5753,36 @@
         "#truestory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261218-2213-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261218-2213-kahani",
+      "status": "queued",
+      "created": "2026-12-18T22:18:10+00:00",
+      "title": "न दीवार, न छत: इस स्कूल से नोबेल कैसे निकला? 🌳",
+      "topic": "True story for Har Gobind Khorana's birthday, 9 January (1922; he believed this was the date, so the caption says 'is taken to be'). Born in Raipur, a Punjab village of about 100 people (now in Pakistan); poor father set on educating his children; first four years of school under a tree; shared the 1968 Nobel Prize in Physiology or Medicine with Nirenberg and Holley for interpreting the genetic code (Wikipedia, ASBMB Today, nobelprize.org). The four letters of DNA are textbook biology. Left out: the 'no pencil until six' story (one source chain) and any quote. Short-form v2, 09:00 test slot: before-after hook, the secret language inside the viewer's own body at two-thirds, ends back under the tree.",
+      "hook": "न दीवार, न छत, बस एक पेड़! यहीं पढ़े बच्चे ने जीता नोबेल!",
+      "cast": [
+        "hargobind",
+        "pita",
+        "khorana"
+      ],
+      "style": "kahani",
+      "seconds": 45.6,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20270109-0900-khorana-ped-wala-school.json",
+      "director": "script",
+      "calendar": "2027-01-09 09:00",
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#hargobindkhorana",
+        "#science",
+        "#truestory",
+        "#kidsstories"
+      ]
     }
   ]
 }
