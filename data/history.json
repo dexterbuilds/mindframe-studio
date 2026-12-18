@@ -5625,6 +5625,35 @@
         "#funnystory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261218-2137-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261218-2137-kahani",
+      "status": "queued",
+      "created": "2026-12-18T21:42:46+00:00",
+      "title": "चश्मा नाक पर था, फिर दादाजी रोज़ क्यों ढूँढते थे? 👓",
+      "topic": "Original home story in the shape of our best reel (madam-ki-galti: a wise person gets something wrong on purpose), with a new setting, a new kind of mistake and a new lesson: every day at five Dadaji 'loses' the glasses that are on his own nose, because then Kuhu leaves her phone and comes to him. The child can catch the mistake in frame 1; the fair clue is 'every day, exactly at five'. Short-form v2, 09:00 test slot: cold-open hook, 'did he forget, or...' pause, an ending grandparents and parents feel too.",
+      "hook": "चश्मा नाक पर ही था... और दादाजी घर भर में उसे ढूँढ रहे थे!",
+      "cast": [
+        "dadaji",
+        "kuhu"
+      ],
+      "style": "kahani",
+      "seconds": 45.1,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20270107-0900-dadaji-ka-chashma.json",
+      "director": "script",
+      "calendar": "2027-01-07 09:00",
+      "label": "घर की कहानी",
+      "hashtags": [
+        "#dadaji",
+        "#grandparents",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
