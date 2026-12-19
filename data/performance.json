@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-18T07:54:18+00:00",
+  "updated": "2026-12-19T07:37:52+00:00",
   "totals": {
-    "youtube": 339,
-    "instagram": 5987,
-    "facebook": 25,
-    "all": 6351
+    "youtube": 568,
+    "instagram": 7352,
+    "facebook": 26,
+    "all": 7946
   },
   "notes": [
     "Instagram insights need a permission the token lacks: Unsupported get request. Object with ID '18425412199156626' does not exist, cannot be loaded due to missing permissions, or does not support. Re-run tools/meta_tokens.py."
@@ -65,7 +65,8 @@
         "2026-12-15": 192,
         "2026-12-16": 192,
         "2026-12-17": 192,
-        "2026-12-18": 192
+        "2026-12-18": 192,
+        "2026-12-19": 192
       }
     },
     "20261209-0555-kahani": {
@@ -123,7 +124,8 @@
         "2026-12-15": 151,
         "2026-12-16": 151,
         "2026-12-17": 152,
-        "2026-12-18": 156
+        "2026-12-18": 156,
+        "2026-12-19": 156
       }
     },
     "20261209-0546-kahani": {
@@ -181,7 +183,8 @@
         "2026-12-15": 125,
         "2026-12-16": 125,
         "2026-12-17": 125,
-        "2026-12-18": 125
+        "2026-12-18": 125,
+        "2026-12-19": 125
       }
     },
     "20261209-0543-kahani": {
@@ -238,7 +241,8 @@
         "2026-12-15": 142,
         "2026-12-16": 142,
         "2026-12-17": 142,
-        "2026-12-18": 142
+        "2026-12-18": 142,
+        "2026-12-19": 142
       }
     },
     "20261209-0549-kahani": {
@@ -285,7 +289,7 @@
           "avg_seconds": 0.0
         }
       },
-      "score": 20.9,
+      "score": 20.1,
       "views": 141,
       "daily": {
         "2026-12-11": 126,
@@ -295,7 +299,8 @@
         "2026-12-15": 141,
         "2026-12-16": 141,
         "2026-12-17": 141,
-        "2026-12-18": 141
+        "2026-12-18": 141,
+        "2026-12-19": 141
       }
     },
     "20261209-0603-kahani": {
@@ -342,7 +347,7 @@
           "avg_seconds": 0.0
         }
       },
-      "score": 35.5,
+      "score": 31.1,
       "views": 218,
       "daily": {
         "2026-12-12": 183,
@@ -351,7 +356,8 @@
         "2026-12-15": 218,
         "2026-12-16": 218,
         "2026-12-17": 218,
-        "2026-12-18": 218
+        "2026-12-18": 218,
+        "2026-12-19": 218
       }
     },
     "20261209-0614-kahani": {
@@ -375,9 +381,13 @@
       },
       "platforms": {
         "youtube": {
-          "views": 35,
+          "views": 46,
           "likes": 1,
-          "privacy": "public"
+          "privacy": "public",
+          "avg_seconds": 23.0,
+          "avg_pct": 42.8,
+          "shares": 0,
+          "subs": 0
         },
         "instagram": {
           "views": 159,
@@ -394,14 +404,15 @@
           "avg_seconds": 0.0
         }
       },
-      "score": 46.4,
-      "views": 194,
+      "score": 39.6,
+      "views": 205,
       "daily": {
         "2026-12-14": 159,
         "2026-12-15": 159,
         "2026-12-16": 159,
         "2026-12-17": 189,
-        "2026-12-18": 194
+        "2026-12-18": 194,
+        "2026-12-19": 205
       }
     },
     "20261209-0558-kahani": {
@@ -425,11 +436,11 @@
       },
       "platforms": {
         "youtube": {
-          "views": 3,
+          "views": 4,
           "likes": 0,
           "privacy": "public",
-          "avg_seconds": 4.0,
-          "avg_pct": 8.0,
+          "avg_seconds": 28.0,
+          "avg_pct": 49.1,
           "shares": 0,
           "subs": 0
         },
@@ -448,14 +459,61 @@
           "avg_seconds": 0.0
         }
       },
-      "score": 31.6,
-      "views": 119,
+      "score": 25.2,
+      "views": 120,
       "daily": {
         "2026-12-14": 32,
         "2026-12-15": 116,
         "2026-12-16": 116,
         "2026-12-17": 118,
-        "2026-12-18": 119
+        "2026-12-18": 119,
+        "2026-12-19": 120
+      }
+    },
+    "20261209-0626-kahani": {
+      "title": "गोल-मटोल लड़का, गोल्ड मेडल 🥇",
+      "topic": "Neeraj Chopra: overweight boy from Khandra village (Panipat) started running to get fit, found the javelin at Panipat's stadium, won Olympic gold in Tokyo 2021 (87.58 m)",
+      "hook": "हरियाणा के खंडरा गाँव में एक गोल-मटोल सा लड़का था, नीरज। ग्यारह साल में अस्सी किलो!",
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#neerajchopra",
+        "#javelin",
+        "#olympics",
+        "#kidsstories"
+      ],
+      "calendar": "2026-12-13 19:30",
+      "seconds": 57.2,
+      "posted_at": "2026-12-18T13:30:00+00:00",
+      "urls": {
+        "youtube": "https://youtu.be/lpS1YZLGmhw",
+        "facebook": "https://www.facebook.com/reel/2246937429364886",
+        "instagram": "https://www.instagram.com/reel/DhGLHm4Baqy/"
+      },
+      "platforms": {
+        "youtube": {
+          "views": 0,
+          "likes": 0,
+          "privacy": "public"
+        },
+        "instagram": {
+          "views": 238,
+          "reach": 214,
+          "shares": 0,
+          "saved": 0,
+          "likes": 4,
+          "comments": 3,
+          "avg_seconds": 13.9,
+          "skip_pct": 31.0
+        },
+        "facebook": {
+          "views": 0,
+          "avg_seconds": 0.0
+        }
+      },
+      "score": 238.0,
+      "views": 238,
+      "daily": {
+        "2026-12-19": 238
       }
     },
     "20261209-1900-kahani": {
@@ -513,7 +571,8 @@
         "2026-12-15": 159,
         "2026-12-16": 159,
         "2026-12-17": 159,
-        "2026-12-18": 159
+        "2026-12-18": 159,
+        "2026-12-19": 159
       }
     },
     "20261209-1909-kahani": {
@@ -562,7 +621,8 @@
         "2026-12-15": 4,
         "2026-12-16": 4,
         "2026-12-17": 4,
-        "2026-12-18": 6
+        "2026-12-18": 6,
+        "2026-12-19": 6
       }
     },
     "20261209-1922-kahani": {
@@ -586,8 +646,8 @@
       },
       "platforms": {
         "youtube": {
-          "views": 235,
-          "likes": 3,
+          "views": 435,
+          "likes": 7,
           "privacy": "public",
           "avg_seconds": 45.0,
           "avg_pct": 72.3,
@@ -609,8 +669,8 @@
           "avg_seconds": 0.0
         }
       },
-      "score": 54.3,
-      "views": 373,
+      "score": 81.9,
+      "views": 573,
       "daily": {
         "2026-12-11": 135,
         "2026-12-12": 137,
@@ -619,7 +679,8 @@
         "2026-12-15": 140,
         "2026-12-16": 140,
         "2026-12-17": 140,
-        "2026-12-18": 373
+        "2026-12-18": 373,
+        "2026-12-19": 573
       }
     },
     "20261209-1929-kahani": {
@@ -666,7 +727,7 @@
           "avg_seconds": 0.0
         }
       },
-      "score": 41.7,
+      "score": 39.9,
       "views": 279,
       "daily": {
         "2026-12-11": 155,
@@ -676,7 +737,8 @@
         "2026-12-15": 278,
         "2026-12-16": 278,
         "2026-12-17": 279,
-        "2026-12-18": 279
+        "2026-12-18": 279,
+        "2026-12-19": 279
       }
     },
     "20261210-0616-kahani": {
@@ -719,7 +781,7 @@
           "avg_seconds": 0.0
         }
       },
-      "score": 34.0,
+      "score": 29.2,
       "views": 204,
       "daily": {
         "2026-12-12": 181,
@@ -728,7 +790,8 @@
         "2026-12-15": 204,
         "2026-12-16": 204,
         "2026-12-17": 204,
-        "2026-12-18": 204
+        "2026-12-18": 204,
+        "2026-12-19": 204
       }
     },
     "20261210-0625-kahani": {
@@ -752,11 +815,11 @@
       },
       "platforms": {
         "youtube": {
-          "views": 16,
+          "views": 30,
           "likes": 1,
           "privacy": "public",
-          "avg_seconds": 22.0,
-          "avg_pct": 38.9,
+          "avg_seconds": 27.0,
+          "avg_pct": 49.1,
           "shares": 0,
           "subs": 0
         },
@@ -775,15 +838,16 @@
           "avg_seconds": 0.0
         }
       },
-      "score": 27.6,
-      "views": 143,
+      "score": 25.4,
+      "views": 157,
       "daily": {
         "2026-12-13": 127,
         "2026-12-14": 128,
         "2026-12-15": 128,
         "2026-12-16": 130,
         "2026-12-17": 133,
-        "2026-12-18": 143
+        "2026-12-18": 143,
+        "2026-12-19": 157
       }
     },
     "20261210-0633-kahani": {
@@ -809,7 +873,11 @@
         "youtube": {
           "views": 2,
           "likes": 0,
-          "privacy": "public"
+          "privacy": "public",
+          "avg_seconds": 0.0,
+          "avg_pct": 0.0,
+          "shares": 0,
+          "subs": 0
         },
         "instagram": {
           "views": 1125,
@@ -826,11 +894,12 @@
           "avg_seconds": 1.2
         }
       },
-      "score": 639.5,
+      "score": 410.1,
       "views": 1130,
       "daily": {
         "2026-12-17": 1117,
-        "2026-12-18": 1130
+        "2026-12-18": 1130,
+        "2026-12-19": 1130
       }
     },
     "20261210-0641-kahani": {
@@ -859,24 +928,25 @@
           "privacy": "public"
         },
         "instagram": {
-          "views": 213,
-          "reach": 193,
+          "views": 608,
+          "reach": 537,
           "shares": 0,
           "saved": 0,
-          "likes": 2,
+          "likes": 6,
           "comments": 5,
-          "avg_seconds": 15.0,
-          "skip_pct": 30.2
+          "avg_seconds": 18.1,
+          "skip_pct": 29.0
         },
         "facebook": {
           "views": 0,
           "avg_seconds": 0.0
         }
       },
-      "score": 213.0,
-      "views": 213,
+      "score": 346.3,
+      "views": 608,
       "daily": {
-        "2026-12-18": 213
+        "2026-12-18": 213,
+        "2026-12-19": 608
       }
     },
     "20261210-0806-kahani": {
@@ -903,8 +973,8 @@
           "views": 13,
           "likes": 0,
           "privacy": "public",
-          "avg_seconds": 22.0,
-          "avg_pct": 44.8,
+          "avg_seconds": 28.0,
+          "avg_pct": 57.3,
           "shares": 0,
           "subs": 0
         },
@@ -934,7 +1004,8 @@
         "2026-12-15": 168,
         "2026-12-16": 168,
         "2026-12-17": 172,
-        "2026-12-18": 174
+        "2026-12-18": 174,
+        "2026-12-19": 174
       }
     },
     "20261210-0830-kahani": {
@@ -981,7 +1052,7 @@
           "avg_seconds": 0.0
         }
       },
-      "score": 25.3,
+      "score": 24.3,
       "views": 170,
       "daily": {
         "2026-12-11": 133,
@@ -991,7 +1062,8 @@
         "2026-12-15": 169,
         "2026-12-16": 169,
         "2026-12-17": 170,
-        "2026-12-18": 170
+        "2026-12-18": 170,
+        "2026-12-19": 170
       }
     },
     "20261210-0834-kahani": {
@@ -1017,7 +1089,11 @@
         "youtube": {
           "views": 1,
           "likes": 0,
-          "privacy": "public"
+          "privacy": "public",
+          "avg_seconds": 4.0,
+          "avg_pct": 10.2,
+          "shares": 0,
+          "subs": 0
         },
         "instagram": {
           "views": 129,
@@ -1034,7 +1110,7 @@
           "avg_seconds": 0.0
         }
       },
-      "score": 22.5,
+      "score": 19.2,
       "views": 130,
       "daily": {
         "2026-12-12": 95,
@@ -1043,7 +1119,8 @@
         "2026-12-15": 129,
         "2026-12-16": 129,
         "2026-12-17": 130,
-        "2026-12-18": 130
+        "2026-12-18": 130,
+        "2026-12-19": 130
       }
     },
     "20261210-0837-kahani": {
@@ -1067,9 +1144,13 @@
       },
       "platforms": {
         "youtube": {
-          "views": 1,
+          "views": 2,
           "likes": 0,
-          "privacy": "public"
+          "privacy": "public",
+          "avg_seconds": 0.0,
+          "avg_pct": 0.0,
+          "shares": 0,
+          "subs": 0
         },
         "instagram": {
           "views": 143,
@@ -1086,15 +1167,16 @@
           "avg_seconds": 0.0
         }
       },
-      "score": 30.2,
-      "views": 144,
+      "score": 25.2,
+      "views": 145,
       "daily": {
         "2026-12-13": 102,
         "2026-12-14": 142,
         "2026-12-15": 143,
         "2026-12-16": 143,
         "2026-12-17": 144,
-        "2026-12-18": 144
+        "2026-12-18": 144,
+        "2026-12-19": 145
       }
     },
     "20261210-0824-kahani": {
@@ -1137,13 +1219,49 @@
           "avg_seconds": 3.2
         }
       },
-      "score": 53.5,
+      "score": 39.4,
       "views": 148,
       "daily": {
         "2026-12-15": 141,
         "2026-12-16": 144,
         "2026-12-17": 145,
-        "2026-12-18": 148
+        "2026-12-18": 148,
+        "2026-12-19": 148
+      }
+    },
+    "20261210-2006-kahani": {
+      "title": "दरार वाला घड़ा 🏺",
+      "topic": "Folk tale (the cracked pot): a water carrier has two pots, one cracked, which arrives half empty every day and feels ashamed; the carrier shows it the flowers blooming only along its side of the path, because he had sown seeds there knowing the crack would water them; message: our flaws can be useful too",
+      "hook": "एक घड़ा अपनी दरार से शर्मिंदा था। फिर उसने देखा, रास्ते में फूल!",
+      "label": "दादी की कहानियाँ",
+      "hashtags": [
+        "#crackedpot",
+        "#selflove",
+        "#kidsstories",
+        "#hindikahani"
+      ],
+      "calendar": null,
+      "seconds": 52.7,
+      "posted_at": "2026-12-18T16:34:04+00:00",
+      "urls": {
+        "instagram": "https://www.instagram.com/reel/DhGMQWUSQSD/"
+      },
+      "platforms": {
+        "instagram": {
+          "views": 370,
+          "reach": 343,
+          "shares": 0,
+          "saved": 0,
+          "likes": 9,
+          "comments": 2,
+          "avg_seconds": 67.1,
+          "skip_pct": 30.4
+        }
+      },
+      "score": 370.0,
+      "views": 370,
+      "daily": {
+        "2026-12-19": 370
       }
     },
     "comp-20261213": {
@@ -1182,7 +1300,8 @@
         "2026-12-15": 1,
         "2026-12-16": 1,
         "2026-12-17": 1,
-        "2026-12-18": 1
+        "2026-12-18": 1,
+        "2026-12-19": 1
       }
     },
     "20261212-0956-kahani": {
@@ -1206,9 +1325,13 @@
       },
       "platforms": {
         "youtube": {
-          "views": 2,
+          "views": 4,
           "likes": 0,
-          "privacy": "public"
+          "privacy": "public",
+          "avg_seconds": 0.0,
+          "avg_pct": 0.0,
+          "shares": 0,
+          "subs": 0
         },
         "instagram": {
           "views": 1209,
@@ -1225,13 +1348,14 @@
           "avg_seconds": 0.0
         }
       },
-      "score": 380.4,
-      "views": 1211,
+      "score": 290.7,
+      "views": 1213,
       "daily": {
         "2026-12-15": 1170,
         "2026-12-16": 1199,
         "2026-12-17": 1209,
-        "2026-12-18": 1211
+        "2026-12-18": 1211,
+        "2026-12-19": 1213
       }
     },
     "20261212-1003-kahani": {
@@ -1274,12 +1398,13 @@
           "avg_seconds": 0.9
         }
       },
-      "score": 141.5,
+      "score": 97.4,
       "views": 309,
       "daily": {
         "2026-12-16": 180,
         "2026-12-17": 308,
-        "2026-12-18": 309
+        "2026-12-18": 309,
+        "2026-12-19": 309
       }
     },
     "20261213-0505-kahani": {
@@ -1308,25 +1433,26 @@
           "privacy": "public"
         },
         "instagram": {
-          "views": 147,
-          "reach": 135,
+          "views": 148,
+          "reach": 136,
           "shares": 0,
           "saved": 0,
           "likes": 6,
           "comments": 13,
-          "avg_seconds": 10.3,
-          "skip_pct": 36.8
+          "avg_seconds": 10.2,
+          "skip_pct": 36.5
         },
         "facebook": {
-          "views": 2,
-          "avg_seconds": 5.2
+          "views": 3,
+          "avg_seconds": 3.6
         }
       },
-      "score": 125.9,
-      "views": 149,
+      "score": 69.5,
+      "views": 151,
       "daily": {
         "2026-12-17": 129,
-        "2026-12-18": 149
+        "2026-12-18": 149,
+        "2026-12-19": 151
       }
     },
     "20261214-0457-kahani": {
@@ -1355,24 +1481,71 @@
           "privacy": "public"
         },
         "instagram": {
-          "views": 121,
-          "reach": 105,
+          "views": 288,
+          "reach": 248,
           "shares": 0,
           "saved": 0,
-          "likes": 0,
-          "comments": 0,
-          "avg_seconds": 10.8,
-          "skip_pct": 34.9
+          "likes": 4,
+          "comments": 4,
+          "avg_seconds": 12.2,
+          "skip_pct": 39.4
         },
         "facebook": {
           "views": 0,
           "avg_seconds": 0.0
         }
       },
-      "score": 121.0,
-      "views": 121,
+      "score": 245.7,
+      "views": 288,
       "daily": {
-        "2026-12-18": 121
+        "2026-12-18": 121,
+        "2026-12-19": 288
+      }
+    },
+    "20261215-0457-kahani": {
+      "title": "चावल का एक दाना सोने का कैसे बन गया? ✨",
+      "topic": "Retelling of Rabindranath Tagore's poem 'Kripan' (Gitanjali 50, public domain): a poor man going door to door for rice sees the king's golden chariot and hopes for a big gift; instead the king stops and holds out his own hand; the man gives him just one small grain; at night he empties his bag and finds one grain of gold among the rice, and wishes he had given everything. Short-form v2 test slot (09:00): before-after hook, ~35 s, ends with a tell-a-friend line.",
+      "hook": "राजा को दिया एक दाना चावल... और रात को मिला एक दाना सोना!",
+      "label": "दादी की कहानियाँ",
+      "hashtags": [
+        "#hindimoralstory",
+        "#tagore",
+        "#moralstory",
+        "#kidsstories"
+      ],
+      "calendar": "2026-12-19 09:00",
+      "seconds": 42.6,
+      "posted_at": "2026-12-19T03:30:00+00:00",
+      "urls": {
+        "youtube": "https://youtu.be/tGAxAz3md3Q",
+        "facebook": "https://www.facebook.com/reel/1496441882643939",
+        "instagram": "https://www.instagram.com/reel/DhHYCQ0h9jl/"
+      },
+      "platforms": {
+        "youtube": {
+          "views": 0,
+          "likes": 0,
+          "privacy": "public"
+        },
+        "instagram": {
+          "views": 194,
+          "reach": 174,
+          "shares": 0,
+          "saved": 0,
+          "likes": 4,
+          "comments": 2,
+          "avg_seconds": 15.6,
+          "skip_pct": 27.6
+        },
+        "facebook": {
+          "views": 0,
+          "avg_seconds": 0.0
+        }
+      },
+      "score": 194.0,
+      "views": 194,
+      "daily": {
+        "2026-12-19": 194
       }
     }
   }
