@@ -563,7 +563,7 @@
       "id": "20261209-0601-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0601-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-09T06:43:09+00:00",
       "title": "तारे गिनने वाली लड़की अंतरिक्ष कैसे पहुँची? 🚀",
       "topic": "Kalpana Chawla: the girl from Karnal who loved planes and stars became the first India-born woman in space (1997)",
@@ -603,6 +603,12 @@
           "at": "2026-12-19T08:30:00+00:00",
           "uploaded": "2026-12-18T16:24:22+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18112845902193891",
+          "url": "https://www.instagram.com/reel/DhH6Y9OMT-f/",
+          "at": "2026-12-19T08:36:39+00:00"
         }
       }
     },
@@ -829,6 +835,14 @@
           "at": "2026-12-22T08:30:00+00:00",
           "uploaded": "2026-12-18T16:25:49+00:00",
           "scheduled": true
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "Y2SnzEzL7cg",
+          "url": "https://youtu.be/Y2SnzEzL7cg",
+          "at": "2026-12-22T08:30:00+00:00",
+          "uploaded": "2026-12-19T08:36:52+00:00",
+          "scheduled": true
         }
       }
     },
@@ -866,6 +880,14 @@
           "url": "https://www.facebook.com/reel/1159952986910721",
           "at": "2026-12-22T15:00:00+00:00",
           "uploaded": "2026-12-18T16:26:01+00:00",
+          "scheduled": true
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "EMCMZeWAj0Y",
+          "url": "https://youtu.be/EMCMZeWAj0Y",
+          "at": "2026-12-22T15:00:00+00:00",
+          "uploaded": "2026-12-19T08:36:55+00:00",
           "scheduled": true
         }
       }
@@ -3649,7 +3671,12 @@
       ],
       "slot": "2026-12-18 20:30",
       "posted": {
-        "youtube": {},
+        "youtube": {
+          "tries": 1,
+          "id": "d9Mu0yFrnNc",
+          "url": "https://youtu.be/d9Mu0yFrnNc",
+          "at": "2026-12-19T08:35:31+00:00"
+        },
         "instagram": {
           "tries": 1,
           "id": "18122370037796495",
@@ -3697,7 +3724,7 @@
       "id": "20261210-2023-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-2023-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T20:30:45+00:00",
       "title": "गोलू की पहली साइकिल 🚲",
       "topic": "Original home story: Golu falls again and again learning to ride a bicycle and wants to give up; Didi holds the seat and says she won't let go; halfway down the lane she quietly lets go and Golu rides alone without knowing; message: you can do more than you think",
@@ -3721,7 +3748,7 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
+      "slot": "2027-01-16 14:00",
       "posted": {}
     },
     {
@@ -4989,6 +5016,14 @@
           "at": "2026-12-22T03:30:00+00:00",
           "uploaded": "2026-12-18T16:25:39+00:00",
           "scheduled": true
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "BjReiDqYkZM",
+          "url": "https://youtu.be/BjReiDqYkZM",
+          "at": "2026-12-22T03:30:00+00:00",
+          "uploaded": "2026-12-19T08:36:49+00:00",
+          "scheduled": true
         }
       }
     },
@@ -5021,7 +5056,16 @@
         "#kidsstories"
       ],
       "slot": "2026-12-23 09:00",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "i1Vrrbk8rNc",
+          "url": "https://youtu.be/i1Vrrbk8rNc",
+          "at": "2026-12-23T03:30:00+00:00",
+          "uploaded": "2026-12-19T08:36:58+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-1757-kahani",
@@ -6098,7 +6142,17 @@
         "20261213-0505-kahani",
         "20261214-0457-kahani"
       ],
-      "thumb": "thumbs/mix-1.jpg"
+      "thumb": "thumbs/mix-1.jpg",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "cu0UngWflwo",
+          "url": "https://youtu.be/cu0UngWflwo",
+          "at": "2026-12-20T06:00:00+00:00",
+          "uploaded": "2026-12-19T08:36:47+00:00",
+          "scheduled": true
+        }
+      }
     }
   ]
 }
