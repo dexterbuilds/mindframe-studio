@@ -6066,6 +6066,33 @@
         "#kidsstories"
       ],
       "slot": "2027-01-13 09:00"
+    },
+    {
+      "id": "comp-20261220",
+      "kind": "compilation",
+      "channel": "kids_stories",
+      "tag": "video-comp-20261220",
+      "status": "scheduled",
+      "slot": "2026-12-20 11:30",
+      "created": "2026-12-19T03:30:53+00:00",
+      "title": "12 नई हिंदी कहानियाँ 📚",
+      "label": "संकलन",
+      "seconds": 637.1,
+      "parts": [
+        "20261209-0603-kahani",
+        "20261209-0614-kahani",
+        "20261209-0558-kahani",
+        "20261209-0626-kahani",
+        "20261210-0616-kahani",
+        "20261210-0625-kahani",
+        "20261210-0633-kahani",
+        "20261210-0641-kahani",
+        "20261212-0956-kahani",
+        "20261212-1003-kahani",
+        "20261213-0505-kahani",
+        "20261214-0457-kahani"
+      ],
+      "thumb": "thumbs/mix-1.jpg"
     }
   ]
 }
