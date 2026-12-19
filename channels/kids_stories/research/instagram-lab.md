@@ -29,6 +29,9 @@ STRATEGY_NOTES.md. "Reach" = accounts that saw the reel.
 - **2 or 4 posts a day made no difference to the usual reel** (median views 145 on Dec 10-11, 154 on Dec 13-17)
 - Instagram's own tips: original reels, 3 minutes or less, search words in the caption and bio, check Account Status
   ([Instagram, 2023-05-31](https://creators.instagram.com/blog/tips-for-improving-your-reach/?locale=en_US); old)
+- **Hashtags are capped at 5 per reel, and we use 3, so nothing to change.** Instagram says up to 5 specific ones work
+  better than many general ones ([Social Media Today, 2025-12-18](https://www.socialmediatoday.com/news/instagram-implements-new-limits-on-hashtag-use/808309/),
+  quoting Instagram)
 
 ## Next ideas, best first
 
@@ -54,7 +57,6 @@ STRATEGY_NOTES.md. "Reach" = accounts that saw the reel.
 - Shares show 0 on all 27 reels, next to 181 comments. Real, or is the number not reaching us? Owner: open the मैडम reel >
   View insights > Shares. If the app shows more than 0, our analytics is wrong
 - Account Status: are we fully eligible for recommendations? Owner: Instagram > Settings > Account Status
-- Is there a current official hashtag limit? Instagram's help page we found says 30; blogs say fewer. Not confirmed
 - How many followers do we have? Below 200, trial reels are closed to us
 
 ## Log
@@ -62,3 +64,4 @@ STRATEGY_NOTES.md. "Reach" = accounts that saw the reel.
 - 2026-12-19 (first run) First 3 seconds: our hooks with a built-in contradiction hold viewers, scene-setting ones lose
   them ("एक दिन बादशाह अकबर बाग़ में टहल रहे थे": 46% left; "बिना ढूँढे चोर पकड़ लिया": 32%). Found no confirmed Instagram ranking
   change for December 2026; Mosseri's 2026 advice is original, hook early, keep experimenting (Pepper page, second-hand)
+- 2026-12-19 (cloud test run) Hashtags: the 5-per-reel cap is real; our captions carry 3 (`social_max_tags`)
