@@ -1,0 +1,64 @@
+# Instagram lab: कहानी पिटारा
+
+Kept by the `ig-reach` skill (.claude/skills/ig-reach). Instagram reach only; YouTube, Facebook and money are in
+STRATEGY_NOTES.md. "Reach" = accounts that saw the reel.
+
+## Test running now
+
+**Does a surprise in line 1 beat a scene-setting line 1?** | started 2026-12-20 | uses reels already made, nothing to build
+
+- Surprise (line 1 holds both halves of something that doesn't fit): Dec 21 09:00 एक चेहरा देखकर राजा भूखे रहे; Dec 22 09:00 इंसानी
+  कंप्यूटर; Dec 23 09:00 आधी रोटी; Dec 24 20:30 जादुई पेंसिल; Dec 25 14:00 सपने का महल; Dec 25 20:30 सड़क की बत्ती
+- Scene-setting (line 1 opens "एक दिन..." or names a place and person): Dec 19 19:00 हथेली; Dec 20 14:00 बीरबल के साथ मज़ाक;
+  Dec 20 20:30 रामू लकड़हारा; Dec 21 14:00 ग़रीब किसान; Dec 21 20:30 नदी तैरकर; Dec 22 14:00 अजीब सवाल; Dec 22 20:30 इनाम में
+  ज़मीन; Dec 23 14:00 सी. वी. रमन; Dec 23 20:30 घी का घड़ा; Dec 24 14:00 तमिलनाडु का लड़का
+- Judged by: median % who left in the first 3 s, then median reach. Baseline on 2026-12-19: 39% left, reach 136
+- Keep if at least 15% fewer viewers leave the surprise group (for example 34% against 40%) and its reach is not lower.
+  Score on 2026-12-28, when all are 48 h old
+- Weak spot: three of the six surprise reels run at 09:00 and no scene-setting one does, so compare the 14:00 and 20:30
+  reels on their own too. If the queue moves, follow the story, not the slot
+
+## What we know
+
+- **Reels that keep people past 3 seconds get shown more.** All 7 reels where under a third left in 3 s beat the usual
+  reach (median 343 against 134 for the other 20). Rank correlation with reach: left in 3 s -0.58, % watched +0.63.
+  On 2026-12-16, with 19 reels, this link was near zero, so it is new and may still change. All 7 are also from Dec 15
+  or later, so a growing page could explain part of it (27 reels, 2026-12-19)
+- **The usual reel reaches about 136 accounts.** Three passed 3x that: मैडम 1,070, बिना ढूँढे 1,016, टीचर का इशारा 537. Two of the
+  three are school stories about a teacher doing something unexpected
+- **2 or 4 posts a day made no difference to the usual reel** (median views 145 on Dec 10-11, 154 on Dec 13-17)
+- Instagram's own tips: original reels, 3 minutes or less, search words in the caption and bio, check Account Status
+  ([Instagram, 2023-05-31](https://creators.instagram.com/blog/tips-for-improving-your-reach/?locale=en_US); old)
+
+## Next ideas, best first
+
+1. **More "a teacher or elder does the wrong thing on purpose" stories**, at most two a week (already a writer rule):
+   two of our three hits have this shape | effort: writer
+2. **Give the next hook-first reels the 14:00 and 20:30 slots**, and hold back the older "एक दिन..." ones, if the
+   running test is a keep. 9 of the 12 made reels in those slots on Dec 20-25 open with scene-setting | effort: owner's yes (queue order)
+3. **Re-record only line 1** of the older queued stories as a surprise, if the test is a keep | effort: owner's yes
+   (new voice and render)
+4. **Trial reels** (shown to non-followers first) to test hooks. Needs 200 followers; a monthly limit is reported
+   ([Pepper, 2026-10-29](https://www.pepperagency.com/blog/every-instagram-update-adam-mosseri-has-shared-in-2026---updated-october-2026),
+   second-hand) | effort: owner
+
+## Already tried or ruled out
+
+- Posting more to lift reach per reel: no effect seen either way (above)
+- Re-sharing a reel to Stories for reach: Mosseri says it doesn't help the original (same Pepper page, second-hand)
+- Worrying about scheduling: Mosseri says it doesn't lower reach (same)
+- Share or comment bait: out, Meta demotes it (STRATEGY_NOTES.md)
+
+## Open questions
+
+- Shares show 0 on all 27 reels, next to 181 comments. Real, or is the number not reaching us? Owner: open the मैडम reel >
+  View insights > Shares. If the app shows more than 0, our analytics is wrong
+- Account Status: are we fully eligible for recommendations? Owner: Instagram > Settings > Account Status
+- Is there a current official hashtag limit? Instagram's help page we found says 30; blogs say fewer. Not confirmed
+- How many followers do we have? Below 200, trial reels are closed to us
+
+## Log
+
+- 2026-12-19 (first run) First 3 seconds: our hooks with a built-in contradiction hold viewers, scene-setting ones lose
+  them ("एक दिन बादशाह अकबर बाग़ में टहल रहे थे": 46% left; "बिना ढूँढे चोर पकड़ लिया": 32%). Found no confirmed Instagram ranking
+  change for December 2026; Mosseri's 2026 advice is original, hook early, keep experimenting (Pepper page, second-hand)

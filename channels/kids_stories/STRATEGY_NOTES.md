@@ -68,6 +68,9 @@ content. Facts marked (verify) still need a primary source.
    Marketplace), not 50K subs. Made-for-kids paid promotions have extra rules (verify before any deal).
 
 ## Writer rules from the study (applied automatically)
+- **Instagram test now:** does a surprise in line 1 (both halves of something that doesn't fit) beat a scene-setting line 1
+  ("एक दिन...")? Uses reels already made, so no script has to change; result 2026-12-28. Details: INSTAGRAM_LAB.md (daily
+  `ig-reach` run; it keeps this line current).
 - Instagram AI label `is_ai_generated=true` on every post (live since 2026-12-12; Meta drops unlabelled realistic AI,
   "realistic-sounding audio" included, from recommendations). YouTube stays `synthetic_media: false` (animation is
   exempt, [YouTube](https://support.google.com/youtube/answer/14328491)). (research/2026-12-12.md)
