@@ -3761,7 +3761,7 @@
       "id": "20261210-2034-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-2034-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T20:39:55+00:00",
       "title": "शेख़चिल्ली और डाल की आरी 🪚",
       "topic": "Classic Sheikh Chilli tale: Chilli sits on a branch and saws it on the tree side; a traveller warns he will fall; the branch drops and Chilli lands softly on a haystack; he decides the traveller must know the future and runs after him to ask about his own fortune",
@@ -3784,7 +3784,7 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
+      "slot": "2027-01-16 20:30",
       "posted": {}
     },
     {
