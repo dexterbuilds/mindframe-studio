@@ -3666,7 +3666,7 @@
       "id": "20261210-2014-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-2014-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T20:20:39+00:00",
       "title": "जासूस चिंटू और ग़ायब चाबी 🔑",
       "topic": "Original home mystery (Jasoos Chintu series): Papa's scooter key goes missing; Chintu retraces Papa's steps: he came home with milk packets, the key was in the same hand, then he put the milk in the fridge; the key is found in the fridge next to the milk",
@@ -3690,7 +3690,7 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
+      "slot": "2027-01-16 09:00",
       "posted": {}
     },
     {
@@ -4803,7 +4803,7 @@
       "id": "20261215-0457-kahani",
       "channel": "kids_stories",
       "tag": "video-20261215-0457-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-15T05:02:13+00:00",
       "title": "चावल का एक दाना सोने का कैसे बन गया? ✨",
       "topic": "Retelling of Rabindranath Tagore's poem 'Kripan' (Gitanjali 50, public domain): a poor man going door to door for rice sees the king's golden chariot and hopes for a big gift; instead the king stops and holds out his own hand; the man gives him just one small grain; at night he empties his bag and finds one grain of gold among the rice, and wishes he had given everything. Short-form v2 test slot (09:00): before-after hook, ~35 s, ends with a tell-a-friend line.",
@@ -4844,6 +4844,12 @@
           "at": "2026-12-19T03:30:00+00:00",
           "uploaded": "2026-12-17T03:36:11+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18168976267497511",
+          "url": "https://www.instagram.com/reel/DhHYCQ0h9jl/",
+          "at": "2026-12-19T03:35:54+00:00"
         }
       }
     },
