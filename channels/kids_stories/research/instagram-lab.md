@@ -20,6 +20,12 @@ STRATEGY_NOTES.md. "Reach" = accounts that saw the reel.
 
 ## What we know
 
+- **Baseline moved up in a day: 2026-12-20 it is reach 204, 35% left in 3 s (30 reels, last 10 at 48 h+), against 136 and 39% on
+  Dec 19.** The test baseline above was written on Dec 19; score the test against the median of reels posted at the same
+  time, not against either number alone. Under-a-third-left reels: 5 of 5 above baseline (median reach 725); over 42% left: 0 of 13
+- **The only reel with a share is दरार वाला घड़ा** (1 share, 91% watched, 48 s, reach 524 = 2.6x). Our other 29 reels: 0 shares.
+  So shares are not always 0; a reel people watch to the end is where one appeared (30 reels, 2026-12-20)
+
 - **Reels that keep people past 3 seconds get shown more.** All 7 reels where under a third left in 3 s beat the usual
   reach (median 343 against 134 for the other 20). Rank correlation with reach: left in 3 s -0.58, % watched +0.63.
   On 2026-12-16, with 19 reels, this link was near zero, so it is new and may still change. All 7 are also from Dec 15
@@ -54,8 +60,8 @@ STRATEGY_NOTES.md. "Reach" = accounts that saw the reel.
 
 ## Open questions
 
-- Shares show 0 on all 27 reels, next to 181 comments. Real, or is the number not reaching us? Owner: open the मैडम reel >
-  View insights > Shares. If the app shows more than 0, our analytics is wrong
+- Shares: 1 on 30 reels (दरार वाला घड़ा), next to 184 comments, so the number does reach us. Still worth the owner's look at
+  मैडम > View insights > Shares, to see if the app shows more than we do
 - Account Status: are we fully eligible for recommendations? Owner: Instagram > Settings > Account Status
 - How many followers do we have? Below 200, trial reels are closed to us
 
@@ -65,3 +71,5 @@ STRATEGY_NOTES.md. "Reach" = accounts that saw the reel.
   them ("एक दिन बादशाह अकबर बाग़ में टहल रहे थे": 46% left; "बिना ढूँढे चोर पकड़ लिया": 32%). Found no confirmed Instagram ranking
   change for December 2026; Mosseri's 2026 advice is original, hook early, keep experimenting (Pepper page, second-hand)
 - 2026-12-19 (cloud test run) Hashtags: the 5-per-reel cap is real; our captions carry 3 (`social_max_tags`)
+- 2026-12-20 (Sun, own week only, no web) Test started on queued reels; queue unchanged (6 surprise, 10 scene-setting, first
+  surprise reel posts Dec 21 09:00). Nothing to score yet. Baseline rose to 204; the one share came from the longest-watched reel
