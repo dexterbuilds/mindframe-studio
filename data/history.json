@@ -675,7 +675,7 @@
       "id": "20261209-0623-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0623-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-09T06:43:25+00:00",
       "title": "सोने की कुल्हाड़ी मिली, फिर भी मना क्यों किया? 🪓",
       "topic": "Folk tale: a poor woodcutter drops his axe in the river; the river goddess offers gold and silver axes; he refuses and gets all three",
@@ -714,6 +714,12 @@
           "at": "2026-12-20T15:00:00+00:00",
           "uploaded": "2026-12-18T16:24:49+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18124489882968533",
+          "url": "https://www.instagram.com/reel/DhLME1KzWhq/",
+          "at": "2026-12-20T15:08:41+00:00"
         }
       }
     },
@@ -3891,7 +3897,7 @@
       "id": "20261210-2108-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-2108-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T21:14:05+00:00",
       "title": "साइकिल पर रॉकेट! 🚀",
       "topic": "True story: India's first rocket launch on 21 November 1963 from Thumba, a fishing village near Thiruvananthapuram, Kerala; led by Vikram Sarabhai, with young engineers including A. P. J. Abdul Kalam; rocket parts were carried on bicycles and a bullock cart, and a local church served as the office",
@@ -3915,7 +3921,7 @@
         "#truestory",
         "#kidsstories"
       ],
-      "slot": null,
+      "slot": "2027-01-17 20:30",
       "posted": {}
     },
     {
