@@ -3791,7 +3791,7 @@
       "id": "20261210-2050-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-2050-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T20:57:36+00:00",
       "title": "बुढ़िया का एक सिक्का 🪙",
       "topic": "Folk tale: a king collects gifts to build a well for a drought-hit village; rich merchants give big bags of gold loudly; a poor old woman gives one coin, all she has; the king says hers is the biggest gift, because she gave everything she had",
@@ -3816,7 +3816,7 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
+      "slot": "2027-01-17 09:00",
       "posted": {}
     },
     {
@@ -4890,7 +4890,7 @@
       "id": "20261216-0458-kahani",
       "channel": "kids_stories",
       "tag": "video-20261216-0458-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-16T05:03:32+00:00",
       "title": "एक पेड़, दो मालिक: बीरबल ने रात को ख़बर क्यों भिजवाई? 🥭",
       "topic": "Classic Akbar-Birbal tale (who owns the mango tree): neighbours Kesav and Raghav both claim one mango tree; Birbal says the verdict will come tomorrow; that night he sends word to both houses that thieves are at the tree; Raghav says let them, dinner first; Kesav runs barefoot to save it; Birbal gives the tree to the one who cared. Short-form v2 test slot (09:00): question hook (a puzzle the child solves), a 'your turn' pause before the verdict, ~35 s.",
@@ -4932,6 +4932,12 @@
           "at": "2026-12-20T03:30:00+00:00",
           "uploaded": "2026-12-18T04:06:43+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18207023131379683",
+          "url": "https://www.instagram.com/reel/DhJ81_qzXlM/",
+          "at": "2026-12-20T03:36:04+00:00"
         }
       }
     },
