@@ -622,7 +622,7 @@
       "id": "20261209-0629-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0629-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-09T06:43:17+00:00",
       "title": "सबके पास अंडा, बीरबल ख़ाली हाथ क्यों? 🥚",
       "topic": "Akbar's egg prank at the pond: every courtier comes up with a hidden egg; Birbal crows that they are hens and he is the rooster",
@@ -662,6 +662,12 @@
           "at": "2026-12-20T08:30:00+00:00",
           "uploaded": "2026-12-18T16:24:36+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18106427654537120",
+          "url": "https://www.instagram.com/reel/DhKfVePztxT/",
+          "at": "2026-12-20T08:37:53+00:00"
         }
       }
     },
@@ -933,6 +939,14 @@
           "at": "2026-12-23T08:30:00+00:00",
           "uploaded": "2026-12-18T16:27:57+00:00",
           "scheduled": true
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "p7zD8l-JpMM",
+          "url": "https://youtu.be/p7zD8l-JpMM",
+          "at": "2026-12-23T08:30:00+00:00",
+          "uploaded": "2026-12-20T08:37:58+00:00",
+          "scheduled": true
         }
       }
     },
@@ -970,6 +984,14 @@
           "url": "https://www.facebook.com/reel/1816263152772908",
           "at": "2026-12-23T15:00:00+00:00",
           "uploaded": "2026-12-18T16:28:07+00:00",
+          "scheduled": true
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "xvDb1JpykzA",
+          "url": "https://youtu.be/xvDb1JpykzA",
+          "at": "2026-12-23T15:00:00+00:00",
+          "uploaded": "2026-12-20T08:38:01+00:00",
           "scheduled": true
         }
       }
@@ -1009,6 +1031,14 @@
           "url": "https://www.facebook.com/reel/1584576723766408",
           "at": "2026-12-24T08:30:00+00:00",
           "uploaded": "2026-12-18T16:28:18+00:00",
+          "scheduled": true
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "_nAWe_eGEkg",
+          "url": "https://youtu.be/_nAWe_eGEkg",
+          "at": "2026-12-24T08:30:00+00:00",
+          "uploaded": "2026-12-20T08:38:06+00:00",
           "scheduled": true
         }
       }
@@ -1518,6 +1548,14 @@
           "url": "https://www.facebook.com/reel/1497578502342987",
           "at": "2026-12-24T15:00:00+00:00",
           "uploaded": "2026-12-18T16:28:33+00:00",
+          "scheduled": true
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "MSoLiXpaEzM",
+          "url": "https://youtu.be/MSoLiXpaEzM",
+          "at": "2026-12-24T15:00:00+00:00",
+          "uploaded": "2026-12-20T08:38:09+00:00",
           "scheduled": true
         }
       }
@@ -3823,7 +3861,7 @@
       "id": "20261210-2100-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-2100-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T21:05:49+00:00",
       "title": "आरुणि बना मेड़! 🌧️",
       "topic": "Story from the Mahabharata: in a storm, sage Dhaumya sends his pupil Aruni to save the ashram field; the embankment has broken and mud keeps washing away, so Aruni lies down in the gap himself and holds the water back through the night; at dawn the guru finds him and blesses him, naming him Uddalaka",
@@ -3846,7 +3884,7 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
+      "slot": "2027-01-17 14:00",
       "posted": {}
     },
     {
@@ -5109,7 +5147,16 @@
         "#kidsstories"
       ],
       "slot": "2026-12-24 09:00",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "VVIp2BQcfMw",
+          "url": "https://youtu.be/VVIp2BQcfMw",
+          "at": "2026-12-24T03:30:00+00:00",
+          "uploaded": "2026-12-20T08:38:03+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-1804-kahani",
@@ -5141,7 +5188,16 @@
         "#hindikahani"
       ],
       "slot": "2026-12-25 09:00",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "-b7S9SPRV7M",
+          "url": "https://youtu.be/-b7S9SPRV7M",
+          "at": "2026-12-25T03:30:00+00:00",
+          "uploaded": "2026-12-20T08:38:11+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-1812-kahani",
