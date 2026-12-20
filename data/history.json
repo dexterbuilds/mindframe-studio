@@ -6134,7 +6134,7 @@
       "kind": "compilation",
       "channel": "kids_stories",
       "tag": "video-comp-20261220",
-      "status": "scheduled",
+      "status": "posting",
       "slot": "2026-12-20 11:30",
       "created": "2026-12-19T03:30:53+00:00",
       "title": "12 नई हिंदी कहानियाँ 📚",
@@ -6163,6 +6163,13 @@
           "at": "2026-12-20T06:00:00+00:00",
           "uploaded": "2026-12-19T08:36:47+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "skipped": "longer than 180 s"
+        },
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook video upload: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
         }
       }
     }
