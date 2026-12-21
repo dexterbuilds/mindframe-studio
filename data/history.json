@@ -780,7 +780,7 @@
       "id": "20261209-0612-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0612-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-09T06:43:43+00:00",
       "title": "रोज़ नदी तैरकर स्कूल जाने वाला लड़का कौन था? 🏫",
       "topic": "Lal Bahadur Shastri as a boy swam across the river to school with no money for the boat; later Prime Minister, 'Jai Jawan Jai Kisan'",
@@ -820,6 +820,12 @@
           "at": "2026-12-21T15:00:00+00:00",
           "uploaded": "2026-12-18T16:25:30+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "17960622105291489",
+          "url": "https://www.instagram.com/reel/DhNwnREMGvv/",
+          "at": "2026-12-21T15:06:18+00:00"
         }
       }
     },
@@ -4029,7 +4035,7 @@
       "id": "20261210-2137-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-2137-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T21:42:28+00:00",
       "title": "उड़न सिख की दौड़ 🏃",
       "topic": "True story, running only: Milkha Singh trained hard in the Indian Army; in 1958 he won gold in the 440 yards at the Commonwealth Games, the first individual athletics gold for independent India there; at the 1960 Rome Olympics he came fourth in the 400 m, just behind the medals; he came to be known everywhere as the 'Flying Sikh'",
@@ -4052,7 +4058,7 @@
         "#truestory",
         "#kidsstories"
       ],
-      "slot": null,
+      "slot": "2027-01-18 20:30",
       "posted": {}
     },
     {
