@@ -727,7 +727,7 @@
       "id": "20261209-0634-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0634-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-09T06:43:35+00:00",
       "title": "बीरबल ने पेड़ को गवाह क्यों बुलाया? 🌳",
       "topic": "A farmer's money taken by a cheating merchant; Birbal sends the farmer to call the tree as witness; the merchant gives himself away",
@@ -767,6 +767,12 @@
           "at": "2026-12-21T08:30:00+00:00",
           "uploaded": "2026-12-18T16:25:17+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18040574228851256",
+          "url": "https://www.instagram.com/reel/DhND-V9TwCP/",
+          "at": "2026-12-21T08:36:41+00:00"
         }
       }
     },
@@ -1636,6 +1642,14 @@
           "at": "2026-12-25T08:30:00+00:00",
           "uploaded": "2026-12-18T16:28:44+00:00",
           "scheduled": true
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "U7pvIatG4j4",
+          "url": "https://youtu.be/U7pvIatG4j4",
+          "at": "2026-12-25T08:30:00+00:00",
+          "uploaded": "2026-12-21T08:36:45+00:00",
+          "scheduled": true
         }
       }
     },
@@ -1677,6 +1691,14 @@
           "at": "2026-12-25T15:00:00+00:00",
           "uploaded": "2026-12-18T16:28:55+00:00",
           "scheduled": true
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "mkb6d7a3sCM",
+          "url": "https://youtu.be/mkb6d7a3sCM",
+          "at": "2026-12-25T15:00:00+00:00",
+          "uploaded": "2026-12-21T08:36:47+00:00",
+          "scheduled": true
         }
       }
     },
@@ -1716,6 +1738,14 @@
           "url": "https://www.facebook.com/reel/2596730124155278",
           "at": "2026-12-26T08:30:00+00:00",
           "uploaded": "2026-12-18T16:29:06+00:00",
+          "scheduled": true
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "bdh4dAl_o1g",
+          "url": "https://youtu.be/bdh4dAl_o1g",
+          "at": "2026-12-26T08:30:00+00:00",
+          "uploaded": "2026-12-21T08:36:53+00:00",
           "scheduled": true
         }
       }
@@ -1979,6 +2009,14 @@
           "url": "https://www.facebook.com/reel/1483482309917327",
           "at": "2026-12-26T15:00:00+00:00",
           "uploaded": "2026-12-18T16:29:16+00:00",
+          "scheduled": true
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "G3Sk9CnmCGs",
+          "url": "https://youtu.be/G3Sk9CnmCGs",
+          "at": "2026-12-26T15:00:00+00:00",
+          "uploaded": "2026-12-21T08:36:57+00:00",
           "scheduled": true
         }
       }
@@ -3959,7 +3997,7 @@
       "id": "20261210-2128-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-2128-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T21:34:19+00:00",
       "title": "वणक्कम, नया दोस्त! 👋",
       "topic": "Original school story: Karthik joins Golu's class from Tamil Nadu and speaks little Hindi, so he sits alone; Golu teaches him Hindi words and Karthik teaches Golu Tamil ones (vanakkam = hello, nandri = thank you); they become best friends; message: a new language is a new friend",
@@ -3984,7 +4022,7 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
+      "slot": "2027-01-18 14:00",
       "posted": {}
     },
     {
@@ -5242,7 +5280,16 @@
         "#kidsstories"
       ],
       "slot": "2026-12-26 09:00",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "FAaXvswI97o",
+          "url": "https://youtu.be/FAaXvswI97o",
+          "at": "2026-12-26T03:30:00+00:00",
+          "uploaded": "2026-12-21T08:36:51+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-1818-kahani",
@@ -5273,7 +5320,16 @@
         "#kidsstories"
       ],
       "slot": "2026-12-27 09:00",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "1XGig48WFLk",
+          "url": "https://youtu.be/1XGig48WFLk",
+          "at": "2026-12-27T03:30:00+00:00",
+          "uploaded": "2026-12-21T08:37:00+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-1825-kahani",
