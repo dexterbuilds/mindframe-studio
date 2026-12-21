@@ -73,3 +73,8 @@ STRATEGY_NOTES.md. "Reach" = accounts that saw the reel.
 - 2026-12-19 (cloud test run) Hashtags: the 5-per-reel cap is real; our captions carry 3 (`social_max_tags`)
 - 2026-12-20 (Sun, own week only, no web) Test started on queued reels; queue unchanged (6 surprise, 10 scene-setting, first
   surprise reel posts Dec 21 09:00). Nothing to score yet. Baseline rose to 204; the one share came from the longest-watched reel
+- 2026-12-21 (Mon, Instagram announcements) Searched for a December 2026 ranking change: none confirmed. Only second-hand blogs
+  (SocialPilot, Keywords Everywhere; no date or Mosseri post opened), so nothing used. "Your Algorithm" topic control is the
+  newest item found (blogs, not opened). Test not scoreable: 1 surprise reel posted (Dec 21 09:00: reach 120, 39% left, under 48 h).
+  Baseline now reach 282, 34% left (10 reels at 48 h+); hits so far 3 of 33. Queue changed: surprise reels also at Dec 24 09:00,
+  Dec 25 09:00, Dec 26 09:00; next 09:00 reels are the clean surprise group. `git pull` failed (detached HEAD), data was 1 h old
