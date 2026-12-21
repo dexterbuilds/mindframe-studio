@@ -3928,7 +3928,7 @@
       "id": "20261210-2116-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-2116-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T21:25:04+00:00",
       "title": "जूतों में दूसरे देश की मिट्टी! 👞",
       "topic": "Classic Akbar-Birbal tale: in a moment of anger Akbar tells Birbal never to set foot on his land again; next day Birbal walks into court; he has filled his shoes with soil from a neighbouring kingdom, so he is standing on foreign land; Akbar laughs and the quarrel ends",
@@ -3952,7 +3952,7 @@
         "#funnystory",
         "#kidsstories"
       ],
-      "slot": null,
+      "slot": "2027-01-18 09:00",
       "posted": {}
     },
     {
@@ -4989,7 +4989,7 @@
       "id": "20261217-0459-kahani",
       "channel": "kids_stories",
       "tag": "video-20261217-0459-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-17T05:04:28+00:00",
       "title": "राजा भूखे रहे, तो रमैया को सज़ा क्यों? 🍽️",
       "topic": "Classic Tenali Raman tale (the 'unlucky' face), told gently: in Vijayanagara people said whoever saw Ramaiya's face first in the morning got no food all day; King Krishnadevaraya tested it, saw Ramaiya first, was so busy he could not eat, and ordered a harsh punishment; Tenali whispered to Ramaiya, who told the king: my face cost you a meal, your face cost me a punishment; the king saw his mistake and let him go. Short-form v2 test slot (09:00): cold-open hook, 'your turn' pause before the answer, ~35 s.",
@@ -5031,6 +5031,12 @@
           "at": "2026-12-21T03:30:00+00:00",
           "uploaded": "2026-12-18T16:25:03+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18204323353384469",
+          "url": "https://www.instagram.com/reel/DhMohM-Awwo/",
+          "at": "2026-12-21T04:36:09+00:00"
         }
       }
     },
