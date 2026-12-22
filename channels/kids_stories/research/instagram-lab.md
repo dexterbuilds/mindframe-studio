@@ -78,3 +78,10 @@ STRATEGY_NOTES.md. "Reach" = accounts that saw the reel.
   newest item found (blogs, not opened). Test not scoreable: 1 surprise reel posted (Dec 21 09:00: reach 120, 39% left, under 48 h).
   Baseline now reach 282, 34% left (10 reels at 48 h+); hits so far 3 of 33. Queue changed: surprise reels also at Dec 24 09:00,
   Dec 25 09:00, Dec 26 09:00; next 09:00 reels are the clean surprise group. `git pull` failed (detached HEAD), data was 1 h old
+- 2026-12-22 (Tue, hooks and first 3 s) Test not scoreable: 2 surprise reels posted (Dec 21 09:00 reach 126, 40% left; Dec 22 09:00
+  reach 34, 44% left, hours old), none at 48 h with 5 needed. Baseline now reach 276, 37% left (10 reels at 48 h+); hits 3 of 36.
+  Still true: under-a-third-left reels 5 of 5 above baseline (median 731), over 42% left 0 of 15. Web: Instagram is reported to be
+  adding a "skip rate" (share leaving in 3 s) to Insights, same thing we track; Meta still lists it as in development per a vendor
+  page (Metricool, snippet only, page not opened). No Instagram or Meta page found with a hook rule or benchmark; the "60% hold"
+  figures come from vendor blogs with no sample (Opus Pro, IShort), not used. exchange4media was blocked by the session network.
+  Nothing new to act on
