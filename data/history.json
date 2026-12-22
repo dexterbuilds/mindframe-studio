@@ -833,7 +833,7 @@
       "id": "20261209-0631-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0631-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-09T06:43:56+00:00",
       "title": "सच और झूठ में बस चार उँगली का फ़र्क कैसे? 👁️",
       "topic": "Akbar asks the difference between truth and lies; Birbal puts four fingers between eye and ear: what you see vs what you only hear",
@@ -873,6 +873,12 @@
           "at": "2026-12-22T08:30:00+00:00",
           "uploaded": "2026-12-19T08:36:52+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18459711610135652",
+          "url": "https://www.instagram.com/reel/DhPo3BmPGf1/",
+          "at": "2026-12-22T08:36:52+00:00"
         }
       }
     },
@@ -2207,6 +2213,14 @@
           "at": "2026-12-27T08:30:00+00:00",
           "uploaded": "2026-12-18T16:29:27+00:00",
           "scheduled": true
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "UuYHCxcu4P8",
+          "url": "https://youtu.be/UuYHCxcu4P8",
+          "at": "2026-12-27T08:30:00+00:00",
+          "uploaded": "2026-12-22T08:36:58+00:00",
+          "scheduled": true
         }
       }
     },
@@ -2246,6 +2260,14 @@
           "url": "https://www.facebook.com/reel/1187402527310467",
           "at": "2026-12-27T15:00:00+00:00",
           "uploaded": "2026-12-18T16:29:37+00:00",
+          "scheduled": true
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "F77Pl4s3yu0",
+          "url": "https://youtu.be/F77Pl4s3yu0",
+          "at": "2026-12-27T15:00:00+00:00",
+          "uploaded": "2026-12-22T08:37:02+00:00",
           "scheduled": true
         }
       }
@@ -2288,6 +2310,14 @@
           "at": "2026-12-28T08:30:00+00:00",
           "uploaded": "2026-12-18T16:30:27+00:00",
           "scheduled": true
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "Ly6cxEgF9sw",
+          "url": "https://youtu.be/Ly6cxEgF9sw",
+          "at": "2026-12-28T08:30:00+00:00",
+          "uploaded": "2026-12-22T08:37:12+00:00",
+          "scheduled": true
         }
       }
     },
@@ -2325,6 +2355,14 @@
         "facebook": {
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "sIggoJQ94bI",
+          "url": "https://youtu.be/sIggoJQ94bI",
+          "at": "2026-12-28T15:00:00+00:00",
+          "uploaded": "2026-12-22T08:37:18+00:00",
+          "scheduled": true
         }
       }
     },
@@ -4096,7 +4134,7 @@
       "id": "20261210-2153-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-2153-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T21:58:49+00:00",
       "title": "नए साल का एक छोटा वादा 🎆",
       "topic": "New Year special, original home story: on New Year's Eve the family each make a promise; Golu lists huge ones (read a hundred books, become cricket captain, wake at five); Dadaji asks how many of last year's he kept, then suggests one small promise he can keep every day: read one page before bed; Golu chooses it; message: small promises kept beat big ones forgotten",
@@ -4121,7 +4159,7 @@
         "#newyearresolution",
         "#kidsstories"
       ],
-      "slot": null,
+      "slot": "2027-01-19 14:00",
       "posted": {}
     },
     {
@@ -5374,7 +5412,16 @@
         "#kidsstories"
       ],
       "slot": "2026-12-28 09:00",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "ApclJAAaG4U",
+          "url": "https://youtu.be/ApclJAAaG4U",
+          "at": "2026-12-28T03:30:00+00:00",
+          "uploaded": "2026-12-22T08:37:06+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-1832-kahani",
@@ -5407,7 +5454,16 @@
         "#kidsstories"
       ],
       "slot": "2026-12-29 09:00",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "Aqnftg5bIH8",
+          "url": "https://youtu.be/Aqnftg5bIH8",
+          "at": "2026-12-29T03:30:00+00:00",
+          "uploaded": "2026-12-22T08:37:22+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-1840-kahani",
