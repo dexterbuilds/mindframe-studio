@@ -4065,7 +4065,7 @@
       "id": "20261210-2145-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-2145-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T21:50:09+00:00",
       "title": "प्याज़ रुलाता क्यों है? 🧅",
       "topic": "Original home story with a science answer: Golu sees Mummy crying while cutting onions and thinks she is sad; she explains that cutting an onion breaks its tiny cells and lets out a gas that stings the eyes, so the eyes make tears to wash it away; tips: a chilled onion and a sharp knife (grown-ups only) mean fewer tears",
@@ -4089,7 +4089,7 @@
         "#science",
         "#kidsstories"
       ],
-      "slot": null,
+      "slot": "2027-01-19 09:00",
       "posted": {}
     },
     {
@@ -5088,7 +5088,7 @@
       "id": "20261218-0421-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-0421-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-18T04:25:38+00:00",
       "title": "स्कूल नहीं गई, फिर गणित की जादूगर कैसे बनी? 🧮",
       "topic": "True story for National Mathematics Day (22 Dec): Shakuntala Devi, born 1929 in Bangalore; her father, a circus performer, found she could remember numbers while teaching her a card trick when she was about three; she had no formal schooling; on 18 June 1980 at Imperial College London she multiplied two thirteen-digit numbers picked by a computer in 28 seconds, a feat in the Guinness Book of Records (1982); called the 'human computer'. Narrator only, no invented quotes. Short-form v2 test slot (09:00): one-person hook, 'your turn' pause before the answer, ~35 s.",
@@ -5130,6 +5130,12 @@
           "at": "2026-12-22T03:30:00+00:00",
           "uploaded": "2026-12-19T08:36:49+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18142687198652322",
+          "url": "https://www.instagram.com/reel/DhPGgCGxElb/",
+          "at": "2026-12-22T03:36:39+00:00"
         }
       }
     },
