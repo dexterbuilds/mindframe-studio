@@ -85,3 +85,10 @@ STRATEGY_NOTES.md. "Reach" = accounts that saw the reel.
   page (Metricool, snippet only, page not opened). No Instagram or Meta page found with a hook rule or benchmark; the "60% hold"
   figures come from vendor blogs with no sample (Opus Pro, IShort), not used. exchange4media was blocked by the session network.
   Nothing new to act on
+- 2026-12-23 (Wed, what keeps people watching) Test not scoreable: 1 of 3 posted surprise reels is 48 h old (Dec 21 09:00: reach 126, 40% left);
+  Dec 22 09:00 reach 100, 43% left; Dec 23 09:00 reach 120, 27% left (hours old). Baseline now reach 210, 38% left (10 reels at 48 h+);
+  hits 4 of 39; under-a-third-left reels 5 of 6 above baseline (median reach 634), over 42% left 2 of 16. Still no reel past 1 share.
+  Web: searches only returned vendor blogs (SocialPilot, Opus, Socialinsider, Metricool) that disagree on ideal length (7-15 s, 15-30 s,
+  45-60 s) and give no sample; the one useful page (Social Media Today, watch time vs completion) could not be opened, the network
+  blocks that host. Nothing used. Own data: the 47 s, 90%-watched reel (दरार वाला घड़ा) is the only one with a share, so a longer story
+  is fine when people stay. Nothing new to act on. Owner: allow www.socialmediatoday.com in the session network settings if you want it read
