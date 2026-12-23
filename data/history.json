@@ -2939,6 +2939,14 @@
         "facebook": {
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "B2Q0ACPypE0",
+          "url": "https://youtu.be/B2Q0ACPypE0",
+          "at": "2027-01-04T08:30:00+00:00",
+          "uploaded": "2026-12-23T19:03:19+00:00",
+          "scheduled": true
         }
       }
     },
@@ -2974,6 +2982,14 @@
         "facebook": {
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "O8W0tsTUfdE",
+          "url": "https://youtu.be/O8W0tsTUfdE",
+          "at": "2027-01-04T15:00:00+00:00",
+          "uploaded": "2026-12-23T19:04:15+00:00",
+          "scheduled": true
         }
       }
     },
@@ -3010,6 +3026,14 @@
         "facebook": {
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "WITt-yeam58",
+          "url": "https://youtu.be/WITt-yeam58",
+          "at": "2027-01-05T08:30:00+00:00",
+          "uploaded": "2026-12-23T19:06:48+00:00",
+          "scheduled": true
         }
       }
     },
@@ -3046,6 +3070,14 @@
         "facebook": {
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "OcrnVqfwL_w",
+          "url": "https://youtu.be/OcrnVqfwL_w",
+          "at": "2027-01-05T15:00:00+00:00",
+          "uploaded": "2026-12-23T19:08:23+00:00",
+          "scheduled": true
         }
       }
     },
@@ -5836,7 +5868,16 @@
         "#kidsstories"
       ],
       "slot": "2027-01-04 09:00",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "Nzyqe1gz8EA",
+          "url": "https://youtu.be/Nzyqe1gz8EA",
+          "at": "2027-01-04T03:30:00+00:00",
+          "uploaded": "2026-12-23T19:02:14+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-1924-kahani",
@@ -5899,7 +5940,16 @@
         "#kidsstories"
       ],
       "slot": "2027-01-05 09:00",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "WmYopE5YTbo",
+          "url": "https://youtu.be/WmYopE5YTbo",
+          "at": "2027-01-05T03:30:00+00:00",
+          "uploaded": "2026-12-23T19:05:33+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-1938-kahani",
