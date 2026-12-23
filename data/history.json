@@ -4634,7 +4634,16 @@
         "#hindikahani"
       ],
       "slot": "2027-01-20 09:00",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "yRR84TyK6jM",
+          "url": "https://youtu.be/yRR84TyK6jM",
+          "at": "2027-01-20T03:30:00+00:00",
+          "uploaded": "2026-12-23T20:20:26+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261210-2218-kahani",
@@ -4666,7 +4675,16 @@
         "#kidsstories"
       ],
       "slot": "2027-01-20 14:00",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "NaAjHHjfmAU",
+          "url": "https://youtu.be/NaAjHHjfmAU",
+          "at": "2027-01-20T08:30:00+00:00",
+          "uploaded": "2026-12-23T20:21:48+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261210-2228-kahani",
@@ -4738,7 +4756,16 @@
         "#kidsstories"
       ],
       "slot": "2027-01-20 20:30",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "85T9WNJR5Ao",
+          "url": "https://youtu.be/85T9WNJR5Ao",
+          "at": "2027-01-20T15:00:00+00:00",
+          "uploaded": "2026-12-23T20:23:38+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261210-2254-kahani",
