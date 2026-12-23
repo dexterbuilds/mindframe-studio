@@ -2639,6 +2639,14 @@
         "facebook": {
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "4Vm4oJX_72U",
+          "url": "https://youtu.be/4Vm4oJX_72U",
+          "at": "2027-01-19T08:30:00+00:00",
+          "uploaded": "2026-12-23T20:17:59+00:00",
+          "scheduled": true
         }
       }
     },
@@ -4385,7 +4393,16 @@
         "#kidsstories"
       ],
       "slot": "2027-01-18 09:00",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "zIu5VLPQnO8",
+          "url": "https://youtu.be/zIu5VLPQnO8",
+          "at": "2027-01-18T03:30:00+00:00",
+          "uploaded": "2026-12-23T20:14:10+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261210-2128-kahani",
@@ -4417,7 +4434,16 @@
         "#hindikahani"
       ],
       "slot": "2027-01-18 14:00",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "tl4NdzNrTXc",
+          "url": "https://youtu.be/tl4NdzNrTXc",
+          "at": "2027-01-18T08:30:00+00:00",
+          "uploaded": "2026-12-23T20:15:16+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261210-2137-kahani",
@@ -4447,7 +4473,16 @@
         "#kidsstories"
       ],
       "slot": "2027-01-18 20:30",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "AEZ7KcW8TtY",
+          "url": "https://youtu.be/AEZ7KcW8TtY",
+          "at": "2027-01-18T15:00:00+00:00",
+          "uploaded": "2026-12-23T20:16:11+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261210-2145-kahani",
@@ -4478,7 +4513,16 @@
         "#kidsstories"
       ],
       "slot": "2027-01-19 09:00",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "Eg6rew9x0xI",
+          "url": "https://youtu.be/Eg6rew9x0xI",
+          "at": "2027-01-19T03:30:00+00:00",
+          "uploaded": "2026-12-23T20:17:06+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261210-2153-kahani",
@@ -4550,7 +4594,16 @@
         "#kidsstories"
       ],
       "slot": "2027-01-19 20:30",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "fdFMXOW4ubk",
+          "url": "https://youtu.be/fdFMXOW4ubk",
+          "at": "2027-01-19T15:00:00+00:00",
+          "uploaded": "2026-12-23T20:19:09+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261210-2210-kahani",
