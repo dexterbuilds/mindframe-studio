@@ -4203,7 +4203,7 @@
       "id": "20261210-2210-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-2210-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T22:16:08+00:00",
       "title": "टिफ़िन वाला दोस्त 🍱",
       "topic": "Original school story: Golu notices classmate Raju never brings a tiffin and always says he is not hungry; without making a fuss, Golu asks Mummy to pack a little extra and shares it as if it is too much for him; Raju later shares a guava from his village; message: share quietly, without making anyone feel small",
@@ -4227,7 +4227,7 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
+      "slot": "2027-01-20 09:00",
       "posted": {}
     },
     {
@@ -5187,7 +5187,7 @@
       "id": "20261218-1749-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-1749-kahani",
-      "status": "scheduled",
+      "status": "posting",
       "created": "2026-12-18T17:54:40+00:00",
       "title": "आधी रोटी फेंकने वाला बबलू खेत में चुप क्यों हो गया? 🌾",
       "topic": "Original village story for Kisan Diwas (National Farmers' Day, 23 Dec): city boy Bablu always leaves half his roti; in the winter holidays his grandfather takes him to the wheat field at dawn and waters the young green shoots; Bablu asks why he waters grass; it is wheat, his roti, and it takes about four months from sowing to harvest; Bablu never wastes roti again. Short-form v2 test slot (09:00): time-gap hook (one moment to throw, months to grow), ~35 s.",
@@ -5220,6 +5220,16 @@
           "at": "2026-12-23T03:30:00+00:00",
           "uploaded": "2026-12-19T08:36:58+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18151521751585409",
+          "url": "https://www.instagram.com/reel/DhRrYxwBoz6/",
+          "at": "2026-12-23T03:37:34+00:00"
+        },
+        "facebook": {
+          "tries": 0,
+          "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
         }
       }
     },
