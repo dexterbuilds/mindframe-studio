@@ -990,7 +990,7 @@
       "id": "20261209-0609-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0609-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-09T06:44:20+00:00",
       "title": "शेख़चिल्ली का घी से भरा घड़ा क्यों टूटा? 🏺",
       "topic": "Sheikh Chilli carries a pot of ghee, daydreams of getting rich, shakes his head and breaks the pot",
@@ -1029,6 +1029,12 @@
           "at": "2026-12-23T15:00:00+00:00",
           "uploaded": "2026-12-20T08:38:01+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18022705649745309",
+          "url": "https://www.instagram.com/reel/DhS6M8ntxFT/",
+          "at": "2026-12-23T15:06:41+00:00"
         }
       }
     },
@@ -4304,7 +4310,7 @@
       "id": "20261210-2228-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-2228-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T22:34:04+00:00",
       "title": "मीना की गुल्लक 🐷",
       "topic": "Original home story: Meena wants to buy Dadi a warm shawl for her birthday; she drops one coin a day into her piggy bank, skipping toffees; by Dadi's birthday the small coins add up to enough; Dadi wears the shawl every winter day; message: small savings add up",
@@ -4329,14 +4335,14 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
+      "slot": "2027-01-09 14:00",
       "posted": {}
     },
     {
       "id": "20261210-2246-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-2246-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T22:51:29+00:00",
       "title": "दूध का हौज़, पानी से भरा! 🥛",
       "topic": "Classic Akbar-Birbal tale: to test the people, Akbar has an empty tank built and orders every household to pour in one pot of milk at night; each person thinks one pot of water among so much milk will never be noticed; in the morning the tank is full of water; Birbal explains that everyone thought the same thing",
@@ -4360,7 +4366,7 @@
         "#moralstory",
         "#kidsstories"
       ],
-      "slot": null,
+      "slot": "2027-01-20 20:30",
       "posted": {}
     },
     {
