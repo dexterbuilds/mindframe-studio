@@ -24,9 +24,9 @@
     <dict><key>Hour</key><integer>20</integer><key>Minute</key><integer>35</integer></dict>
     <dict><key>Hour</key><integer>21</integer><key>Minute</key><integer>5</integer></dict>
     <dict><key>Hour</key><integer>21</integer><key>Minute</key><integer>35</integer></dict>
-    <!-- 2026-12-19 changeover: that day keeps its already-scheduled 19:00 video (Instagram posts then) -->
-    <dict><key>Month</key><integer>12</integer><key>Day</key><integer>19</integer><key>Hour</key><integer>19</integer><key>Minute</key><integer>5</integer></dict>
-    <dict><key>Month</key><integer>12</integer><key>Day</key><integer>19</integer><key>Hour</key><integer>19</integer><key>Minute</key><integer>35</integer></dict>
+    <!-- 2026-12-24: the Christmas story has an extra 19:00 slot (Instagram posts then) -->
+    <dict><key>Month</key><integer>12</integer><key>Day</key><integer>24</integer><key>Hour</key><integer>19</integer><key>Minute</key><integer>5</integer></dict>
+    <dict><key>Month</key><integer>12</integer><key>Day</key><integer>24</integer><key>Hour</key><integer>19</integer><key>Minute</key><integer>35</integer></dict>
   </array>
   <key>StandardOutPath</key><string>/tmp/kahaanipitara-post.log</string>
   <key>StandardErrorPath</key><string>/tmp/kahaanipitara-post.log</string>

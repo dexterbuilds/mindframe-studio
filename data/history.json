@@ -2626,7 +2626,7 @@
         "#truestory",
         "#kidsstories"
       ],
-      "slot": "2026-12-31 20:30",
+      "slot": "2027-01-19 14:00",
       "posted": {
         "facebook": {
           "tries": 0,
@@ -3469,7 +3469,7 @@
       "id": "20261210-1813-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1813-kahani",
-      "status": "scheduled",
+      "status": "queued",
       "created": "2026-12-10T18:20:39+00:00",
       "title": "चार मूर्ख, कौन-कौन? 🤪",
       "topic": "Classic Akbar-Birbal tale (retold without animals): Akbar asks Birbal to bring four fools; the first sits in a cart carrying his load on his own head so the cart won't feel heavy; the second searches for a coin under a lamp although he lost it in a dark lane, because there is light here; the third is the emperor for asking, the fourth Birbal for looking",
@@ -3494,7 +3494,6 @@
         "#funnystory",
         "#kidsstories"
       ],
-      "slot": "2027-01-12 20:30",
       "posted": {
         "facebook": {
           "tries": 0,
@@ -3573,7 +3572,7 @@
       "id": "20261210-1840-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1840-kahani",
-      "status": "scheduled",
+      "status": "queued",
       "created": "2026-12-10T18:47:54+00:00",
       "title": "बिजली जैसी चाल! ♟️",
       "topic": "True story: Viswanathan Anand learned chess from his mother at about six; he played so fast he was called the 'Lightning Kid'; in 1988 he became India's first Grandmaster; he went on to be world chess champion five times (2000, 2007, 2008, 2010, 2012)",
@@ -3597,7 +3596,6 @@
         "#truestory",
         "#kidsstories"
       ],
-      "slot": "2027-01-13 20:30",
       "posted": {
         "facebook": {
           "tries": 0,
@@ -4209,7 +4207,7 @@
         "#newyearresolution",
         "#kidsstories"
       ],
-      "slot": "2027-01-19 14:00",
+      "slot": "2026-12-31 20:30",
       "posted": {}
     },
     {
@@ -4685,7 +4683,7 @@
       "id": "20261211-0548-kahani",
       "channel": "kids_stories",
       "tag": "video-20261211-0548-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-11T05:55:42+00:00",
       "title": "गोलू की पहली लोहड़ी! 🔥",
       "topic": "Lohri special, original home story: neighbour Simran invites Golu to her family's Lohri; he has never seen it; at the bonfire her grandfather Bauji explains Lohri celebrates the end of the coldest days and the new harvest; everyone offers til, peanuts, rewri and popcorn to the fire and sings; Golu runs too close and Bauji gently keeps him back; Simran shares rewri and they dance; Golu decides to share it with his class; message: the real warmth of a festival is sharing",
@@ -4710,14 +4708,14 @@
         "#festival",
         "#kidsstories"
       ],
-      "slot": null,
+      "slot": "2027-01-12 20:30",
       "posted": {}
     },
     {
       "id": "20261211-0558-kahani",
       "channel": "kids_stories",
       "tag": "video-20261211-0558-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-11T06:04:31+00:00",
       "title": "सबसे ऊँची पतंग! 🪁",
       "topic": "Makar Sankranti & Pongal special, original home story: flying kites on the roof with Dadaji, Golu thinks the string holds his kite back and wants to cut it; just then a neighbour's kite string snaps and the kite does not rise, it wobbles away; Dadaji explains the string holding the kite against the wind is what lets it climb, and that they use plain thread, not glass manjha, which hurts birds; Didi brings til-gud: eat til-gud, speak sweetly; kites in some places, til-gud in others, Pongal in Tamil Nadu; message: family is the string that helps us fly higher",
@@ -4742,7 +4740,7 @@
         "#kitefestival",
         "#kidsstories"
       ],
-      "slot": null,
+      "slot": "2027-01-13 20:30",
       "posted": {}
     },
     {

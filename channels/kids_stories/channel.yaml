@@ -112,6 +112,10 @@ platforms:
     ai_label: true             # owner, 2026-12-12: label every reel "AI info" (realistic AI voice; Meta rule of 2 Dec 2026)
     cover_ms: 1000             # grid cover = the frame at 1.0 s, when the hook question card is on screen (frame 0 has none);
                                # owner OK 2026-12-18, research/2026-12-18.md
+  facebook:
+    enabled: false             # paused 2026-12-23: Meta has refused every new video on this Page since ~2026-12-19 ("We limit
+                               # how often you can post"), and Post retried on every run. Reels already scheduled still go
+                               # out. Remove this once Business Suite accepts a video again.
 
 voice:
   # Indian voices only. Owner, 2026-12-09: "Use varun for male voice narration" (the Varun sample they heard).
