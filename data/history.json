@@ -3114,6 +3114,14 @@
         "facebook": {
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "TSO99ZXfsMQ",
+          "url": "https://youtu.be/TSO99ZXfsMQ",
+          "at": "2027-01-06T08:30:00+00:00",
+          "uploaded": "2026-12-23T19:10:53+00:00",
+          "scheduled": true
         }
       }
     },
@@ -3151,6 +3159,14 @@
         "facebook": {
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "QwfF_groTps",
+          "url": "https://youtu.be/QwfF_groTps",
+          "at": "2027-01-06T15:00:00+00:00",
+          "uploaded": "2026-12-23T19:12:37+00:00",
+          "scheduled": true
         }
       },
       "restored": "2026-12-13: not a duplicate (1544 = wells wedding, 1853 = J. C. Bose plants); owner approved putting it back"
@@ -3188,6 +3204,14 @@
         "facebook": {
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "5OY0TYl7f7Q",
+          "url": "https://youtu.be/5OY0TYl7f7Q",
+          "at": "2027-01-07T08:30:00+00:00",
+          "uploaded": "2026-12-23T19:15:10+00:00",
+          "scheduled": true
         }
       }
     },
@@ -3224,6 +3248,14 @@
         "facebook": {
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "x-N1KQ-RSU4",
+          "url": "https://youtu.be/x-N1KQ-RSU4",
+          "at": "2027-01-07T15:00:00+00:00",
+          "uploaded": "2026-12-23T19:16:59+00:00",
+          "scheduled": true
         }
       }
     },
@@ -6045,7 +6077,16 @@
         "#kidsstories"
       ],
       "slot": "2027-01-06 09:00",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "6JJCUduEkfk",
+          "url": "https://youtu.be/6JJCUduEkfk",
+          "at": "2027-01-06T03:30:00+00:00",
+          "uploaded": "2026-12-23T19:09:19+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-2121-kahani",
@@ -6139,7 +6180,16 @@
         "#hindikahani"
       ],
       "slot": "2027-01-07 09:00",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "wY80x0AhrNw",
+          "url": "https://youtu.be/wY80x0AhrNw",
+          "at": "2027-01-07T03:30:00+00:00",
+          "uploaded": "2026-12-23T19:14:02+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-2145-kahani",
