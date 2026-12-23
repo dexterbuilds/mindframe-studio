@@ -2721,6 +2721,14 @@
         "facebook": {
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "5nDeneMsYig",
+          "url": "https://youtu.be/5nDeneMsYig",
+          "at": "2027-01-01T15:00:00+00:00",
+          "uploaded": "2026-12-23T18:43:08+00:00",
+          "scheduled": true
         }
       }
     },
@@ -2757,6 +2765,14 @@
         "facebook": {
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "JYfsRRZI6RQ",
+          "url": "https://youtu.be/JYfsRRZI6RQ",
+          "at": "2027-01-02T08:30:00+00:00",
+          "uploaded": "2026-12-23T18:48:44+00:00",
+          "scheduled": true
         }
       }
     },
@@ -2792,6 +2808,14 @@
         "facebook": {
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "HCZhAHmT_MQ",
+          "url": "https://youtu.be/HCZhAHmT_MQ",
+          "at": "2027-01-02T15:00:00+00:00",
+          "uploaded": "2026-12-23T18:50:20+00:00",
+          "scheduled": true
         }
       }
     },
@@ -5713,7 +5737,16 @@
         "#kidsstories"
       ],
       "slot": "2027-01-02 09:00",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "owxJqCXzCOw",
+          "url": "https://youtu.be/owxJqCXzCOw",
+          "at": "2027-01-02T03:30:00+00:00",
+          "uploaded": "2026-12-23T18:45:10+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-1909-kahani",
