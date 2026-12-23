@@ -2853,6 +2853,14 @@
         "facebook": {
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "w5rKwqoHA10",
+          "url": "https://youtu.be/w5rKwqoHA10",
+          "at": "2027-01-03T08:30:00+00:00",
+          "uploaded": "2026-12-23T18:59:32+00:00",
+          "scheduled": true
         }
       }
     },
@@ -2887,6 +2895,14 @@
         "facebook": {
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "EMzwHaqoGz0",
+          "url": "https://youtu.be/EMzwHaqoGz0",
+          "at": "2027-01-03T15:00:00+00:00",
+          "uploaded": "2026-12-23T19:01:18+00:00",
+          "scheduled": true
         }
       }
     },
@@ -5779,7 +5795,16 @@
         "#hindikahani"
       ],
       "slot": "2027-01-03 09:00",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "SynHhjDvBes",
+          "url": "https://youtu.be/SynHhjDvBes",
+          "at": "2027-01-03T03:30:00+00:00",
+          "uploaded": "2026-12-23T18:54:51+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-1916-kahani",
