@@ -3836,6 +3836,14 @@
         "facebook": {
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "OevfcZifZos",
+          "url": "https://youtu.be/OevfcZifZos",
+          "at": "2027-01-14T03:30:00+00:00",
+          "uploaded": "2026-12-23T19:53:22+00:00",
+          "scheduled": true
         }
       },
       "restored": "2026-12-13: not a duplicate (1544 = wells wedding, 1853 = J. C. Bose plants); owner approved putting it back"
@@ -3874,6 +3882,14 @@
         "facebook": {
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "naIfD8OsdxM",
+          "url": "https://youtu.be/naIfD8OsdxM",
+          "at": "2027-01-14T08:30:00+00:00",
+          "uploaded": "2026-12-23T19:55:09+00:00",
+          "scheduled": true
         }
       }
     },
@@ -3910,6 +3926,14 @@
         "facebook": {
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "qRKnfaMcn_U",
+          "url": "https://youtu.be/qRKnfaMcn_U",
+          "at": "2027-01-14T15:00:00+00:00",
+          "uploaded": "2026-12-23T19:57:31+00:00",
+          "scheduled": true
         }
       }
     },
@@ -3946,6 +3970,14 @@
         "facebook": {
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "97gXMqX-Twk",
+          "url": "https://youtu.be/97gXMqX-Twk",
+          "at": "2027-01-15T03:30:00+00:00",
+          "uploaded": "2026-12-23T20:00:55+00:00",
+          "scheduled": true
         }
       }
     },
@@ -3983,6 +4015,14 @@
         "facebook": {
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "rkwx1EqYRUU",
+          "url": "https://youtu.be/rkwx1EqYRUU",
+          "at": "2027-01-15T08:30:00+00:00",
+          "uploaded": "2026-12-23T20:02:30+00:00",
+          "scheduled": true
         }
       }
     },
@@ -4019,6 +4059,14 @@
         "facebook": {
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "i0a5LyTGAfQ",
+          "url": "https://youtu.be/i0a5LyTGAfQ",
+          "at": "2027-01-15T15:00:00+00:00",
+          "uploaded": "2026-12-23T20:04:38+00:00",
+          "scheduled": true
         }
       }
     },
