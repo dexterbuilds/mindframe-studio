@@ -938,7 +938,7 @@
       "id": "20261209-0620-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0620-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-09T06:44:13+00:00",
       "title": "समुद्र नीला क्यों है? 🌊",
       "topic": "C.V. Raman on a 1921 ship voyage wondered why the sea is blue; discovered the Raman effect (28 Feb 1928, National Science Day); Nobel Prize 1930",
@@ -977,6 +977,12 @@
           "at": "2026-12-23T08:30:00+00:00",
           "uploaded": "2026-12-20T08:37:58+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18125128750957580",
+          "url": "https://www.instagram.com/reel/DhSNkXbKlAD/",
+          "at": "2026-12-23T08:36:43+00:00"
         }
       }
     },
@@ -2406,6 +2412,14 @@
         "facebook": {
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "Th3yUYzUb4g",
+          "url": "https://youtu.be/Th3yUYzUb4g",
+          "at": "2026-12-29T08:30:00+00:00",
+          "uploaded": "2026-12-23T08:36:47+00:00",
+          "scheduled": true
         }
       }
     },
@@ -2442,6 +2456,14 @@
         "facebook": {
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "kRJzNFFiDQs",
+          "url": "https://youtu.be/kRJzNFFiDQs",
+          "at": "2026-12-29T15:00:00+00:00",
+          "uploaded": "2026-12-23T08:36:51+00:00",
+          "scheduled": true
         }
       }
     },
@@ -2479,6 +2501,14 @@
         "facebook": {
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "3oiXeJgQi9w",
+          "url": "https://youtu.be/3oiXeJgQi9w",
+          "at": "2026-12-30T08:30:00+00:00",
+          "uploaded": "2026-12-23T08:36:58+00:00",
+          "scheduled": true
         }
       }
     },
@@ -2515,6 +2545,14 @@
         "facebook": {
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "MeUh4NHi4qs",
+          "url": "https://youtu.be/MeUh4NHi4qs",
+          "at": "2026-12-30T15:00:00+00:00",
+          "uploaded": "2026-12-23T08:37:01+00:00",
+          "scheduled": true
         }
       }
     },
@@ -4234,7 +4272,7 @@
       "id": "20261210-2218-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-2218-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T22:25:59+00:00",
       "title": "धरती का बीच कहाँ है? 🌍",
       "topic": "Classic Akbar-Birbal riddle: Akbar asks his courtiers where the exact centre of the earth is; Birbal plants his stick in the ground and says 'right here', and anyone who doubts it is welcome to measure the whole earth and check",
@@ -4259,7 +4297,7 @@
         "#riddle",
         "#kidsstories"
       ],
-      "slot": null,
+      "slot": "2027-01-20 14:00",
       "posted": {}
     },
     {
@@ -5512,7 +5550,16 @@
         "#kidsstories"
       ],
       "slot": "2026-12-30 09:00",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "jtD2OHRemqk",
+          "url": "https://youtu.be/jtD2OHRemqk",
+          "at": "2026-12-30T03:30:00+00:00",
+          "uploaded": "2026-12-23T08:36:54+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-1847-kahani",
@@ -5545,7 +5592,16 @@
         "#bedtimestory"
       ],
       "slot": "2026-12-31 09:00",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "AcobD2PNcXs",
+          "url": "https://youtu.be/AcobD2PNcXs",
+          "at": "2026-12-31T03:30:00+00:00",
+          "uploaded": "2026-12-23T08:37:05+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-1855-kahani",
