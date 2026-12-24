@@ -1564,7 +1564,7 @@
       "id": "20261210-0652-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-0652-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-10T06:57:09+00:00",
       "title": "जादुई पेंसिल घर रह गई, फिर भी पूरे नंबर कैसे? ✏️",
       "topic": "Original school story: Golu believes his 'lucky pencil' gets him full marks; on the big maths test he forgets it at home, borrows an old stub, and still scores ten out of ten because the magic was his daily study",
@@ -1605,6 +1605,12 @@
           "at": "2026-12-24T15:00:00+00:00",
           "uploaded": "2026-12-20T08:38:09+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18041258072896645",
+          "url": "https://www.instagram.com/reel/DhVe_kEgcGX/",
+          "at": "2026-12-24T15:06:39+00:00"
         }
       }
     },
@@ -4801,7 +4807,7 @@
       "id": "20261210-2254-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-2254-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T22:59:18+00:00",
       "title": "ऊपर का या नीचे का? 🌽",
       "topic": "Folk tale: a greedy moneylender claims half of a poor farmer's crop and gets to choose; he chooses the top half, so the farmer grows potatoes and he gets only leaves; next season he chooses the bottom, so the farmer grows wheat and he gets only stalks and roots; then he picks top and bottom, so the farmer grows maize and keeps the cobs in the middle",
@@ -4824,8 +4830,17 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-21 20:30",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "Xx22qGa5OdM",
+          "url": "https://youtu.be/Xx22qGa5OdM",
+          "at": "2027-01-21T15:00:00+00:00",
+          "uploaded": "2026-12-24T15:06:44+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261210-2302-kahani",
