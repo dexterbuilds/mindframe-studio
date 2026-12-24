@@ -3366,7 +3366,7 @@
       "id": "20261210-1633-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1633-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-10T16:59:42+00:00",
       "title": "गोलू का सीक्रेट सांता 🎄",
       "topic": "Christmas special, original school story: the class plays Secret Santa; Golu draws the name of quiet new boy Rohan and has no money for a shop gift; he makes a paper star lamp because Rohan loves stars; at the party Rohan is happiest with the handmade gift; message: the best gift is made with love",
@@ -3404,6 +3404,12 @@
           "at": "2026-12-24T13:30:00+00:00",
           "uploaded": "2026-12-23T18:32:45+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "17982378951029412",
+          "url": "https://www.instagram.com/reel/DhVUq3LQfn4/",
+          "at": "2026-12-24T13:36:28+00:00"
         }
       }
     },
