@@ -1042,7 +1042,7 @@
       "id": "20261209-0606-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0606-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-09T06:44:27+00:00",
       "title": "गिनती का जादूगर 🔢",
       "topic": "Srinivasa Ramanujan: slate and elbow, failed other subjects, clerk job, letter to Hardy, Cambridge, taxi number 1729",
@@ -1082,6 +1082,12 @@
           "at": "2026-12-24T08:30:00+00:00",
           "uploaded": "2026-12-20T08:38:06+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "17994227967090891",
+          "url": "https://www.instagram.com/reel/DhUyg18O9N-/",
+          "at": "2026-12-24T08:37:43+00:00"
         }
       }
     },
@@ -3698,6 +3704,14 @@
         "facebook": {
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "nrt31gt9d74",
+          "url": "https://youtu.be/nrt31gt9d74",
+          "at": "2027-01-21T03:30:00+00:00",
+          "uploaded": "2026-12-24T08:37:47+00:00",
+          "scheduled": true
         }
       },
       "slot": "2027-01-21 09:00"
@@ -3781,7 +3795,7 @@
       "id": "20261210-1840-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1840-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T18:47:54+00:00",
       "title": "बिजली जैसी चाल! ♟️",
       "topic": "True story: Viswanathan Anand learned chess from his mother at about six; he played so fast he was called the 'Lightning Kid'; in 1988 he became India's first Grandmaster; he went on to be world chess champion five times (2000, 2007, 2008, 2010, 2012)",
@@ -3809,8 +3823,17 @@
         "facebook": {
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
+        },
+        "youtube": {
+          "tries": 1,
+          "id": "VJd3qK_5ouE",
+          "url": "https://youtu.be/VJd3qK_5ouE",
+          "at": "2027-01-21T08:30:00+00:00",
+          "uploaded": "2026-12-24T08:37:49+00:00",
+          "scheduled": true
         }
-      }
+      },
+      "slot": "2027-01-21 14:00"
     },
     {
       "id": "20261210-1853-kahani",
