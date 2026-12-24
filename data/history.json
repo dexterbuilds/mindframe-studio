@@ -3669,7 +3669,7 @@
       "id": "20261210-1813-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1813-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T18:20:39+00:00",
       "title": "चार मूर्ख, कौन-कौन? 🤪",
       "topic": "Classic Akbar-Birbal tale (retold without animals): Akbar asks Birbal to bring four fools; the first sits in a cart carrying his load on his own head so the cart won't feel heavy; the second searches for a coin under a lamp although he lost it in a dark lane, because there is light here; the third is the emperor for asking, the fourth Birbal for looking",
@@ -3699,7 +3699,8 @@
           "tries": 0,
           "error": "Facebook reel start: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
         }
-      }
+      },
+      "slot": "2027-01-21 09:00"
     },
     {
       "id": "20261210-1823-kahani",
@@ -5697,7 +5698,7 @@
       "id": "20261218-1757-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-1757-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-18T18:02:06+00:00",
       "title": "रोते को हँसाए, हँसते को चुप करे: बीरबल ने क्या लिखा? 📜",
       "topic": "Classic Akbar-Birbal tale (\"this too shall pass\"): Akbar asks his court for one sentence that makes a happy man calm and a sad man smile; the courtiers give up; Birbal writes something on a paper, folds it and says to open it only when very happy or very sad; at a celebration Akbar opens it and reads 'ये वक़्त भी गुज़र जाएगा', stops laughing and thinks; on a sad evening he reads it again and smiles. Short-form v2 test slot (09:00): impossible hook (the court's doubt, then Birbal's calm answer), the hook's puzzle paid off in the last line, ~35 s. Akbar-Birbal is the page's best story type (84 views a day, learnings.md 2026-12-13); a puzzle the child judges, as in the moonchh reel that was rewatched.",
@@ -5731,6 +5732,12 @@
           "at": "2026-12-24T03:30:00+00:00",
           "uploaded": "2026-12-20T08:38:03+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18163709011508336",
+          "url": "https://www.instagram.com/reel/DhUQAgKOXTi/",
+          "at": "2026-12-24T03:36:30+00:00"
         }
       }
     },
