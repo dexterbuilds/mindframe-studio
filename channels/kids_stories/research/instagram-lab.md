@@ -92,3 +92,10 @@ STRATEGY_NOTES.md. "Reach" = accounts that saw the reel.
   45-60 s) and give no sample; the one useful page (Social Media Today, watch time vs completion) could not be opened, the network
   blocks that host. Nothing used. Own data: the 47 s, 90%-watched reel (दरार वाला घड़ा) is the only one with a share, so a longer story
   is fine when people stay. Nothing new to act on. Owner: allow www.socialmediatoday.com in the session network settings if you want it read
+- 2026-12-24 (Thu, what makes parents send a reel) Test not scoreable: 2 of 6 surprise reels are 48 h old (Dec 21 09:00: reach 126, 40% left;
+  Dec 22 09:00: reach 101, 43% left), 5 needed. Dec 23 09:00 (reach 128, 30% left) and Dec 24 09:00 (reach 115, 32% left) are hours old, but
+  both left fewer in 3 s than the 40% baseline. Baseline now reach 133, 40% left (10 reels at 48 h+); hits 7 of 42; shares still 1 on 42 reels.
+  Web: search summaries say Mosseri has named sends per reach as a strong reach signal (2024; sources disagree on whether it outranks likes;
+  Search Engine Journal, Uppbeat, t3n; none opened, original post not found). Instagram's own ranking page could not be opened (about.instagram.com
+  is not reachable from this session). No study found on why parents forward kids' story videos; only general "sharenting" research (not used).
+  Nothing new to act on. Owner: allow about.instagram.com and www.socialmediatoday.com in the session network settings
