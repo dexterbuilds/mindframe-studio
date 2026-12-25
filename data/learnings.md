@@ -1,16 +1,17 @@
-Updated 2026-12-24T08:31 UTC. 46 videos posted; total views 14,402 (YouTube 2,161, Instagram 12,215, Facebook 26).
+Updated 2026-12-25T08:47 UTC. 50 videos posted; total views 15,181 (YouTube 2,340, Instagram 12,815, Facebook 26).
 Story types by views per day (videos at least 48 h old):
-- स्कूल की कहानी: 172 a day over 3 videos
-- दादी की कहानियाँ: 84 a day over 3 videos
-- अकबर-बीरबल: 64 a day over 14 videos
-- प्रेरक कहानी: 45 a day over 1 videos
-- सच्ची कहानी: 39 a day over 11 videos
-- मज़ेदार कहानी: 32 a day over 6 videos
+- स्कूल की कहानी: 173 a day over 3 videos
+- दादी की कहानियाँ: 71 a day over 3 videos
+- अकबर-बीरबल: 65 a day over 15 videos
+- गाँव की कहानी: 60 a day over 1 videos
+- सच्ची कहानी: 40 a day over 12 videos
+- प्रेरक कहानी: 35 a day over 1 videos
+- मज़ेदार कहानी: 29 a day over 6 videos
 - संकलन: 1 a day over 2 videos
 Best videos (copy their shape: same kind of hero, hook and turn):
-- सबके पास अंडा, बीरबल ख़ाली हाथ क्यों? 🥚 (अकबर-बीरबल): 310 views a day. Hook: "एक दिन बादशाह अकबर ने सोचा, आज बीरबल के साथ थोड़ा मज़ाक किया जाए।"
-- सात का पहाड़ा ✏️ (स्कूल की कहानी): 290 views a day. Hook: "सात का पहाड़ा... और पिंकी हर बार 'सात सत्ते' पर अटक जाती थी!"
-- मैडम ने जानबूझकर ग़लती क्यों की? ✏️ (स्कूल की कहानी): 174 views a day. Hook: "मैडम ने बोर्ड पर लिखा, नौ दस इक्यानवे... और पूरी क्लास हँस पड़ी!"
+- सात का पहाड़ा ✏️ (स्कूल की कहानी): 298 views a day. Hook: "सात का पहाड़ा... और पिंकी हर बार 'सात सत्ते' पर अटक जाती थी!"
+- सबके पास अंडा, बीरबल ख़ाली हाथ क्यों? 🥚 (अकबर-बीरबल): 247 views a day. Hook: "एक दिन बादशाह अकबर ने सोचा, आज बीरबल के साथ थोड़ा मज़ाक किया जाए।"
+- ऊँट की गर्दन टेढ़ी क्यों? 🐪 (अकबर-बीरबल): 198 views a day. Hook: "एक बार बादशाह अकबर ने बीरबल से वादा किया, कि उन्हें इनाम में ज़मीन देंगे।"
 Weakest videos (avoid their shape):
 - 12 नई हिंदी कहानियाँ 📚 (संकलन): 0 views a day. Hook: ""
 - 9 नई हिंदी कहानियाँ 📚 (संकलन): 1 views a day. Hook: ""
@@ -22,5 +23,5 @@ Instagram: reels people stayed with longest (copy these hooks; over 100% = watch
 - बादशाह की मूँछ किसने खींची? 👑: 136% of the reel on average, 42% left in the first 3 s. Hook: "किसी ने बादशाह अकबर की मूँछ खींच दी! अब उसे क्या सज़ा मिले?"
 - दरार वाला घड़ा 🏺: 90% of the reel on average, 34% left in the first 3 s. Hook: "एक घड़ा अपनी दरार से शर्मिंदा था। फिर उसने देखा, रास्ते में फूल!"
 - सबके पास अंडा, बीरबल ख़ाली हाथ क्यों? 🥚: 44% of the reel on average, 34% left in the first 3 s. Hook: "एक दिन बादशाह अकबर ने सोचा, आज बीरबल के साथ थोड़ा मज़ाक किया जाए।"
-Rewatched reels (average watch longer than the reel): 1 of 37. Puzzle hooks + a fair clue earn the second watch.
+Rewatched reels (average watch longer than the reel): 1 of 40. Puzzle hooks + a fair clue earn the second watch.
 Instagram skip rate in the first 3 s (median): 41% (lower is better: line 1 must hook).
