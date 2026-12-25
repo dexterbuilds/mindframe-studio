@@ -4846,7 +4846,7 @@
       "id": "20261210-2302-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-2302-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T23:07:37+00:00",
       "title": "एवरेस्ट पर पहली भारतीय महिला 🏔️",
       "topic": "True story: Bachendri Pal grew up in a village in the Garhwal hills of Uttarakhand and climbed her first peak at about twelve on a school outing; on 23 May 1984 she became the first Indian woman to reach the top of Mount Everest; earlier on that expedition a snowslide hit her camp at night but she kept going; she then trained many young climbers",
@@ -4870,8 +4870,17 @@
         "#truestory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-22 09:00",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "cK8EFIQzyU0",
+          "url": "https://youtu.be/cK8EFIQzyU0",
+          "at": "2027-01-22T03:30:00+00:00",
+          "uploaded": "2026-12-25T03:36:48+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261210-2310-kahani",
@@ -5789,7 +5798,7 @@
       "id": "20261218-1804-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-1804-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-18T18:10:01+00:00",
       "title": "एक सिक्के में पूरा कमरा कैसे भरा? 🪔",
       "topic": "Folk tale retold in our own setting (the old test 'fill the room with one coin'; the classic has a father and sons buying hay vs a lamp): Dadi gives Raju and Gudiya one coin each to fill an empty room by evening; Raju runs to the market and brings a pile of old newspapers, which fill only one corner; Gudiya waits for dark and lights one small diya, and its light fills every corner; Raju smiles too. Contrast-pair story (STRATEGY_NOTES: two a week), kind ending. Short-form v2 test slot (09:00): question hook (a puzzle the child solves), a fair clue (the unlit diya on the shelf) in the first shots, a 'your turn' pause before the answer, the last line brings back the hook's coin and room, ~32 s.",
@@ -5823,6 +5832,12 @@
           "at": "2026-12-25T03:30:00+00:00",
           "uploaded": "2026-12-20T08:38:11+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18109303208359359",
+          "url": "https://www.instagram.com/reel/DhW00JPtuFr/",
+          "at": "2026-12-25T03:36:44+00:00"
         }
       }
     },
