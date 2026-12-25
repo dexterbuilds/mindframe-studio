@@ -1705,7 +1705,7 @@
       "id": "20261210-0800-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-0800-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-10T08:05:30+00:00",
       "title": "सड़क की बत्ती में पढ़ने वाला लड़का 💡",
       "topic": "Ishwar Chandra Vidyasagar: born in Birsingha village, went to Calcutta at nine to study; the family could not afford a lamp so he studied under a street light; the Sanskrit College gave him the title Vidyasagar (ocean of knowledge); he later set up a girls' school",
@@ -1747,6 +1747,12 @@
           "at": "2026-12-25T15:00:00+00:00",
           "uploaded": "2026-12-21T08:36:47+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18120364271043450",
+          "url": "https://www.instagram.com/reel/DhYDyZ6Jt29/",
+          "at": "2026-12-25T15:06:40+00:00"
         }
       }
     },
@@ -4933,7 +4939,7 @@
       "id": "20261210-2319-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-2319-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T23:24:48+00:00",
       "title": "सबसे सुंदर बच्चा कौन? 💛",
       "topic": "Classic Akbar-Birbal tale, told gently: Akbar asks a palace maid to bring the most beautiful child in the city; she returns with her own little son, messy hair and muddy clothes; courtiers giggle; Birbal explains that to every mother her own child is the most beautiful in the world, and Akbar agrees",
@@ -4957,8 +4963,17 @@
         "#mother",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-22 20:30",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "4eb6e28waa0",
+          "url": "https://youtu.be/4eb6e28waa0",
+          "at": "2027-01-22T15:00:00+00:00",
+          "uploaded": "2026-12-25T15:06:44+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261211-0500-kahani",
