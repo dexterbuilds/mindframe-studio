@@ -1650,7 +1650,7 @@
       "id": "20261210-0752-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-0752-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-10T07:57:34+00:00",
       "title": "सपने वाला महल बनाओ! तेनाली ने क्या किया? 🏰",
       "topic": "Tenali Raman: King Krishnadevaraya dreams of a palace of colourful stones and offers one lakh gold coins to whoever builds it; Tenali brings an old man who says the king took his lakh coins in a dream; the king laughs and sees that a dream palace cannot be built",
@@ -1692,6 +1692,12 @@
           "at": "2026-12-25T08:30:00+00:00",
           "uploaded": "2026-12-21T08:36:45+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18137235367797693",
+          "url": "https://www.instagram.com/reel/DhXXJ6Hiluj/",
+          "at": "2026-12-25T08:36:41+00:00"
         }
       }
     },
@@ -4886,7 +4892,7 @@
       "id": "20261210-2310-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-2310-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T23:16:01+00:00",
       "title": "दौड़ में रुका गोलू 🏁",
       "topic": "Original school story: on sports day Golu is leading the race when his friend Lal trips and falls behind him; Golu stops, helps him up, and they finish last, together; the whole school claps louder for them than for the winner; message: being kind matters more than coming first",
@@ -4911,8 +4917,17 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-22 14:00",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "FDqq-rfOBuM",
+          "url": "https://youtu.be/FDqq-rfOBuM",
+          "at": "2027-01-22T08:30:00+00:00",
+          "uploaded": "2026-12-25T08:36:44+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261210-2319-kahani",
