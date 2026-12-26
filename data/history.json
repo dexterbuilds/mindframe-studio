@@ -1760,7 +1760,7 @@
       "id": "20261210-0809-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-0809-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-10T08:14:25+00:00",
       "title": "रोज़ चढ़ते हो, पर कितनी सीढ़ियाँ? 🪜",
       "topic": "Akbar-Birbal: Akbar teases Birbal by asking how many bangles his wife wears; Birbal doesn't know; Birbal asks how many steps lead up to the palace that Akbar climbs every day; Akbar can't say: seeing is not the same as noticing",
@@ -1801,6 +1801,12 @@
           "at": "2026-12-26T08:30:00+00:00",
           "uploaded": "2026-12-21T08:36:53+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "17925659556500215",
+          "url": "https://www.instagram.com/reel/DhZ8F8bvdKW/",
+          "at": "2026-12-26T08:37:30+00:00"
         }
       }
     },
@@ -5019,7 +5025,7 @@
       "id": "20261211-0508-kahani",
       "channel": "kids_stories",
       "tag": "video-20261211-0508-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-11T05:13:52+00:00",
       "title": "12 में से 4 गए, बचा शून्य! 🌧️",
       "topic": "Classic Akbar-Birbal riddle: Akbar asks what is left when four go from twelve; the court says eight, Birbal says nothing: take the four rainy months out of the twelve months of the year and there is no water, no crop, nothing left",
@@ -5044,8 +5050,17 @@
         "#riddle",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-23 14:00",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "uEFY_y-OgnE",
+          "url": "https://youtu.be/uEFY_y-OgnE",
+          "at": "2027-01-23T08:30:00+00:00",
+          "uploaded": "2026-12-26T08:37:33+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261211-0517-kahani",
