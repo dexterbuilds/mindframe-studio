@@ -7072,6 +7072,43 @@
           "error": "Facebook video upload: rate limit (We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More)"
         }
       }
+    },
+    {
+      "id": "comp-20261227",
+      "kind": "compilation",
+      "channel": "kids_stories",
+      "tag": "video-comp-20261227",
+      "status": "scheduled",
+      "slot": "2026-12-27 11:30",
+      "created": "2026-12-26T03:31:06+00:00",
+      "title": "12 नई हिंदी कहानियाँ 📚",
+      "label": "संकलन",
+      "seconds": 649.9,
+      "parts": [
+        "20261209-0617-kahani",
+        "20261209-0601-kahani",
+        "20261209-0629-kahani",
+        "20261209-0623-kahani",
+        "20261209-0634-kahani",
+        "20261209-0612-kahani",
+        "20261209-0631-kahani",
+        "20261209-0637-kahani",
+        "20261209-0620-kahani",
+        "20261209-0609-kahani",
+        "20261209-0606-kahani",
+        "20261210-0652-kahani"
+      ],
+      "thumb": "thumbs/mix-2.jpg",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "7aBd3z2yccU",
+          "url": "https://youtu.be/7aBd3z2yccU",
+          "at": "2026-12-27T06:00:00+00:00",
+          "uploaded": "2026-12-26T03:34:54+00:00",
+          "scheduled": true
+        }
+      }
     }
   ]
 }
