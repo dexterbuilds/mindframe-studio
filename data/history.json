@@ -2036,7 +2036,7 @@
       "id": "20261210-1226-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1226-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-10T12:31:29+00:00",
       "title": "अकबर ने माँगा हरा घोड़ा! बीरबल ने क्या किया? 🐎",
       "topic": "Akbar-Birbal classic: Akbar demands a green horse in seven days; Birbal returns saying the owner will hand it over only if Akbar comes himself on a day that is none of the seven days of the week; Akbar laughs: an impossible demand gets a clever answer, not an angry one",
@@ -2078,6 +2078,12 @@
           "at": "2026-12-26T15:00:00+00:00",
           "uploaded": "2026-12-21T08:36:57+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18442427284146583",
+          "url": "https://www.instagram.com/reel/Dhao1wjp6bx/",
+          "at": "2026-12-26T15:08:54+00:00"
         }
       }
     },
@@ -5066,7 +5072,7 @@
       "id": "20261211-0517-kahani",
       "channel": "kids_stories",
       "tag": "video-20261211-0517-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-11T05:22:04+00:00",
       "title": "एक दाना, दो दाने... भंडार ख़ाली! ♟️",
       "topic": "Old Indian folk tale of the chessboard and the rice grains: a wise traveller beats a king at chess and asks for one grain on the first square, doubled on every next square; the king laughs, but the count explodes (10th square 512, 20th 524,288, 32nd over two billion) and the whole board would need more rice than all the world's fields",
@@ -5091,8 +5097,17 @@
         "#moralstory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-23 20:30",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "N0eQtum4-Gk",
+          "url": "https://youtu.be/N0eQtum4-Gk",
+          "at": "2027-01-23T15:00:00+00:00",
+          "uploaded": "2026-12-26T15:08:57+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261211-0524-kahani",
