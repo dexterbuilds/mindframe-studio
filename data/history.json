@@ -7139,6 +7139,36 @@
           "scheduled": true
         }
       }
+    },
+    {
+      "id": "20261226-1435-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261226-1435-kahani",
+      "status": "queued",
+      "created": "2026-12-26T14:39:48+00:00",
+      "title": "संविधान हाथ से लिखा, और फ़ीस में माँगा क्या? 🇮🇳",
+      "topic": "Republic Day special, true story of Prem Behari Narain Raizada, who hand-wrote the original English Constitution of India. Raised by his grandfather, who taught him calligraphy; asked by Nehru; took not a single penny and asked only to write his name on every page and, on the last page, his grandfather's name with his own. Six months, 251 pages, hundreds of nibs (Wikipedia; The Better India, 22 Jan 2018; Oneindia, 26 Jan 2019). Left out because sources differ: the exact nib count (250 to 432) and the signing date. Nehru is named, not drawn. The narrator reports the documented answer. One-person hook.",
+      "hook": "एक आदमी ने हाथ से लिखा पूरा संविधान... और पैसे लिए? ज़ीरो!",
+      "cast": [
+        "prem",
+        "nanha",
+        "dadaji"
+      ],
+      "style": "kahani",
+      "seconds": 44.3,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20270125-1900-samvidhan-haath-se-likha.json",
+      "director": "script",
+      "calendar": "2027-01-25 19:00",
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#republicday",
+        "#constitutionofindia",
+        "#truestory",
+        "#kidsstories"
+      ]
     }
   ]
 }
