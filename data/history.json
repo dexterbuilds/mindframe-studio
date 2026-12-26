@@ -4979,7 +4979,7 @@
       "id": "20261211-0500-kahani",
       "channel": "kids_stories",
       "tag": "video-20261211-0500-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-11T05:06:21+00:00",
       "title": "थैले में दूसरी साड़ी क्यों? 📚",
       "topic": "True story for her birthday (3 January 1831, Naigaon, Satara): Savitribai Phule could not read when she married; her husband Jyotirao taught her at home; in 1848 they opened a girls' school at Bhide Wada, Pune and she taught there; opponents threw filth at her on the way, so she carried a spare sari, changed at school and taught; by the end of 1851 they ran three girls' schools with about 150 students; she is widely regarded as India's first woman teacher",
@@ -5003,8 +5003,17 @@
         "#truestory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-23 09:00",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "NKgKF0Fl1S8",
+          "url": "https://youtu.be/NKgKF0Fl1S8",
+          "at": "2027-01-23T03:30:00+00:00",
+          "uploaded": "2026-12-26T03:36:14+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261211-0508-kahani",
@@ -5875,7 +5884,7 @@
       "id": "20261218-1812-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-1812-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-18T18:16:18+00:00",
       "title": "चोर को सज़ा की जगह सोने का बीज क्यों? 🌾",
       "topic": "Classic Akbar-Birbal tale (the golden seed): a small thief is about to be punished harshly; Birbal brings a 'seed of gold' that will grow a golden crop, but only someone who has never taken anything can sow it; the courtier rushes forward and backs off, nobody can sow it, Akbar laughs that he cannot either, and forgives the man. Gentle kids' version: the theft is one laddoo from the royal kitchen. Shape of our best reel (मूँछ: an accusation + 'what punishment?' puzzle the child judges, 136% watched); cold-open on the strangest picture, a 'your turn' pause, last line returns to the seed. Short-form v2, 09:00 test slot.",
@@ -5910,6 +5919,12 @@
           "at": "2026-12-26T03:30:00+00:00",
           "uploaded": "2026-12-21T08:36:51+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18171388876440886",
+          "url": "https://www.instagram.com/reel/DhZZniWK034/",
+          "at": "2026-12-26T03:36:09+00:00"
         }
       }
     },
