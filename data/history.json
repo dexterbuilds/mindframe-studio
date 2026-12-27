@@ -2288,7 +2288,7 @@
       "id": "20261210-1243-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1243-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-10T12:48:42+00:00",
       "title": "छह बार लौटे, सातवीं बार एवरेस्ट पर 🏔️",
       "topic": "True story: Tenzing Norgay, a Sherpa porter, went to Everest six times (first in 1935 as a porter) without reaching the top, came very close in 1952, and on 29 May 1953 with Edmund Hillary became one of the first two people on the summit; he raised flags on his ice axe including India's and buried sweets in the snow as an offering",
@@ -2329,6 +2329,12 @@
           "at": "2026-12-27T15:00:00+00:00",
           "uploaded": "2026-12-22T08:37:02+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18047711666850490",
+          "url": "https://www.instagram.com/reel/DhdNZJlA1Uu/",
+          "at": "2026-12-27T15:06:45+00:00"
         }
       }
     },
@@ -5198,7 +5204,7 @@
       "id": "20261211-0540-kahani",
       "channel": "kids_stories",
       "tag": "video-20261211-0540-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-11T05:45:14+00:00",
       "title": "देर तक सोती थी, कप्तान बन गई! 🏏",
       "topic": "True story: as a child Mithali Raj loved to sleep in, so her father took her along to her brother's morning cricket coaching to build the habit of waking early; the coach noticed her talent; she was learning Bharatanatyam and gave it up for cricket; on her ODI debut for India in 1999, aged 16, she scored an unbeaten 114 against Ireland; she captained India and was the first woman to score 7,000 ODI runs",
@@ -5223,8 +5229,17 @@
         "#truestory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-24 20:30",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "NVqhlRHcgrQ",
+          "url": "https://youtu.be/NVqhlRHcgrQ",
+          "at": "2027-01-24T15:00:00+00:00",
+          "uploaded": "2026-12-27T15:06:49+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261211-0548-kahani",
