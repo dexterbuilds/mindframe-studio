@@ -5113,7 +5113,7 @@
       "id": "20261211-0524-kahani",
       "channel": "kids_stories",
       "tag": "video-20261211-0524-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-11T05:29:52+00:00",
       "title": "एक उबासी पर इतना ग़ुस्सा? 🥱",
       "topic": "Classic Tenali Raman tale: the queen yawns while King Krishnadevaraya reads her his poem and he stops speaking to her; Tenali brings seeds that will give a golden harvest only if sown by someone who has never yawned; the king says everyone yawns, sees his mistake and makes up with the queen",
@@ -5137,8 +5137,17 @@
         "#funnystory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-24 09:00",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "EeWGYuKEE0U",
+          "url": "https://youtu.be/EeWGYuKEE0U",
+          "at": "2027-01-24T03:30:00+00:00",
+          "uploaded": "2026-12-27T03:36:36+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261211-0532-kahani",
@@ -5962,7 +5971,7 @@
       "id": "20261218-1818-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-1818-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-18T18:23:15+00:00",
       "title": "एक पोस्टकार्ड ने कैसे खोला बंद दरवाज़ा? ✉️",
       "topic": "True story (सच्चे हीरो): as a student, Sudha Murty saw a job advertisement on her institute's notice board saying women need not apply; she wrote a postcard to the head of the company protesting it; she was called for an interview and became the company's first woman engineer (widely documented: her essay 'Appro JRD', Wikipedia, The Better India, Business Today). Company and chairman left unnamed (NICHE: no brands). Today she also writes stories for children. No age, no year (sources differ on 1974/1976). One-person hook, girls-can angle, no 'your turn' pause (the Dec 26 script has one). Short-form v2, 09:00 test slot.",
@@ -5995,6 +6004,12 @@
           "at": "2026-12-27T03:30:00+00:00",
           "uploaded": "2026-12-21T08:37:00+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18108009113531975",
+          "url": "https://www.instagram.com/reel/Dhb-Zv9u_eW/",
+          "at": "2026-12-27T03:36:32+00:00"
         }
       }
     },
