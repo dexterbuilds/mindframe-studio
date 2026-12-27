@@ -2233,7 +2233,7 @@
       "id": "20261210-1235-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1235-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-10T12:40:45+00:00",
       "title": "रात में तीन लड्डू ग़ायब! चोर कौन निकला? 🕵️",
       "topic": "Original home story: ten laddoos become seven overnight; Mummy suspects Chintu, who turns detective and follows a trail of laddoo crumbs to Dadaji hiding behind his newspaper with crumbs on his moustache; Dadaji owns up laughing: the truth always leaves a trail",
@@ -2275,6 +2275,12 @@
           "at": "2026-12-27T08:30:00+00:00",
           "uploaded": "2026-12-22T08:36:58+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18113324795339575",
+          "url": "https://www.instagram.com/reel/DhcgvK0AbH6/",
+          "at": "2026-12-27T08:36:33+00:00"
         }
       }
     },
@@ -5153,7 +5159,7 @@
       "id": "20261211-0532-kahani",
       "channel": "kids_stories",
       "tag": "video-20261211-0532-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-11T05:37:25+00:00",
       "title": "स्टेज पर पहली लाइन ही भूल गई! 🎤",
       "topic": "Original school story about stage fear: at the annual function Pinky forgets the first line of her poem in front of the whole school; she sees Dadi in the front row, takes a long breath as Dadi taught her, asks to start again, and recites the whole poem to loud applause",
@@ -5176,8 +5182,17 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-24 14:00",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "CQhZ1--5fQk",
+          "url": "https://youtu.be/CQhZ1--5fQk",
+          "at": "2027-01-24T08:30:00+00:00",
+          "uploaded": "2026-12-27T08:36:38+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261211-0540-kahani",
@@ -7138,7 +7153,7 @@
       "kind": "compilation",
       "channel": "kids_stories",
       "tag": "video-comp-20261227",
-      "status": "scheduled",
+      "status": "published",
       "slot": "2026-12-27 11:30",
       "created": "2026-12-26T03:31:06+00:00",
       "title": "12 नई हिंदी कहानियाँ 📚",
@@ -7167,6 +7182,9 @@
           "at": "2026-12-27T06:00:00+00:00",
           "uploaded": "2026-12-26T03:34:54+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "skipped": "longer than 180 s"
         }
       }
     },
