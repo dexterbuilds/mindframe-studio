@@ -6047,7 +6047,7 @@
       "id": "20261218-1825-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-1825-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-18T18:30:25+00:00",
       "title": "रास्ता कहीं नहीं जाता? लड़के ने बादशाह से ऐसा क्यों कहा! 🛤️",
       "topic": "Classic Akbar-Birbal origin folk tale (how Akbar first met Mahesh Das): lost on an outing, Akbar asks a village boy whether this road goes to Agra; the boy says roads don't go anywhere, people do, and shows the way; Akbar laughs, asks his name: Mahesh Das, who grew up to be Birbal (Birbal's birth name Mahesh Das is widely recorded; the road meeting is folklore). Told without the ring (the engine cannot draw one) and without hunting. Short-form v2, 09:00 test slot: mid-sentence hook at the turn, the boy wears Birbal's teal so the reveal clicks, last line brings back the road.",
@@ -6082,6 +6082,12 @@
           "at": "2026-12-28T03:30:00+00:00",
           "uploaded": "2026-12-22T08:37:06+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "17880977817587465",
+          "url": "https://www.instagram.com/reel/DhejNNspdr4/",
+          "at": "2026-12-28T03:36:04+00:00"
         }
       }
     },
@@ -6382,7 +6388,7 @@
       "id": "20261218-1924-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-1924-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-18T19:29:26+00:00",
       "title": "बीरबल रो क्यों रहे थे? 😭 गन्ने वाली ज़िद",
       "topic": "Classic Akbar-Birbal tale (the child's tantrum): Birbal comes late because his child would not stop crying; Akbar says calming a child is easy; Birbal plays the child, demands a sugarcane, then wants it cut in pieces, then wants the pieces joined again, and Akbar gives up. SEQUEL slot: copies the Khichdi shape (Birbal proves a point by acting it out), the strongest Akbar-Birbal video so far. Short-form v2: cold-open on the funniest moment, a \"what would you do?\" pause before the answer, ~40 s.",
@@ -6406,8 +6412,17 @@
         "#funnystory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-25 09:00",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "TAQ7MLfNCQk",
+          "url": "https://youtu.be/TAQ7MLfNCQk",
+          "at": "2027-01-25T03:30:00+00:00",
+          "uploaded": "2026-12-28T03:36:08+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-1931-kahani",
