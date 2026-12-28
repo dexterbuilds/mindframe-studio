@@ -2342,7 +2342,7 @@
       "id": "20261210-1254-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1254-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-10T12:59:44+00:00",
       "title": "स्वर्ग ढूँढकर लाओ! तेनाली ने क्या दिखाया? 🌳",
       "topic": "Tenali Raman classic: King Krishnadevaraya asks Tenali to find heaven; Tenali asks for two months and gold coins; courtiers say he is wasting the money; Tenali brings the king to dry land he turned green with trees, gardens and fields: this is heaven on earth",
@@ -2384,6 +2384,12 @@
           "at": "2026-12-28T08:30:00+00:00",
           "uploaded": "2026-12-22T08:37:12+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "17917291596599089",
+          "url": "https://www.instagram.com/reel/DhfM_lkP45G/",
+          "at": "2026-12-28T09:41:47+00:00"
         }
       }
     },
@@ -6469,7 +6475,7 @@
       "id": "20261218-1938-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-1938-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-18T19:42:56+00:00",
       "title": "राजा ने पत्थर के नीचे सोना क्यों छुपाया? 🪨",
       "topic": "Old folk parable (the obstacle in the road), retold in an Indian village: a king secretly puts a heavy stone in the middle of the road and watches; a rich seth and two soldiers grumble and go around it; at evening a poor farmer puts down his basket and pushes it aside, and finds under it a bag of gold coins the king left for whoever clears the road. Short-form v2: opens on what only the viewer knows (gold under the stone), ~40 s, ends with a tell-a-friend line.",
@@ -6494,14 +6500,23 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-25 14:00",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "QSGJOu4p6-0",
+          "url": "https://youtu.be/QSGJOu4p6-0",
+          "at": "2027-01-25T08:30:00+00:00",
+          "uploaded": "2026-12-28T09:41:50+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-1945-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-1945-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-18T19:50:12+00:00",
       "title": "नींद में पकड़ी गई असली भाषा! 😴",
       "topic": "Classic Akbar-Birbal tale (the mother tongue): a scholar who speaks every language like a native challenges the court to guess his mother tongue; nobody can; at night Birbal tickles his foot with a straw while he sleeps, he wakes up shouting in Marathi, and Birbal explains that when startled everyone speaks their own mother tongue.",
@@ -6526,8 +6541,17 @@
         "#funnystory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-26 14:00",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "ItYHPoUNipA",
+          "url": "https://youtu.be/ItYHPoUNipA",
+          "at": "2027-01-26T08:30:00+00:00",
+          "uploaded": "2026-12-28T09:42:01+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-2114-kahani",
@@ -6574,7 +6598,7 @@
       "id": "20261218-2121-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-2121-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-18T21:27:07+00:00",
       "title": "रोज़ खोदा, तो बीज क्यों नहीं उगा? 🌱",
       "topic": "Original village story about patience: in the winter holidays at Dadi's house Golu plants a seed and digs it up every morning to check if it has grown; Dadi explains that a seed works quietly underground and needs time; Golu waters it and waits, and on the sixth morning a tiny green leaf comes up.",
@@ -6598,14 +6622,23 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2027-01-26 20:30",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "VAHVJC2PoIU",
+          "url": "https://youtu.be/VAHVJC2PoIU",
+          "at": "2027-01-26T15:00:00+00:00",
+          "uploaded": "2026-12-28T09:42:05+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-2129-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-2129-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-18T21:34:19+00:00",
       "title": "सबसे अच्छी और सबसे बुरी चीज़, एक ही कैसे? 👅",
       "topic": "Classic Akbar-Birbal tale (the tongue): Akbar asks Birbal to bring the best thing in the world; Birbal comes empty-handed and shows his tongue, because sweet words turn enemies into friends; the next day Akbar asks for the worst thing and Birbal shows his tongue again, because bitter words turn friends into enemies.",
@@ -6630,7 +6663,7 @@
         "#funnystory",
         "#kidsstories"
       ],
-      "slot": null,
+      "slot": "2027-01-27 14:00",
       "posted": {}
     },
     {
@@ -6677,7 +6710,7 @@
       "id": "20261218-2145-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-2145-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-18T21:49:54+00:00",
       "title": "तेनाली ने राजा के गुलदान क्यों तोड़े? 🏺",
       "topic": "Classic Tenali Raman tale (the precious vases), told gently: King Krishnadevaraya treasures four beautiful vases; a servant breaks one while cleaning and the angry king orders a harsh punishment; Tenali breaks the other three and explains that now no other servant can ever be punished for them; the king forgives the servant.",
@@ -6702,7 +6735,7 @@
         "#funnystory",
         "#kidsstories"
       ],
-      "slot": null,
+      "slot": "2027-01-27 20:30",
       "posted": {}
     },
     {
@@ -6750,7 +6783,7 @@
       "id": "20261218-2200-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-2200-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-18T22:10:59+00:00",
       "title": "रॉकेट समुद्र में गिरा, फिर अंतरिक्ष पहुँचा! 🚀",
       "topic": "True story: Dr A. P. J. Abdul Kalam was project director of SLV-3, India's first satellite launch vehicle. Its first flight on 10 August 1979 failed and fell into the Bay of Bengal; ISRO chairman Satish Dhawan faced the press himself and took the responsibility. On 18 July 1980 SLV-3 put the Rohini satellite into orbit, and this time Dhawan sent Kalam to face the press. (As Kalam himself told it; ISRO records.)",
@@ -6774,7 +6807,7 @@
         "#truestory",
         "#kidsstories"
       ],
-      "slot": null,
+      "slot": "2027-01-28 14:00",
       "posted": {}
     },
     {
@@ -6822,7 +6855,7 @@
       "id": "20261218-2220-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-2220-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-18T22:25:59+00:00",
       "title": "आधी रात को कपड़े क्यों धो रही थी बीरबल की बेटी? 🌙",
       "topic": "Classic Akbar-Birbal tale (the bull's milk): Akbar orders Birbal to bring bull's milk within a week; Birbal's little daughter washes clothes loudly by the lake at midnight, and when Akbar asks why, she says her father has just had a baby; Akbar says men can't have babies, and she replies that bulls can't give milk either; Akbar laughs and takes back the order.",
@@ -6847,7 +6880,7 @@
         "#funnystory",
         "#kidsstories"
       ],
-      "slot": null,
+      "slot": "2027-01-28 20:30",
       "posted": {}
     },
     {
@@ -6894,7 +6927,7 @@
       "id": "20261218-2237-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-2237-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-18T22:42:09+00:00",
       "title": "तीस पन्नों का होमवर्क, बस एक रात! 📚",
       "topic": "Original school/home story for the end of the winter holidays: Monu's school gives thirty pages of holiday homework; his sister Pari does one page a day and plays, while Monu leaves it all for the last night; on the last night all thirty pages are empty; Pari does not do it for him but tells him to do what he can carefully and tell the teacher the truth; he does ten pages, owns up, gets two more days, and writes 'one page a day' on his wall.",
@@ -6918,14 +6951,14 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
+      "slot": "2027-01-29 09:00",
       "posted": {}
     },
     {
       "id": "20261218-2244-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-2244-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-18T22:50:31+00:00",
       "title": "शेख़चिल्ली मेले में दरवाज़ा क्यों ले गया? 🚪",
       "topic": "Classic Sheikh Chilli tale (the door): his mother goes to the market and tells him to look after the door; his friends call him to the village fair, so he lifts the door off and carries it on his back to the fair so he can keep an eye on it; everyone laughs; his mother finds the house open and explains she meant 'guard the house'; Chilli proudly says the door is perfectly safe.",
@@ -6949,7 +6982,7 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
+      "slot": "2027-01-29 14:00",
       "posted": {}
     },
     {
@@ -6997,7 +7030,7 @@
       "id": "20261218-2300-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-2300-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-18T23:06:18+00:00",
       "title": "बीस साल में किसी ने काका का नाम क्यों नहीं पूछा? 👋",
       "topic": "Original school story about noticing and thanking helpers: every morning the old gatekeeper opens the school gate and children rush past without looking; one day Riya stops and asks his name; he says Ramdeen, twenty years at this gate, and no one ever asked; Riya tells her class, and next morning the whole class greets 'Good morning, Ramdeen Kaka', and he smiles all day.",
@@ -7021,7 +7054,7 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
+      "slot": "2027-01-29 20:30",
       "posted": {}
     },
     {
@@ -7069,7 +7102,7 @@
       "id": "20261218-2316-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-2316-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-18T23:23:01+00:00",
       "title": "पाँच शब्द, और सात हज़ार लोग खड़े हो गए! 👏",
       "topic": "True story for National Youth Day (12 January, Swami Vivekananda's birthday): at the Parliament of the World's Religions in Chicago on 11 September 1893, Vivekananda, then thirty and largely unknown, was nervous; he bowed in his mind to Saraswati and began 'Sisters and Brothers of America', and the crowd of about seven thousand gave him a two-minute standing ovation. (Wikipedia: Swami Vivekananda; Belur Math)",
@@ -7091,7 +7124,8 @@
         "#nationalyouthday",
         "#truestory",
         "#kidsstories"
-      ]
+      ],
+      "slot": "2027-01-30 09:00"
     },
     {
       "id": "20261218-2325-kahani",
@@ -7222,7 +7256,7 @@
       "id": "20261226-1435-kahani",
       "channel": "kids_stories",
       "tag": "video-20261226-1435-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-26T14:39:48+00:00",
       "title": "संविधान हाथ से लिखा, और फ़ीस में माँगा क्या? 🇮🇳",
       "topic": "Republic Day special, true story of Prem Behari Narain Raizada, who hand-wrote the original English Constitution of India. Raised by his grandfather, who taught him calligraphy; asked by Nehru; took not a single penny and asked only to write his name on every page and, on the last page, his grandfather's name with his own. Six months, 251 pages, hundreds of nibs (Wikipedia; The Better India, 22 Jan 2018; Oneindia, 26 Jan 2019). Left out because sources differ: the exact nib count (250 to 432) and the signing date. Nehru is named, not drawn. The narrator reports the documented answer. One-person hook.",
@@ -7246,13 +7280,24 @@
         "#constitutionofindia",
         "#truestory",
         "#kidsstories"
-      ]
+      ],
+      "slot": "2027-01-25 20:30",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "QONCAXs__ls",
+          "url": "https://youtu.be/QONCAXs__ls",
+          "at": "2027-01-25T15:00:00+00:00",
+          "uploaded": "2026-12-28T09:41:54+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261228-0738-kahani",
       "channel": "kids_stories",
       "tag": "video-20261228-0738-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-28T07:43:30+00:00",
       "title": "दो पिता, दो बेटे, लड्डू तीन: सबको पूरा कैसे मिला? 🍬",
       "topic": "Original home story built on the old riddle of two fathers and two sons: Mummy puts out three laddoos for two fathers and two sons and promises everyone a whole one. Golu counts four people. The answer: Dadaji, Papa and Golu, because Papa is both a son and a father. Fair clue: all three are in the room from the first frame. Everyday-puzzle shape (stairs, egg, madam reels); impossible hook, a 'your turn' pause.",
@@ -7277,13 +7322,24 @@
         "#riddle",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": "2027-01-26 09:00",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "PKWpIMGCmRU",
+          "url": "https://youtu.be/PKWpIMGCmRU",
+          "at": "2027-01-26T03:30:00+00:00",
+          "uploaded": "2026-12-28T09:41:58+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261228-0746-kahani",
       "channel": "kids_stories",
       "tag": "video-20261228-0746-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-28T07:50:53+00:00",
       "title": "रस्सी के दस टुकड़े: कितनी बार काटोगे? 🪢",
       "topic": "Original puzzle in the Akbar-Birbal style (not a classic tale), built on the well-known cutting puzzle: ten pieces of a straight rope need nine cuts, not ten. Akbar offers a laddoo, the darbari says ten, Birbal starts with one cut that makes two pieces. Fair clue: one cut, two pieces. Everyday-puzzle shape (stairs, egg, madam reels); question hook, a 'your turn' pause.",
@@ -7307,7 +7363,18 @@
         "#birbal",
         "#paheli",
         "#kidsstories"
-      ]
+      ],
+      "slot": "2027-01-27 09:00",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "emKXRwbc2nM",
+          "url": "https://youtu.be/emKXRwbc2nM",
+          "at": "2027-01-27T03:30:00+00:00",
+          "uploaded": "2026-12-28T09:42:08+00:00",
+          "scheduled": true
+        }
+      }
     }
   ]
 }
