@@ -7247,6 +7247,37 @@
         "#truestory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261228-0738-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261228-0738-kahani",
+      "status": "queued",
+      "created": "2026-12-28T07:43:30+00:00",
+      "title": "दो पिता, दो बेटे, लड्डू तीन: सबको पूरा कैसे मिला? 🍬",
+      "topic": "Original home story built on the old riddle of two fathers and two sons: Mummy puts out three laddoos for two fathers and two sons and promises everyone a whole one. Golu counts four people. The answer: Dadaji, Papa and Golu, because Papa is both a son and a father. Fair clue: all three are in the room from the first frame. Everyday-puzzle shape (stairs, egg, madam reels); impossible hook, a 'your turn' pause.",
+      "hook": "दो पिता, दो बेटे, और लड्डू सिर्फ़ तीन... फिर भी सबको पूरा एक मिला!",
+      "cast": [
+        "golu",
+        "mummy",
+        "papa",
+        "dadaji"
+      ],
+      "style": "kahani",
+      "seconds": 50.2,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20270126-0900-do-pita-do-bete-teen-laddoo.json",
+      "director": "script",
+      "calendar": "2027-01-26 09:00",
+      "label": "घर की कहानी",
+      "hashtags": [
+        "#paheli",
+        "#riddle",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
