@@ -57,7 +57,9 @@ schedule:
   # 2026-12-18: "schedule all the 88"): Facebook takes reels at most ~29 days ahead and ~30 a day
   # (platforms.facebook.max_scheduled_per_day); YouTube's 24 h cap (6 uploads) holds the rest back until later runs,
   # nearest slot first. A slot an inbox script plans for waits for that video.
-  ahead_days: 28
+  # 34 since 2026-12-28 (owner: schedule the remaining 11 videos too, last slot Jan 30 09:00). Set it back to 28 before
+  # Facebook is turned on again: its limit is ~29 days ahead.
+  ahead_days: 34
   # A kept slot: only its planned video takes it. Birbal Files S1 parts are the 19:00 video on their days (owner
   # 2026-12-12); Dec 15 19:00 waits for Part 5, whichever ending wins the Part 4 comment vote (studio/vote.py counts
   # it 24 h after Part 4, Dec 14 19:00; owner approved queueing the winner without asking).
