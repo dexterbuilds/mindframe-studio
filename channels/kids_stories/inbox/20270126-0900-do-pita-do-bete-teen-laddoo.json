@@ -1,0 +1,487 @@
+{
+ "slug": "do-pita-do-bete-teen-laddoo",
+ "tag": "घर की कहानी",
+ "title": "दो पिता, दो बेटे, लड्डू तीन: सबको पूरा कैसे मिला? 🍬",
+ "topic": "Original home story built on the old riddle of two fathers and two sons: Mummy puts out three laddoos for two fathers and two sons and promises everyone a whole one. Golu counts four people. The answer: Dadaji, Papa and Golu, because Papa is both a son and a father. Fair clue: all three are in the room from the first frame. Everyday-puzzle shape (stairs, egg, madam reels); impossible hook, a 'your turn' pause.",
+ "question": "बच्चे से पूछिए: तुम्हारे घर में कौन-कौन बेटा भी है और पिता भी? कमेंट में लिखिए!",
+ "caption": "उस घर के लिए, जहाँ दादाजी, पापा और बच्चे एक ही थाली से लड्डू उठाते हैं 🍬 खाने वाले दो पिता और दो बेटे, लड्डू सिर्फ़ तीन, और किसी का लड्डू आधा नहीं हुआ।",
+ "hashtags": [
+  "#paheli",
+  "#riddle",
+  "#kidsstories",
+  "#hindikahani",
+  "#family"
+ ],
+ "hook_formula": "impossible",
+ "calendar": "2027-01-26 09:00",
+ "cast": [
+  {
+   "id": "golu",
+   "name": "Golu",
+   "gender": "male",
+   "role": "schoolboy, about 9",
+   "voice": {
+    "parler": "Nikhil, a young boy, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "beard": false,
+    "mustache": false,
+    "glasses": false,
+    "kid": true,
+    "body": "round",
+    "height": 1.0,
+    "hairStyle": "curly",
+    "hair": "#1f1a24",
+    "skin": "#c68b62",
+    "top": "#7aa6e0",
+    "outfit": "shirt",
+    "bottom": "#3d405b",
+    "accent": "#f4c430"
+   }
+  },
+  {
+   "id": "mummy",
+   "name": "Mummy",
+   "gender": "female",
+   "role": "mother",
+   "voice": {
+    "parler": "Sunita, a young woman, speaks in a natural Indian accent with a moderate pitch, a lively pace and a cheerful tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-SwaraNeural",
+    "kokoro": "hf_beta"
+   },
+   "look": {
+    "beard": false,
+    "mustache": false,
+    "glasses": false,
+    "hairStyle": "bun",
+    "hair": "#1f1a24",
+    "skin": "#c68b62",
+    "top": "#5fb3b3",
+    "outfit": "saree",
+    "bottom": "#5fb3b3",
+    "accent": "#ffb347",
+    "bindi": true,
+    "earrings": true,
+    "body": "average",
+    "height": 0.98
+   }
+  },
+  {
+   "id": "papa",
+   "name": "Papa",
+   "gender": "male",
+   "role": "father",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#c68b62",
+    "top": "#a8dadc",
+    "outfit": "shirt",
+    "bottom": "#3d405b",
+    "accent": "#457b9d",
+    "mustache": true,
+    "body": "average",
+    "height": 1.04,
+    "glasses": true,
+    "beard": false
+   }
+  },
+  {
+   "id": "dadaji",
+   "name": "Dadaji",
+   "gender": "male",
+   "role": "Prem's grandfather, a calligrapher",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "beard": true,
+    "mustache": true,
+    "glasses": false,
+    "hairStyle": "receding",
+    "hair": "#d9d9d9",
+    "skin": "#c68b62",
+    "top": "#8e5bb5",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#8e5bb5",
+    "body": "average",
+    "height": 1.0
+   }
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "दो पिता, दो बेटे, और लड्डू सिर्फ़ तीन... फिर भी सबको पूरा एक मिला!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "मम्मी ने बनाए बस तीन लड्डू।"
+  },
+  {
+   "speaker": "mummy",
+   "text": "खाने वाले हैं दो पिता और दो बेटे। सबको पूरा एक-एक मिलेगा!"
+  },
+  {
+   "speaker": "golu",
+   "text": "दो और दो, चार! मम्मी, एक लड्डू कम है!"
+  },
+  {
+   "speaker": "mummy",
+   "text": "गिनो मत, देखो! कमरे में कौन-कौन है?"
+  },
+  {
+   "speaker": "narrator",
+   "text": "रुको! लड्डू तीन, लोग चार? तुम बताओ, कैसे होगा?"
+  },
+  {
+   "speaker": "papa",
+   "text": "मैं गोलू का पिता हूँ... और दादाजी का बेटा भी!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "यानी लोग चार नहीं, बस तीन! दादाजी, पापा और गोलू।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "दो पिता, दो बेटे, और लड्डू सिर्फ़ तीन! पहले समझो, फिर गिनो।"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "living_room",
+   "time": "day",
+   "cast": [
+    {
+     "id": "dadaji",
+     "x": 0.15,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "golu",
+     "x": 0.5,
+     "pose": "cheer",
+     "expression": "surprised",
+     "facing": "front",
+     "hold": "laddoo"
+    },
+    {
+     "id": "papa",
+     "x": 0.85,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "लड्डू 3, सबको पूरा 1?!"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "golu"
+  },
+  {
+   "line": 1,
+   "place": "living_room",
+   "time": "day",
+   "cast": [
+    {
+     "id": "mummy",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "front",
+     "hold": "laddoo"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "stat",
+    "text": "लड्डू",
+    "items": [
+     "3"
+    ]
+   },
+   "props": [],
+   "fx": [],
+   "mood": "calm",
+   "cut": "cut",
+   "focus": "mummy"
+  },
+  {
+   "line": 2,
+   "place": "living_room",
+   "time": "day",
+   "cast": [
+    {
+     "id": "mummy",
+     "x": 0.25,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "right",
+     "talking": true,
+     "hold": "laddoo"
+    },
+    {
+     "id": "golu",
+     "x": 0.8,
+     "pose": "stand",
+     "expression": "hopeful",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "mummy",
+   "bubble": "सबको पूरा एक!"
+  },
+  {
+   "line": 3,
+   "place": "living_room",
+   "time": "day",
+   "cast": [
+    {
+     "id": "golu",
+     "x": 0.5,
+     "pose": "talk",
+     "expression": "surprised",
+     "facing": "front",
+     "talking": true
+    }
+   ],
+   "shot": "wide",
+   "move": "static",
+   "overlay": {
+    "kind": "stat",
+    "text": "2 + 2",
+    "items": [
+     "4"
+    ]
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "golu"
+  },
+  {
+   "line": 4,
+   "place": "living_room",
+   "time": "day",
+   "cast": [
+    {
+     "id": "mummy",
+     "x": 0.2,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "right",
+     "talking": true
+    },
+    {
+     "id": "golu",
+     "x": 0.8,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "mummy",
+   "bubble": "कौन-कौन है?"
+  },
+  {
+   "line": 5,
+   "place": "living_room",
+   "time": "day",
+   "cast": [
+    {
+     "id": "golu",
+     "x": 0.5,
+     "pose": "stroke_beard",
+     "expression": "surprised",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "लोग सच में चार हैं?"
+   },
+   "props": [],
+   "fx": [
+    "thought_cloud"
+   ],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "golu"
+  },
+  {
+   "line": 6,
+   "place": "living_room",
+   "time": "day",
+   "cast": [
+    {
+     "id": "dadaji",
+     "x": 0.12,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "papa",
+     "x": 0.5,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "front",
+     "talking": true
+    },
+    {
+     "id": "golu",
+     "x": 0.88,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "papa",
+   "bubble": "पिता भी, बेटा भी!"
+  },
+  {
+   "line": 7,
+   "place": "living_room",
+   "time": "day",
+   "cast": [
+    {
+     "id": "dadaji",
+     "x": 0.15,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "front",
+     "hold": "laddoo"
+    },
+    {
+     "id": "papa",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "front",
+     "hold": "laddoo"
+    },
+    {
+     "id": "golu",
+     "x": 0.85,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "front",
+     "hold": "laddoo"
+    }
+   ],
+   "shot": "wide",
+   "move": "static",
+   "overlay": {
+    "kind": "stat",
+    "text": "लोग",
+    "items": [
+     "3"
+    ]
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "papa"
+  },
+  {
+   "line": 8,
+   "place": "living_room",
+   "time": "day",
+   "cast": [
+    {
+     "id": "dadaji",
+     "x": 0.15,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "right",
+     "hold": "laddoo"
+    },
+    {
+     "id": "golu",
+     "x": 0.5,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "front",
+     "hold": "laddoo"
+    },
+    {
+     "id": "papa",
+     "x": 0.85,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "left",
+     "hold": "laddoo"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "पहले समझो, फिर गिनो"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "golu"
+  }
+ ],
+ "style": "kahani",
+ "language": "hi",
+ "format": "story",
+ "max_cast": 4
+}
