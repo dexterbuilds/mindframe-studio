@@ -7380,7 +7380,7 @@
       "id": "20261228-0955-kahani",
       "channel": "kids_stories",
       "tag": "video-20261228-0955-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-28T09:59:35+00:00",
       "title": "10 + 4 = 2, फिर भी मैडम ने सही क्यों कहा? 🕙",
       "topic": "Original school story built on the well-known clock puzzle: the board says 10 + 4 = 2 and Madam says it is right. Golu says fourteen; Pinky looks at the time: four hours after ten o'clock it is two o'clock. Not a mistake on purpose: the odd sum is true, so it does not copy the madam-ki-galti reel. Everyday-puzzle shape (stairs, egg, madam reels); cold-open hook, a 'your turn' pause.",
@@ -7404,7 +7404,8 @@
         "#mathspuzzle",
         "#paheli",
         "#kidsstories"
-      ]
+      ],
+      "slot": "2027-01-28 09:00"
     }
   ]
 }
