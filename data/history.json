@@ -2448,7 +2448,7 @@
       "id": "20261210-1313-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1313-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-10T13:20:00+00:00",
       "title": "किताब का नाम सुनते ही पंडित क्यों भाग गया? 📜",
       "topic": "Classic Tenali Raman tale: a proud scholar challenges Krishnadevaraya's court to debate; Tenali brings a silk-wrapped 'book' called Tilakashtha Mahisha Bandhana; the scholar, who has never heard of it, flees overnight; it was dry sesame stalks and a buffalo rope",
@@ -2486,6 +2486,12 @@
           "at": "2026-12-29T08:30:00+00:00",
           "uploaded": "2026-12-23T08:36:47+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18460054459121728",
+          "url": "https://www.instagram.com/reel/DhhqVB4TvsN/",
+          "at": "2026-12-29T08:36:35+00:00"
         }
       }
     },
@@ -6676,7 +6682,16 @@
         "#kidsstories"
       ],
       "slot": "2027-01-27 14:00",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "uaSq2FWBGVI",
+          "url": "https://youtu.be/uaSq2FWBGVI",
+          "at": "2027-01-27T08:30:00+00:00",
+          "uploaded": "2026-12-29T08:36:39+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-2137-kahani",
@@ -6748,7 +6763,16 @@
         "#kidsstories"
       ],
       "slot": "2027-01-27 20:30",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "NLBA3ZfWQs8",
+          "url": "https://youtu.be/NLBA3ZfWQs8",
+          "at": "2027-01-27T15:00:00+00:00",
+          "uploaded": "2026-12-29T08:36:43+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-2153-kahani",
@@ -6820,7 +6844,16 @@
         "#kidsstories"
       ],
       "slot": "2027-01-28 14:00",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "frpm33W_W70",
+          "url": "https://youtu.be/frpm33W_W70",
+          "at": "2027-01-28T08:30:00+00:00",
+          "uploaded": "2026-12-29T08:36:51+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-2213-kahani",
@@ -6893,7 +6926,16 @@
         "#kidsstories"
       ],
       "slot": "2027-01-28 20:30",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "SdJrOgaX4Jk",
+          "url": "https://youtu.be/SdJrOgaX4Jk",
+          "at": "2027-01-28T15:00:00+00:00",
+          "uploaded": "2026-12-29T08:36:55+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-2229-kahani",
@@ -6964,7 +7006,16 @@
         "#hindikahani"
       ],
       "slot": "2027-01-29 09:00",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "TlTsm--z5J0",
+          "url": "https://youtu.be/TlTsm--z5J0",
+          "at": "2027-01-29T03:30:00+00:00",
+          "uploaded": "2026-12-29T08:36:57+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-2244-kahani",
@@ -7417,7 +7468,17 @@
         "#paheli",
         "#kidsstories"
       ],
-      "slot": "2027-01-28 09:00"
+      "slot": "2027-01-28 09:00",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "jVo8vvDcj_4",
+          "url": "https://youtu.be/jVo8vvDcj_4",
+          "at": "2027-01-28T03:30:00+00:00",
+          "uploaded": "2026-12-29T08:36:47+00:00",
+          "scheduled": true
+        }
+      }
     }
   ]
 }
