@@ -2600,7 +2600,7 @@
       "id": "20261210-1344-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1344-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-10T13:50:28+00:00",
       "title": "चाँद हमारे साथ-साथ क्यों चलता है? 🌙",
       "topic": "Original home story with a science answer: on a night car ride Golu thinks the moon is following them; Didi explains the moon is about four lakh km away, so near things (trees, poles) rush past but the moon hardly seems to move",
@@ -2637,6 +2637,12 @@
           "at": "2026-12-30T15:00:00+00:00",
           "uploaded": "2026-12-23T08:37:01+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18656255335003420",
+          "url": "https://www.instagram.com/reel/Dhk7xVgu-7W/",
+          "at": "2026-12-30T15:06:43+00:00"
         }
       }
     },
