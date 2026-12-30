@@ -2549,7 +2549,7 @@
       "id": "20261210-1334-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-1334-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-10T13:40:40+00:00",
       "title": "रोज़ 56 किलोमीटर, एक सपने के लिए 🏸",
       "topic": "True story: P. V. Sindhu of Hyderabad took up badminton at eight, travelled about 56 km a day to reach Pullela Gopichand's coaching camp and was never late; she won silver at the 2016 Rio Olympics (first Indian woman with an Olympic silver), became world champion in 2019 and won bronze at Tokyo 2020",
@@ -2587,6 +2587,12 @@
           "at": "2026-12-30T08:30:00+00:00",
           "uploaded": "2026-12-23T08:36:58+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18121217009039759",
+          "url": "https://www.instagram.com/reel/DhkPVCvzZZ8/",
+          "at": "2026-12-30T08:38:03+00:00"
         }
       }
     },
@@ -7058,7 +7064,16 @@
         "#hindikahani"
       ],
       "slot": "2027-01-29 14:00",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "xitvdFq-QAs",
+          "url": "https://youtu.be/xitvdFq-QAs",
+          "at": "2027-01-29T08:30:00+00:00",
+          "uploaded": "2026-12-30T08:38:07+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-2253-kahani",
@@ -7130,7 +7145,16 @@
         "#hindikahani"
       ],
       "slot": "2027-01-29 20:30",
-      "posted": {}
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "Ia7XIKhCqrk",
+          "url": "https://youtu.be/Ia7XIKhCqrk",
+          "at": "2027-01-29T15:00:00+00:00",
+          "uploaded": "2026-12-30T08:38:11+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-2308-kahani",
@@ -7200,7 +7224,17 @@
         "#truestory",
         "#kidsstories"
       ],
-      "slot": "2027-01-30 09:00"
+      "slot": "2027-01-30 09:00",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "SK6mIbvU7A4",
+          "url": "https://youtu.be/SK6mIbvU7A4",
+          "at": "2027-01-30T03:30:00+00:00",
+          "uploaded": "2026-12-30T08:38:14+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261218-2325-kahani",
