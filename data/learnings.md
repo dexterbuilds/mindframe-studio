@@ -1,17 +1,17 @@
-Updated 2026-12-30T09:07 UTC. 66 videos posted; total views 19,599 (YouTube 3,333, Instagram 16,239, Facebook 27).
+Updated 2026-12-31T09:06 UTC. 69 videos posted; total views 20,540 (YouTube 3,685, Instagram 16,828, Facebook 27).
 Story types by views per day (videos at least 48 h old):
-- स्कूल की कहानी: 126 a day over 5 videos
-- अकबर-बीरबल: 64 a day over 20 videos
-- दादी की कहानियाँ: 57 a day over 4 videos
-- घर की कहानी: 48 a day over 1 videos
-- मज़ेदार कहानी: 43 a day over 9 videos
-- सच्ची कहानी: 30 a day over 16 videos
+- स्कूल की कहानी: 127 a day over 5 videos
+- अकबर-बीरबल: 58 a day over 21 videos
+- दादी की कहानियाँ: 55 a day over 4 videos
+- घर की कहानी: 55 a day over 1 videos
+- मज़ेदार कहानी: 46 a day over 11 videos
+- सच्ची कहानी: 29 a day over 16 videos
 - प्रेरक कहानी: 24 a day over 1 videos
 - गाँव की कहानी: 19 a day over 1 videos
 - संकलन: 0 a day over 3 videos
 Best videos (copy their shape: same kind of hero, hook and turn):
-- सात का पहाड़ा ✏️ (स्कूल की कहानी): 351 views a day. Hook: "सात का पहाड़ा... और पिंकी हर बार 'सात सत्ते' पर अटक जाती थी!"
-- रोज़ चढ़ते हो, पर कितनी सीढ़ियाँ? 🪜 (अकबर-बीरबल): 335 views a day. Hook: "रोज़ चढ़ते हो जो सीढ़ियाँ... बताओ, कितनी हैं? बादशाह अकबर भी नहीं बता पाए!"
+- सात का पहाड़ा ✏️ (स्कूल की कहानी): 367 views a day. Hook: "सात का पहाड़ा... और पिंकी हर बार 'सात सत्ते' पर अटक जाती थी!"
+- रोज़ चढ़ते हो, पर कितनी सीढ़ियाँ? 🪜 (अकबर-बीरबल): 271 views a day. Hook: "रोज़ चढ़ते हो जो सीढ़ियाँ... बताओ, कितनी हैं? बादशाह अकबर भी नहीं बता पाए!"
 - सबके पास अंडा, बीरबल ख़ाली हाथ क्यों? 🥚 (अकबर-बीरबल): 177 views a day. Hook: "एक दिन बादशाह अकबर ने सोचा, आज बीरबल के साथ थोड़ा मज़ाक किया जाए।"
 Weakest videos (avoid their shape):
 - 12 नई हिंदी कहानियाँ 📚 (संकलन): 0 views a day. Hook: ""
@@ -24,5 +24,5 @@ Instagram: reels people stayed with longest (copy these hooks; over 100% = watch
 - बादशाह की मूँछ किसने खींची? 👑: 136% of the reel on average, 42% left in the first 3 s. Hook: "किसी ने बादशाह अकबर की मूँछ खींच दी! अब उसे क्या सज़ा मिले?"
 - दरार वाला घड़ा 🏺: 90% of the reel on average, 34% left in the first 3 s. Hook: "एक घड़ा अपनी दरार से शर्मिंदा था। फिर उसने देखा, रास्ते में फूल!"
 - सबके पास अंडा, बीरबल ख़ाली हाथ क्यों? 🥚: 44% of the reel on average, 34% left in the first 3 s. Hook: "एक दिन बादशाह अकबर ने सोचा, आज बीरबल के साथ थोड़ा मज़ाक किया जाए।"
-Rewatched reels (average watch longer than the reel): 1 of 56. Puzzle hooks + a fair clue earn the second watch.
-Instagram skip rate in the first 3 s (median): 41% (lower is better: line 1 must hook).
+Rewatched reels (average watch longer than the reel): 1 of 59. Puzzle hooks + a fair clue earn the second watch.
+Instagram skip rate in the first 3 s (median): 40% (lower is better: line 1 must hook).
