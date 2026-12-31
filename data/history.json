@@ -4642,7 +4642,7 @@
       "id": "20261210-2153-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-2153-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-10T21:58:49+00:00",
       "title": "नए साल का एक छोटा वादा 🎆",
       "topic": "New Year special, original home story: on New Year's Eve the family each make a promise; Golu lists huge ones (read a hundred books, become cricket captain, wake at five); Dadaji asks how many of last year's he kept, then suggests one small promise he can keep every day: read one page before bed; Golu chooses it; message: small promises kept beat big ones forgotten",
@@ -4676,6 +4676,12 @@
           "at": "2026-12-31T15:00:00+00:00",
           "uploaded": "2026-12-23T18:39:04+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18163445143482997",
+          "url": "https://www.instagram.com/reel/DhngzAchihe/",
+          "at": "2026-12-31T15:08:29+00:00"
         }
       }
     },
