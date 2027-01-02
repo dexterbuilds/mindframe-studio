@@ -7567,6 +7567,39 @@
           "scheduled": true
         }
       }
+    },
+    {
+      "id": "comp-20270103",
+      "kind": "compilation",
+      "channel": "kids_stories",
+      "tag": "video-comp-20270103",
+      "status": "scheduled",
+      "slot": "2027-01-03 11:30",
+      "created": "2027-01-02T03:30:31+00:00",
+      "title": "अकबर बीरबल की 8 मज़ेदार कहानियाँ 🍲",
+      "label": "संकलन",
+      "seconds": 407.4,
+      "parts": [
+        "20261210-0809-kahani",
+        "20261210-1226-kahani",
+        "20261210-1302-kahani",
+        "20261216-0458-kahani",
+        "20261218-1757-kahani",
+        "20261218-1812-kahani",
+        "20261218-1825-kahani",
+        "20261218-1840-kahani"
+      ],
+      "thumb": "thumbs/akbar-birbal-1.jpg",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "34ZJbUpecBo",
+          "url": "https://youtu.be/34ZJbUpecBo",
+          "at": "2027-01-03T06:00:00+00:00",
+          "uploaded": "2027-01-02T03:32:56+00:00",
+          "scheduled": true
+        }
+      }
     }
   ]
 }
