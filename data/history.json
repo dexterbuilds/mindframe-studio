@@ -6347,7 +6347,7 @@
       "id": "20261218-1901-kahani",
       "channel": "kids_stories",
       "tag": "video-20261218-1901-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-18T19:06:49+00:00",
       "title": "बादशाह ने नाम नहीं बताया, बीरबल ने कैसे जाना? 🧔",
       "topic": "Classic Akbar-Birbal tale ('Call him soon'): Akbar orders a servant to fetch someone without saying whom; Birbal asks what the emperor was doing at that moment and sends the barber. In common retellings the clue is that he was getting ready to bathe; in ours it is his hand on his beard, so the child can see the clue from frame 1 and a second watch pays. Copies the shape of our most rewatched reel (the moustache puzzle): a puzzle the child judges. Short-form v2, 09:00 test slot: cold-open hook, 'be the detective' pause.",
@@ -6382,6 +6382,12 @@
           "at": "2027-01-02T03:30:00+00:00",
           "uploaded": "2026-12-23T18:45:10+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18042285503890249",
+          "url": "https://www.instagram.com/reel/DhrbKy_yCqa/",
+          "at": "2027-01-02T03:36:31+00:00"
         }
       }
     },
